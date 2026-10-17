@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { Crisis } from "@/types/crisis";
 import { getStatusColor } from "@/lib/statusColors";
+import { getDescentPlace } from "@/components/descent/places";
 
 /** Static Earth image for browsers that cannot run WebGL. */
 function StaticEarth() {
@@ -12,7 +13,8 @@ function StaticEarth() {
       style={{
         background:
           "radial-gradient(circle at 35% 35%, #1a5c8a 0%, #091d36 60%, #050b14 100%)",
-        boxShadow: "inset -10px -16px 50px rgba(0,0,0,0.55), 0 0 60px rgba(108,184,255,0.12)",
+        boxShadow:
+          "inset -10px -16px 50px rgba(0,0,0,0.55), 0 0 60px rgba(108,184,255,0.12)",
       }}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -67,26 +69,42 @@ export default function MobileFallback({
       <ul className="space-y-2">
         {crises.map((c) => {
           const color = getStatusColor(c.status);
+          const rowClass =
+            "flex w-full items-center gap-3 px-4 py-3 rounded-sm border border-border bg-bg-card hover:bg-bg-card-hover transition-colors text-left";
+          const content = (
+            <>
+              <span
+                className="w-2.5 h-2.5 rounded-full flex-shrink-0"
+                style={{ background: color, boxShadow: `0 0 8px ${color}77` }}
+              />
+              <span className="font-sans font-medium text-base tracking-normal text-text-bright flex-1">
+                {c.name}
+              </span>
+              <span
+                className="font-sans text-xs tracking-normal"
+                style={{ color }}
+              >
+                {STATUS_LABELS[c.status] ?? c.status}
+              </span>
+            </>
+          );
           return (
             <li key={c.slug}>
-              <Link
-                href={`/crises/${c.slug}`}
-                className="flex items-center gap-3 px-4 py-3 rounded-sm border border-border bg-bg-card hover:bg-bg-card-hover transition-colors"
-              >
-                <span
-                  className="w-2.5 h-2.5 rounded-full flex-shrink-0"
-                  style={{ background: color, boxShadow: `0 0 8px ${color}77` }}
-                />
-                <span className="font-sans font-medium text-base tracking-normal text-text-bright flex-1">
-                  {c.name}
-                </span>
-                <span
-                  className="font-sans text-xs tracking-normal"
-                  style={{ color }}
+              {/* A crisis with a descent plays the recorded dive first. */}
+              {getDescentPlace(c.slug) ? (
+                <button
+                  type="button"
+                  aria-pressed={c.slug === selectedSlug}
+                  onClick={() => onSelectCrisis(c.slug)}
+                  className={rowClass}
                 >
-                  {STATUS_LABELS[c.status] ?? c.status}
-                </span>
-              </Link>
+                  {content}
+                </button>
+              ) : (
+                <Link href={`/crises/${c.slug}`} className={rowClass}>
+                  {content}
+                </Link>
+              )}
             </li>
           );
         })}

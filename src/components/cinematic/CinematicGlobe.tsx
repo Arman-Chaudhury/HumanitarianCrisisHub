@@ -4,6 +4,7 @@ import {
   Suspense,
   useCallback,
   useEffect,
+  useMemo,
   useRef,
   useState,
   type MutableRefObject,
@@ -270,12 +271,14 @@ function FocusRig({
  */
 function LabelPlanner({
   crises,
+  selectedSlug,
   interactive,
   nodesRef,
   labelSetRef,
   labelBoundsRef,
 }: {
   crises: Crisis[];
+  selectedSlug: string | null;
   interactive: boolean;
   nodesRef: MutableRefObject<Map<string, THREE.Object3D>>;
   labelSetRef: MutableRefObject<Set<string>>;
@@ -284,6 +287,14 @@ function LabelPlanner({
   const { camera, size } = useThree();
   const world = useRef(new THREE.Vector3());
   const camDir = useRef(new THREE.Vector3());
+  // The selected crisis is placed first, so its label is never the one culled.
+  const ordered = useMemo(
+    () =>
+      [...crises].sort((a, b) =>
+        a.slug === selectedSlug ? -1 : b.slug === selectedSlug ? 1 : 0,
+      ),
+    [crises, selectedSlug],
+  );
 
   useFrame(() => {
     const next = new Set<string>();
@@ -292,7 +303,7 @@ function LabelPlanner({
     const occupied: Array<{ x: number; y: number; width: number }> = [];
     if (interactive) {
       camDir.current.copy(camera.position).normalize();
-      for (const crisis of crises) {
+      for (const crisis of ordered) {
         const node = nodesRef.current.get(crisis.slug);
         if (!node) continue;
         node.getWorldPosition(world.current);
@@ -341,16 +352,15 @@ function LabelPlanner({
 }
 
 /** Shared Earth and markers. The explorer enables automatic rotation only on touch devices. */
-interface RotatingSceneProps
-  extends Omit<
-    CinematicGlobeProps,
-    | "zoomTargetRef"
-    | "onFocusExtent"
-    | "allowDrag"
-    | "showLabels"
-    | "viewShiftRef"
-    | "labelBoundsRef"
-  > {
+interface RotatingSceneProps extends Omit<
+  CinematicGlobeProps,
+  | "zoomTargetRef"
+  | "onFocusExtent"
+  | "allowDrag"
+  | "showLabels"
+  | "viewShiftRef"
+  | "labelBoundsRef"
+> {
   nodesRef: MutableRefObject<Map<string, THREE.Object3D>>;
   labelSetRef: MutableRefObject<Set<string>>;
   /** Set once the viewer picks a marker; automatic rotation stops for good. */
@@ -520,6 +530,7 @@ export default function CinematicGlobe({
 
       <LabelPlanner
         crises={crises}
+        selectedSlug={selectedSlug}
         interactive={interactive && showLabels}
         nodesRef={nodesRef}
         labelSetRef={labelSetRef}

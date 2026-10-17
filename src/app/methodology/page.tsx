@@ -88,7 +88,7 @@ export default function MethodologyPage() {
           license credit where it appears.
         </p>
         <p className="font-sans text-base leading-[1.8] text-text-body mb-4">
-          The globe uses NASA Blue Marble satellite imagery.
+          The globe uses NASA Blue Marble satellite imagery. The descent into a place streams Esri World Imagery (Esri, Maxar, Earthstar Geographics, and the GIS User Community) Mapzen terrain tiles hosted by AWS, and building footprints from OpenStreetMap contributors. Nothing on this site is generated or altered by AI imagery tools.
         </p>
       </section>
 

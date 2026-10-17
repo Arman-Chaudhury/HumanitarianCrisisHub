@@ -15,6 +15,12 @@ import {
 import { fitDistance } from "@/components/cinematic/outlines";
 import CrisisPanel from "./CrisisPanel";
 import ExplorerLegend from "./ExplorerLegend";
+import { APPROACH_MS, getDescentPlace } from "@/components/descent/places";
+
+const DescentOverlay = dynamic(
+  () => import("@/components/descent/DescentOverlay"),
+  { ssr: false, loading: () => null },
+);
 
 const Globe = dynamic(() => import("@/components/cinematic/CinematicGlobe"), {
   ssr: false,
@@ -43,6 +49,8 @@ const ZOOM_STEP = 0.82;
 /** Zoom is a factor on the settled distance; the floor lets a click frame a small country. */
 const ZOOM_FACTOR_MIN = 0.28;
 const ZOOM_FACTOR_MAX = 1.3;
+/** Camera distance the globe closes to while the descent overlay hazes over. */
+const APPROACH_DISTANCE = 3.4;
 
 interface Metrics {
   /** Scroll position at which the stage becomes pinned. */
@@ -118,6 +126,9 @@ export default function CinematicExplorer({
   const [viewportWidth, setViewportWidth] = useState<number | null>(null);
   const interactiveRef = useRef(false);
   const settledRef = useRef(false);
+  // A marker with a descent zooms the globe in behind the overlay.
+  const [descentSlug, setDescentSlug] = useState<string | null>(null);
+  const descentRef = useRef<{ start: number; from: number } | null>(null);
 
   const selected = crises.find((crisis) => crisis.slug === selectedSlug);
 
@@ -205,8 +216,7 @@ export default function CinematicExplorer({
 
     const intro = 1 - smoothstep(0.06, 0.3, progress);
     const hint =
-      smoothstep(0.42, 0.52, progress) *
-      (1 - smoothstep(0.62, 0.72, progress));
+      smoothstep(0.42, 0.52, progress) * (1 - smoothstep(0.62, 0.72, progress));
     const settle = smoothstep(SETTLE_START, SETTLE_END, progress);
     const { inset, shift, stageWidth, stageHeight } = metrics;
 
@@ -235,7 +245,8 @@ export default function CinematicExplorer({
     if (headlineRef.current) {
       headlineRef.current.style.opacity = String(intro);
       headlineRef.current.style.transform = `translateY(${(1 - intro) * -32}px)`;
-      headlineRef.current.style.visibility = intro < 0.01 ? "hidden" : "visible";
+      headlineRef.current.style.visibility =
+        intro < 0.01 ? "hidden" : "visible";
     }
     if (hintRef.current) hintRef.current.style.opacity = String(hint);
     if (nightRef.current) nightRef.current.style.opacity = String(1 - settle);
@@ -289,6 +300,13 @@ export default function CinematicExplorer({
             ? target
             : smoothed + (target - smoothed) * (1 - Math.pow(0.0005, elapsed));
         apply(smoothed);
+        const descent = descentRef.current;
+        if (descent) {
+          const t = clamp((now - descent.start) / APPROACH_MS, 0, 1);
+          const eased = t * t * (3 - 2 * t);
+          zoomTargetRef.current =
+            descent.from + (APPROACH_DISTANCE - descent.from) * eased;
+        }
       }
       frame = requestAnimationFrame(tick);
     };
@@ -304,6 +322,14 @@ export default function CinematicExplorer({
 
   const selectCrisis = useCallback((slug: string) => {
     setSelectedSlug(slug);
+    if (getDescentPlace(slug)) {
+      descentRef.current = {
+        start: performance.now(),
+        from: zoomTargetRef.current,
+      };
+      setDescentSlug(slug);
+      return;
+    }
     const metrics = metricsRef.current;
     if (!metrics) return;
     const end = metrics.start + metrics.distance;
@@ -333,7 +359,17 @@ export default function CinematicExplorer({
     );
   };
 
+  const closeDescent = useCallback(() => {
+    descentRef.current = null;
+    zoomFactorRef.current = 1;
+    setDescentSlug(null);
+  }, []);
+
   if (!selected) return null;
+  const descentCrisis = descentSlug
+    ? crises.find((crisis) => crisis.slug === descentSlug)
+    : undefined;
+  const descentPlace = descentSlug ? getDescentPlace(descentSlug) : undefined;
 
   return (
     <section
@@ -396,10 +432,19 @@ export default function CinematicExplorer({
               autoRotate={!settled}
               paused={!inView}
               allowDrag
-              showLabels
+              showLabels={!descentSlug}
             />
           )}
         </div>
+
+        {descentCrisis && descentPlace && (
+          <DescentOverlay
+            crisis={descentCrisis}
+            place={descentPlace}
+            mode="live"
+            onClose={closeDescent}
+          />
+        )}
 
         {/* Labels and zoom buttons that sit over the globe's slot. */}
         <div
