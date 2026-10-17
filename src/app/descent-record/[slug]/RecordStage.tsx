@@ -22,7 +22,12 @@ export default function RecordStage({ place }: { place: DescentPlace }) {
   const timeRef = useRef(0);
   const [ready, setReady] = useState(false);
   const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
+  useEffect(() => {
+    // ?t=<ms> parks the scene clock, for a still of one moment in the dive.
+    const t = Number(new URLSearchParams(window.location.search).get("t"));
+    if (Number.isFinite(t) && t > 0) timeRef.current = t;
+    setMounted(true);
+  }, []);
 
   useEffect(() => {
     window.__descentSeek = (ms: number) => {

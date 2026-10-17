@@ -9,8 +9,8 @@ import {
 } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
-import type { DescentPlace } from "./places";
-import { DIVE_MS } from "./places";
+import type { Atmosphere, DescentPlace } from "./places";
+import { DEFAULT_ATMOSPHERE, DIVE_MS } from "./places";
 import { buildBuildings, loadBuildingsFile } from "./buildings";
 import {
   loadImagery,
@@ -30,37 +30,112 @@ import {
  *   far      z11 × 6 tiles   ≈ 113 km   flat
  *   mid      z13 × 8 tiles   ≈  38 km   relief from z12 terrain
  *   near     z15 × 8 tiles   ≈   9 km   relief from the same grid
- *   landing  z17 × 12 tiles  ≈ 3.5 km   1 m imagery under the final pass
+ *   landing  z18 × 12 tiles  ≈ 1.8 km   0.5 m imagery under the final pass
  */
 const FAR = { z: 11, n: 6 };
 const MID = { z: 13, n: 8 };
 const NEAR = { z: 15, n: 8 };
-const LANDING = { z: 17, n: 12 };
+const LANDING = { z: 18, n: 12 };
 const TERRAIN = { z: 12, n: 4 };
 /** Tiles to load in total; used for the progress figure. */
 export const TILE_COUNT =
   FAR.n ** 2 + MID.n ** 2 + NEAR.n ** 2 + LANDING.n ** 2 + TERRAIN.n ** 2;
 
-/* ── Atmosphere ──────────────────────────────────────────────────────────── */
-const HAZE = "#e3dfd3";
-const ZENITH = "#7ea6cb";
-const SUN_COLOR = "#fff3e0";
-/** Sun direction, scene units: afternoon light from the west-south-west. */
-const SUN_POSITION: [number, number, number] = [-14, 18, 9];
-
 /* ── Camera path ─────────────────────────────────────────────────────────── */
 const START_ALTITUDE_KM = 20;
-const END_ALTITUDE_KM = 0.6;
+/** Low enough that buildings stand against the skyline. */
+const END_ALTITUDE_KM = 0.16;
 const START_PITCH = -88;
-const END_PITCH = -16;
+/** Nearly level: looking across the city, not down at it. */
+const END_PITCH = -7;
 const HEADING_SWING = -35;
 const FOV = 55;
 /** Slow turn around the place once the descent has finished, degrees per second. */
 const DRIFT_DEG_PER_S = 1.0;
+/** Bank into the turn, as an aircraft would, degrees at the steepest point. */
+const BANK_DEG = 5;
+/** Gentle rise and fall after arrival, so the camera feels airborne. */
+const BOB_KM = 0.004;
+const BOB_PERIOD_MS = 5200;
 
 const toRadians = (degrees: number) => (degrees * Math.PI) / 180;
 const easeInOutSine = (t: number) => -(Math.cos(Math.PI * t) - 1) / 2;
 const clamp01 = (t: number) => Math.min(1, Math.max(0, t));
+
+/* ── Sun and air ─────────────────────────────────────────────────────────── */
+
+/**
+ * Where the sun stands over a place at a local solar hour, as a unit vector
+ * in scene units (x east, y up, z south). Standard declination and hour-angle
+ * formulae; accurate to a degree or so, which is all the light needs.
+ */
+export function sunDirection(
+  lat: number,
+  month: number,
+  hour: number,
+): THREE.Vector3 {
+  const dayOfYear = (month - 1) * 30.4 + 15;
+  const declination = toRadians(
+    23.44 * Math.sin(toRadians((360 / 365) * (284 + dayOfYear))),
+  );
+  const hourAngle = toRadians(15 * (hour - 12));
+  const phi = toRadians(lat);
+  const sinElevation =
+    Math.sin(phi) * Math.sin(declination) +
+    Math.cos(phi) * Math.cos(declination) * Math.cos(hourAngle);
+  const elevation = Math.asin(sinElevation);
+  const cosAzimuth =
+    (Math.sin(declination) - Math.sin(phi) * sinElevation) /
+    (Math.cos(phi) * Math.cos(elevation));
+  let azimuth = Math.acos(Math.min(1, Math.max(-1, cosAzimuth)));
+  if (hourAngle > 0) azimuth = 2 * Math.PI - azimuth;
+  // Azimuth is clockwise from north; north is negative z.
+  return new THREE.Vector3(
+    Math.cos(elevation) * Math.sin(azimuth),
+    Math.sin(elevation),
+    -Math.cos(elevation) * Math.cos(azimuth),
+  ).normalize();
+}
+
+/** The sun reddens and dims as it drops toward the horizon. */
+function sunColor(elevation: number): THREE.Color {
+  const low = new THREE.Color("#ffb070");
+  const high = new THREE.Color("#fff6e8");
+  return low.lerp(high, clamp01(elevation / 0.6));
+}
+
+interface Air {
+  atmosphere: Atmosphere;
+  sun: THREE.Vector3;
+  sunColor: THREE.Color;
+  sunIntensity: number;
+  haze: THREE.Color;
+  zenith: THREE.Color;
+  /** Sky colour as a light source: paler than the sky looks. */
+  skyLight: THREE.Color;
+}
+
+function makeAir(place: DescentPlace): Air {
+  const atmosphere = { ...DEFAULT_ATMOSPHERE, ...place.atmosphere };
+  const sun = sunDirection(place.lat, atmosphere.month, atmosphere.hour);
+  // Keep the sun off the ground even for an hour chosen after sunset.
+  sun.y = Math.max(sun.y, 0.08);
+  sun.normalize();
+  return {
+    atmosphere,
+    sun,
+    sunColor: sunColor(sun.y),
+    // A low sun strikes flat ground obliquely, so its intensity rises as it
+    // drops, keeping the lit levels as bright as the unlit imagery around them.
+    sunIntensity: 0.9 + 0.8 * (1 - clamp01(sun.y / 0.6)),
+    haze: new THREE.Color(atmosphere.haze),
+    zenith: new THREE.Color(atmosphere.zenith),
+    skyLight: new THREE.Color(atmosphere.zenith).lerp(
+      new THREE.Color("#ffffff"),
+      0.55,
+    ),
+  };
+}
 
 interface GroundLevel {
   geometry: THREE.BufferGeometry;
@@ -240,11 +315,14 @@ function Ground({ place, timeRef, onReady, onProgress }: GroundProps) {
 
   useFrame(() => {
     const ms = timeRef.current;
-    const t = easeInOutSine(clamp01(ms / DIVE_MS));
+    const u = clamp01(ms / DIVE_MS);
+    const t = easeInOutSine(u);
+    const after = Math.max(0, ms - DIVE_MS);
     const altitude =
-      START_ALTITUDE_KM * Math.pow(END_ALTITUDE_KM / START_ALTITUDE_KM, t);
+      START_ALTITUDE_KM * Math.pow(END_ALTITUDE_KM / START_ALTITUDE_KM, t) +
+      BOB_KM * Math.sin((after / BOB_PERIOD_MS) * Math.PI * 2);
     const pitch = toRadians(START_PITCH + (END_PITCH - START_PITCH) * t);
-    const drift = (Math.max(0, ms - DIVE_MS) / 1000) * DRIFT_DEG_PER_S;
+    const drift = (after / 1000) * DRIFT_DEG_PER_S;
     const heading = toRadians(place.heading + HEADING_SWING * (1 - t) + drift);
     const distance = altitude / Math.tan(-pitch);
 
@@ -256,6 +334,9 @@ function Ground({ place, timeRef, onReady, onProgress }: GroundProps) {
     );
     camera.position.copy(target.current).add(offset.current);
     camera.lookAt(target.current);
+    // The heading swings fastest mid-dive; bank into it, then level off.
+    const turnRate = Math.sin(Math.PI * u);
+    camera.rotateZ(toRadians(BANK_DEG) * Math.sign(HEADING_SWING) * turnRate);
   });
 
   if (!built) return null;
@@ -286,8 +367,11 @@ function Ground({ place, timeRef, onReady, onProgress }: GroundProps) {
   );
 }
 
-/** Pale sky that meets the haze at the horizon. Drawn without fog. */
-function Sky() {
+/**
+ * Sky that meets the haze at the horizon, warms toward the sun, and carries
+ * the sun itself with its glare. Drawn without fog.
+ */
+function Sky({ air }: { air: Air }) {
   const material = useMemo(
     () =>
       new THREE.ShaderMaterial({
@@ -295,8 +379,10 @@ function Sky() {
         depthWrite: false,
         fog: false,
         uniforms: {
-          horizon: { value: new THREE.Color(HAZE) },
-          zenith: { value: new THREE.Color(ZENITH) },
+          horizon: { value: air.haze },
+          zenith: { value: air.zenith },
+          sunDir: { value: air.sun },
+          sunColor: { value: air.sunColor },
         },
         vertexShader: `
           varying vec3 vDirection;
@@ -307,17 +393,37 @@ function Sky() {
         fragmentShader: `
           uniform vec3 horizon;
           uniform vec3 zenith;
+          uniform vec3 sunDir;
+          uniform vec3 sunColor;
           varying vec3 vDirection;
           void main() {
-            float up = clamp(vDirection.y, 0.0, 1.0);
-            gl_FragColor = vec4(mix(horizon, zenith, pow(up, 0.5)), 1.0);
+            vec3 dir = normalize(vDirection);
+            float up = clamp(dir.y, 0.0, 1.0);
+            vec3 col = mix(horizon, zenith, pow(up, 0.5));
+
+            // The haze brightens and warms on the sun's side of the sky.
+            vec3 flatDir = normalize(vec3(dir.x, 0.0, dir.z));
+            vec3 flatSun = normalize(vec3(sunDir.x, 0.0, sunDir.z));
+            float toward = max(dot(flatDir, flatSun), 0.0);
+            col = mix(col, sunColor, pow(toward, 6.0) * (1.0 - up) * 0.35);
+
+            // Sun disc and the glare around it.
+            float cosAngle = max(dot(dir, sunDir), 0.0);
+            float glare = pow(cosAngle, 24.0) * 0.35 + pow(cosAngle, 350.0) * 0.6;
+            float disc = smoothstep(0.9995, 0.9999, cosAngle);
+            col += sunColor * (glare + disc * 1.5);
+
+            gl_FragColor = vec4(col, 1.0);
+            // Same output conversion as the ground materials, so the sky
+            // meets the fog at the horizon without a seam.
+            #include <colorspace_fragment>
           }`,
       }),
-    [],
+    [air],
   );
   return (
     <mesh material={material} renderOrder={-1}>
-      <sphereGeometry args={[800, 24, 16]} />
+      <sphereGeometry args={[800, 48, 32]} />
     </mesh>
   );
 }
@@ -336,32 +442,38 @@ export interface TerrainSceneProps {
  * from open data; nothing here is invented.
  */
 export default function TerrainScene(props: TerrainSceneProps) {
+  const air = useMemo(() => makeAir(props.place), [props.place]);
+  const haze = `#${air.haze.getHexString()}`;
+  const visibility = air.atmosphere.visibilityKm;
   return (
     <Canvas
       shadows
       camera={{ fov: FOV, near: 0.05, far: 1500, position: [0, 20, 1] }}
       dpr={[1, 1.5]}
       gl={{ antialias: true, powerPreference: "high-performance" }}
-      style={{ background: HAZE }}
+      style={{ background: haze }}
     >
-      <color attach="background" args={[HAZE]} />
-      <fog attach="fog" args={[HAZE, 5, 70]} />
-      <hemisphereLight args={["#dfe8f2", "#b8a98e", 0.5]} />
+      <color attach="background" args={[haze]} />
+      <fog attach="fog" args={[haze, visibility * 0.07, visibility]} />
+      {/* Sky light from above, haze-coloured bounce from the ground. */}
+      {/* Strong enough that flat lit ground matches the unlit imagery beyond it,
+          which already carries the real sun's shading. */}
+      <hemisphereLight args={[air.skyLight, air.haze, 1.9]} />
       <directionalLight
         castShadow
-        color={SUN_COLOR}
-        intensity={0.68}
-        position={SUN_POSITION}
+        color={air.sunColor}
+        intensity={air.sunIntensity}
+        position={[air.sun.x * 30, air.sun.y * 30, air.sun.z * 30]}
         shadow-mapSize={[2048, 2048]}
         shadow-bias={-0.00005}
         shadow-camera-near={1}
-        shadow-camera-far={60}
+        shadow-camera-far={80}
         shadow-camera-left={-3}
         shadow-camera-right={3}
         shadow-camera-top={3}
         shadow-camera-bottom={-3}
       />
-      <Sky />
+      <Sky air={air} />
       <Ground {...props} />
     </Canvas>
   );

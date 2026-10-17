@@ -17,7 +17,35 @@ export interface DescentPlace {
   elevation: number;
   /** One sentence of context, shown with the place name on arrival. */
   caption: string;
+  /** Light and air of the place; the defaults are a clear temperate afternoon. */
+  atmosphere?: Partial<Atmosphere>;
 }
+
+/**
+ * The sun and the air at the moment of arrival. The sun's position is
+ * computed from the place's latitude, the month and the local solar hour, so
+ * shadows fall the way they do there.
+ */
+export interface Atmosphere {
+  /** Local solar hour, 0 to 24. */
+  hour: number;
+  /** Month, 1 to 12, for the sun's height. */
+  month: number;
+  /** Colour of the air at the horizon; also the fog and the backdrop. */
+  haze: string;
+  /** Colour of the sky overhead. */
+  zenith: string;
+  /** Distance, in km, at which the haze swallows the ground completely. */
+  visibilityKm: number;
+}
+
+export const DEFAULT_ATMOSPHERE: Atmosphere = {
+  hour: 15.5,
+  month: 4,
+  haze: "#e3dfd3",
+  zenith: "#7ea6cb",
+  visibilityKm: 70,
+};
 
 export const DESCENT_PLACES: Record<string, DescentPlace> = {
   sudan: {
@@ -29,6 +57,14 @@ export const DESCENT_PLACES: Record<string, DescentPlace> = {
     elevation: 380,
     caption:
       "The capital, where the Blue and White Nile meet. Fighting began here in April 2023 and millions of residents have fled.",
+    // Late afternoon in the dry season: a low sun through Saharan dust.
+    atmosphere: {
+      hour: 16.6,
+      month: 3,
+      haze: "#d8c3a2",
+      zenith: "#6d8fb3",
+      visibilityKm: 32,
+    },
   },
 };
 
