@@ -38,7 +38,7 @@ const config: Config = {
         },
         globe: {
           day: "#F2F4F3",
-          night: "#ffffff",
+          night: "#04070d",
         },
         crisis: {
           red: "#b42318",

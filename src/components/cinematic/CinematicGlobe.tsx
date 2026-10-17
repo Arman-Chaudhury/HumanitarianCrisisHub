@@ -506,11 +506,15 @@ export default function CinematicGlobe({
         antialias: true,
         alpha: true,
         powerPreference: lite ? "low-power" : "high-performance",
+        // Filmic tone mapping: bright sunlit ground and glint roll off like a
+        // photograph instead of clipping. Markers and outlines opt out so
+        // their status colours stay exact.
+        toneMapping: THREE.ACESFilmicToneMapping,
+        toneMappingExposure: 1.0,
       }}
     >
-      <ambientLight intensity={1.3} />
-      <directionalLight position={[5, 3, 5]} intensity={1.6} />
-      <directionalLight position={[-5, -2, -3]} intensity={0.35} />
+      {/* No scene lights: the Earth shader lights itself from its own sun
+          direction, and every other material in the scene is unlit. */}
 
       <Suspense fallback={null}>
         <RotatingScene
