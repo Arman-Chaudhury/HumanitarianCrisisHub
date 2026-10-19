@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getDescentPlace } from "@/components/descent/places";
+import { getCrisisBySlug } from "@/lib/crises";
 import RecordStage from "./RecordStage";
 
 /**
@@ -13,6 +14,7 @@ export default function DescentRecordPage({
 }) {
   if (process.env.NODE_ENV === "production") notFound();
   const place = getDescentPlace(params.slug);
-  if (!place) notFound();
-  return <RecordStage place={place} />;
+  const crisis = getCrisisBySlug(params.slug);
+  if (!place || !crisis) notFound();
+  return <RecordStage place={place} crisis={crisis} />;
 }

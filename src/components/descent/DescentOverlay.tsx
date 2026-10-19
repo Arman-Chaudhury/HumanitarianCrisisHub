@@ -17,6 +17,14 @@ import {
   descentVideoPath,
   type DescentPlace,
 } from "./places";
+import BeforeAfter from "@/components/evidence/BeforeAfter";
+import {
+  EVIDENCE_MS,
+  evidenceImagePath,
+  evidenceRecordPath,
+  getEvidence,
+  type EvidenceRecord,
+} from "@/components/evidence/evidence";
 
 const TerrainScene = dynamic(() => import("./TerrainScene"), {
   ssr: false,
@@ -28,7 +36,13 @@ const LOAD_TIMEOUT_MS = 15000;
 /** Point in the dive at which the place caption appears. */
 const CAPTION_AT = 0.78;
 
-type Phase = "approach" | "loading" | "dive" | "arrival" | "people";
+type Phase =
+  | "approach"
+  | "loading"
+  | "dive"
+  | "arrival"
+  | "evidence"
+  | "people";
 
 export type DescentMode =
   /** Live WebGL descent; the globe is zooming in behind the overlay. */
@@ -48,8 +62,9 @@ interface DescentOverlayProps {
 
 /**
  * Full-screen sequence that takes the viewer from the globe down to the real
- * place, then to the people affected, then to the briefing. Every image is a
- * real photograph or real satellite imagery, and every one is credited.
+ * place, then to dated satellite evidence of what happened there, then to
+ * the people affected, then to the briefing. Every image is a real
+ * photograph or real satellite imagery, and every one is credited.
  */
 export default function DescentOverlay({
   crisis,
@@ -62,8 +77,15 @@ export default function DescentOverlay({
   const timeRef = useRef(0);
   const diveStartRef = useRef<number | null>(null);
   const readyRef = useRef(mode !== "live");
+  const evidence = getEvidence(crisis.slug);
+  const [record, setRecord] = useState<EvidenceRecord | null>(null);
+  // The ground is built once, so it waits for the record (a small local
+  // file) to know whether to fly over the dated image.
+  const [recordSettled, setRecordSettled] = useState(!evidence);
+  /** The stage after the ground: the dated evidence if the crisis has it. */
+  const afterGround: Phase = evidence ? "evidence" : "people";
   const [phase, setPhase] = useState<Phase>(
-    mode === "live" ? "approach" : mode === "video" ? "loading" : "people",
+    mode === "live" ? "approach" : mode === "video" ? "loading" : afterGround,
   );
   const [haze, setHaze] = useState(mode === "live" ? 0 : 1);
   const [progress, setProgress] = useState(0);
@@ -122,9 +144,31 @@ export default function DescentOverlay({
 
   useEffect(() => {
     if (phase !== "loading") return;
-    const timer = window.setTimeout(() => setPhase("people"), LOAD_TIMEOUT_MS);
+    const timer = window.setTimeout(
+      () => setPhase(afterGround),
+      LOAD_TIMEOUT_MS,
+    );
     return () => window.clearTimeout(timer);
-  }, [phase]);
+  }, [phase, afterGround]);
+
+  /* ── The dates and scene identifiers of the evidence, written by the fetch
+   * script. Loaded early so the frame is ready when the ground is done. ── */
+  useEffect(() => {
+    if (!evidence) return;
+    let cancelled = false;
+    fetch(evidenceRecordPath(evidence.slug))
+      .then((response) => (response.ok ? response.json() : null))
+      .then((data: EvidenceRecord | null) => {
+        if (!cancelled && data) setRecord(data);
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (!cancelled) setRecordSettled(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [evidence]);
 
   const onReady = useCallback(() => {
     readyRef.current = true;
@@ -167,9 +211,20 @@ export default function DescentOverlay({
 
   useEffect(() => {
     if (phase !== "arrival") return;
-    const timer = window.setTimeout(() => setPhase("people"), ARRIVAL_HOLD_MS);
+    const timer = window.setTimeout(
+      () => setPhase(afterGround),
+      ARRIVAL_HOLD_MS,
+    );
     return () => window.clearTimeout(timer);
-  }, [phase]);
+  }, [phase, afterGround]);
+
+  /* ── Evidence holds long enough to read, then the people. A viewer who
+   * drags the divider is reading; the still mode never moves on by itself. ── */
+  useEffect(() => {
+    if (phase !== "evidence" || mode === "still") return;
+    const timer = window.setTimeout(() => setPhase("people"), EVIDENCE_MS);
+    return () => window.clearTimeout(timer);
+  }, [phase, mode]);
 
   /* ── Photographs advance on their own, then the briefing opens. ── */
   useEffect(() => {
@@ -185,18 +240,30 @@ export default function DescentOverlay({
     return () => window.clearTimeout(timer);
   }, [phase, mode, photoIndex, photos.length, goToBriefing]);
 
-  const showScene =
-    mode === "live" && phase !== "people" && phase !== "approach";
-  const sceneMounted = mode === "live" && phase !== "people";
-  const showVideo = mode === "video" && phase !== "people" && !videoFailed;
+  const groundDone = phase === "people" || phase === "evidence";
+  const showScene = mode === "live" && !groundDone && phase !== "approach";
+  const sceneMounted = mode === "live" && !groundDone && recordSettled;
+  // Fly over the dated "before" scene where there is one, so the ground of
+  // the dive is the same frame the comparison then starts from.
+  const evidenceGround =
+    evidence && record
+      ? {
+          url: evidenceImagePath(evidence.slug, "before"),
+          bbox: record.bbox,
+          credit: record.credit,
+        }
+      : undefined;
+  const showVideo = mode === "video" && !groundDone && !videoFailed;
   const stat = crisis.stats[photoIndex];
   const credit = crisis.photoCredits?.[photoIndex];
   const phaseLabel =
     phase === "people"
       ? `Photograph ${photoIndex + 1} of ${photos.length}: ${crisis.name}`
-      : phase === "loading"
-        ? `Loading imagery of ${place.place}`
-        : `Descending to ${place.place}, ${crisis.name}`;
+      : phase === "evidence" && evidence
+        ? `Satellite views of ${evidence.place} before and after`
+        : phase === "loading"
+          ? `Loading imagery of ${place.place}`
+          : `Descending to ${place.place}, ${crisis.name}`;
 
   // Rendered on the body so the page's sticky header and stacking contexts
   // cannot sit above it.
@@ -221,6 +288,7 @@ export default function DescentOverlay({
         >
           <TerrainScene
             place={place}
+            evidenceGround={evidenceGround}
             timeRef={timeRef}
             onReady={onReady}
             onProgress={(loaded, total) =>
@@ -246,9 +314,50 @@ export default function DescentOverlay({
           onEnded={() => setPhase("arrival")}
           onError={() => {
             setVideoFailed(true);
-            setPhase("people");
+            setPhase(afterGround);
           }}
         />
+      )}
+
+      {/* Dated satellite evidence: the same ground before and after. */}
+      {phase === "evidence" && evidence && (
+        <div className="absolute inset-0 bg-gray-900">
+          {record ? (
+            <BeforeAfter
+              evidence={evidence}
+              record={record}
+              fill
+              autoplay={mode !== "still"}
+            />
+          ) : (
+            <p
+              role="status"
+              className="absolute inset-0 flex items-center justify-center text-sm text-gray-300"
+            >
+              Loading satellite views of {evidence.place}
+            </p>
+          )}
+          <div className="pointer-events-none absolute bottom-24 left-4 right-4 max-w-md border border-gray-200 bg-white/95 p-5 sm:bottom-10 sm:left-10 sm:right-auto sm:p-6">
+            <StatusLabel status={crisis.status} />
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight">
+              {evidence.place}
+            </h2>
+            <p className="mt-1 text-base text-gray-600">{evidence.region}</p>
+            <p className="mt-4 text-sm leading-relaxed text-gray-700">
+              {evidence.shows}
+            </p>
+            <p className="mt-3 text-xs text-gray-500">
+              Drag the divider to compare the two days.
+            </p>
+            <button
+              type="button"
+              onClick={() => setPhase("people")}
+              className="pointer-events-auto mt-4 flex min-h-11 items-center justify-between gap-3 border border-gray-900 bg-white px-4 py-2 text-sm font-semibold hover:bg-gray-50"
+            >
+              The people affected <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
       )}
 
       {/* Photographs, stacked for a crossfade. */}
@@ -271,12 +380,13 @@ export default function DescentOverlay({
         </div>
       )}
 
-      {/* Haze: covers the handoff from the globe and lifts as the dive begins. */}
+      {/* Haze: covers the handoff from the globe and lifts as the dive begins.
+          Gone once the ground is done, whichever way the dive got there. */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-white"
         style={{
-          opacity: haze,
+          opacity: groundDone ? 0 : haze,
           transition: `opacity ${phase === "approach" ? APPROACH_MS : 2200}ms ${phase === "approach" ? "ease-in" : "ease-out"}`,
         }}
       />
@@ -344,7 +454,9 @@ export default function DescentOverlay({
           </>
         ) : phase === "dive" || phase === "arrival" ? (
           <>
-            {IMAGERY_CREDIT}
+            {evidenceGround
+              ? `Ground: Copernicus Sentinel-2, ${evidenceGround.credit}. Surroundings: ${IMAGERY_CREDIT}`
+              : IMAGERY_CREDIT}
             <br />
             {TERRAIN_CREDIT} · {BUILDINGS_CREDIT}
           </>

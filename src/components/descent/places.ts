@@ -19,6 +19,10 @@ export interface DescentPlace {
   caption: string;
   /** Light and air of the place; the defaults are a clear temperate afternoon. */
   atmosphere?: Partial<Atmosphere>;
+  /** Height the dive ends at, in km. A city wants 0.16; a camp or a valley more. */
+  endAltitudeKm?: number;
+  /** Camera pitch at the end, degrees below level. */
+  endPitch?: number;
 }
 
 /**
@@ -50,13 +54,13 @@ export const DEFAULT_ATMOSPHERE: Atmosphere = {
 export const DESCENT_PLACES: Record<string, DescentPlace> = {
   sudan: {
     slug: "sudan",
-    place: "Khartoum",
-    lat: 15.603,
-    lng: 32.527,
-    heading: 155,
-    elevation: 380,
+    place: "Zamzam camp",
+    lat: 13.49,
+    lng: 25.31,
+    heading: 20,
+    elevation: 720,
     caption:
-      "The capital, where the Blue and White Nile meet. Fighting began here in April 2023 and millions of residents have fled.",
+      "South of El Fasher in North Darfur. Famine was confirmed here in August 2024, and in April 2025 the camp was overrun and largely emptied.",
     // Late afternoon in the dry season: a low sun through Saharan dust.
     atmosphere: {
       hour: 16.6,
@@ -65,6 +69,9 @@ export const DESCENT_PLACES: Record<string, DescentPlace> = {
       zenith: "#6d8fb3",
       visibilityKm: 32,
     },
+    // The camp is kilometres across, so the dive ends high enough to see it whole.
+    endAltitudeKm: 0.9,
+    endPitch: -16,
   },
 };
 

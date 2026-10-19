@@ -40,6 +40,33 @@ const TERRAIN = { z: 12, n: 4 };
 /** Tiles to load in total; used for the progress figure. */
 export const TILE_COUNT =
   FAR.n ** 2 + MID.n ** 2 + NEAR.n ** 2 + LANDING.n ** 2 + TERRAIN.n ** 2;
+/** With a dated image for the ground, the landing tiles are not fetched. */
+const TILE_COUNT_WITH_EVIDENCE = TILE_COUNT - LANDING.n ** 2 + 1;
+
+const KM_PER_DEG_LAT = 110.574;
+const kmPerDegLng = (lat: number) =>
+  111.32 * Math.cos((lat * Math.PI) / 180);
+
+/**
+ * A dated satellite image to lay over the ground at the place, so the dive
+ * lands on the same frame the evidence comparison starts from.
+ */
+export interface EvidenceGround {
+  url: string;
+  /** [west, south, east, north] in degrees. */
+  bbox: [number, number, number, number];
+  credit: string;
+}
+
+function loadImage(url: string): Promise<HTMLImageElement> {
+  return new Promise((resolve, reject) => {
+    const image = new Image();
+    image.crossOrigin = "anonymous";
+    image.onload = () => resolve(image);
+    image.onerror = () => reject(new Error(`could not load ${url}`));
+    image.src = url;
+  });
+}
 
 /* ── Camera path ─────────────────────────────────────────────────────────── */
 const START_ALTITUDE_KM = 20;
@@ -151,8 +178,11 @@ interface Built {
   targetHeightKm: number;
 }
 
-function makeTexture(canvas: HTMLCanvasElement, anisotropy: number) {
-  const texture = new THREE.CanvasTexture(canvas);
+function makeTexture(
+  source: HTMLCanvasElement | HTMLImageElement,
+  anisotropy: number,
+) {
+  const texture = new THREE.CanvasTexture(source);
   texture.colorSpace = THREE.SRGBColorSpace;
   texture.anisotropy = anisotropy;
   texture.minFilter = THREE.LinearMipmapLinearFilter;
@@ -162,7 +192,7 @@ function makeTexture(canvas: HTMLCanvasElement, anisotropy: number) {
 
 /** A square of ground lying in the XZ plane, with heights from the grid. */
 function makeGround(
-  patch: Patch,
+  patch: Pick<Patch, "sizeKm" | "centreX" | "centreZ">,
   segments: number,
   grid: HeightGrid | null,
   baseKm: number,
@@ -191,6 +221,7 @@ async function build(
   place: DescentPlace,
   anisotropy: number,
   onProgress: () => void,
+  evidenceGround?: EvidenceGround,
 ): Promise<Built> {
   const { lat, lng } = place;
   const terrainPatch = makePatch(lat, lng, TERRAIN.z, TERRAIN.n);
@@ -208,23 +239,73 @@ async function build(
   const nearPatch = makePatch(lat, lng, NEAR.z, NEAR.n);
   const landingPatch = makePatch(lat, lng, LANDING.z, LANDING.n);
 
-  const [grid, farCanvas, midCanvas, nearCanvas, landingCanvas, buildingsFile] =
-    await Promise.all([
-      loadTerrain(terrainPatch, onProgress),
-      loadImagery(farPatch, onProgress),
-      loadImagery(midPatch, onProgress),
-      loadImagery(nearPatch, onProgress),
-      loadImagery(landingPatch, onProgress),
-      loadBuildingsFile(place.slug),
-    ]);
+  const [
+    grid,
+    farCanvas,
+    midCanvas,
+    nearCanvas,
+    landingCanvas,
+    evidenceImage,
+    buildingsFile,
+  ] = await Promise.all([
+    loadTerrain(terrainPatch, onProgress),
+    loadImagery(farPatch, onProgress),
+    loadImagery(midPatch, onProgress),
+    loadImagery(nearPatch, onProgress),
+    // The dated image replaces the finest undated tiles.
+    evidenceGround ? null : loadImagery(landingPatch, onProgress),
+    evidenceGround
+      ? loadImage(evidenceGround.url).then((image) => {
+          onProgress();
+          return image;
+        })
+      : null,
+    loadBuildingsFile(place.slug),
+  ]);
 
   const baseKm = place.elevation / 1000;
   const buildings = buildingsFile
-    ? buildBuildings(buildingsFile, grid, [
-        { canvas: landingCanvas, patch: landingPatch },
-        { canvas: nearCanvas, patch: nearPatch },
-      ])
+    ? buildBuildings(
+        buildingsFile,
+        grid,
+        [
+          landingCanvas
+            ? { canvas: landingCanvas, patch: landingPatch }
+            : null,
+          { canvas: nearCanvas, patch: nearPatch },
+        ].filter((source): source is NonNullable<typeof source> => !!source),
+      )
     : null;
+
+  // The dated image, placed by its own bounds in the local frame.
+  let topLevel: GroundLevel;
+  if (evidenceGround && evidenceImage) {
+    const [west, south, east, north] = evidenceGround.bbox;
+    const centreLat = (south + north) / 2;
+    const centreLng = (west + east) / 2;
+    const patch = {
+      sizeKm: (east - west) * kmPerDegLng(centreLat),
+      centreX: (centreLng - lng) * kmPerDegLng(lat),
+      centreZ: -(centreLat - lat) * KM_PER_DEG_LAT,
+    };
+    topLevel = {
+      geometry: makeGround(patch, 128, grid, baseKm),
+      texture: makeTexture(evidenceImage, anisotropy),
+      position: new THREE.Vector3(patch.centreX, 0.006, patch.centreZ),
+      lit: true,
+    };
+  } else {
+    topLevel = {
+      geometry: makeGround(landingPatch, 96, grid, baseKm),
+      texture: makeTexture(landingCanvas as HTMLCanvasElement, anisotropy),
+      position: new THREE.Vector3(
+        landingPatch.centreX,
+        0.006,
+        landingPatch.centreZ,
+      ),
+      lit: true,
+    };
+  }
 
   return {
     targetHeightKm: sampleHeight(grid, 0, 0) / 1000,
@@ -252,28 +333,26 @@ async function build(
         ),
         lit: true,
       },
-      {
-        geometry: makeGround(landingPatch, 96, grid, baseKm),
-        texture: makeTexture(landingCanvas, anisotropy),
-        position: new THREE.Vector3(
-          landingPatch.centreX,
-          0.006,
-          landingPatch.centreZ,
-        ),
-        lit: true,
-      },
+      topLevel,
     ],
   };
 }
 
 interface GroundProps {
   place: DescentPlace;
+  evidenceGround?: EvidenceGround;
   timeRef: MutableRefObject<number>;
   onReady: () => void;
   onProgress?: (loaded: number, total: number) => void;
 }
 
-function Ground({ place, timeRef, onReady, onProgress }: GroundProps) {
+function Ground({
+  place,
+  evidenceGround,
+  timeRef,
+  onReady,
+  onProgress,
+}: GroundProps) {
   const { gl, camera } = useThree();
   const [built, setBuilt] = useState<Built | null>(null);
   const target = useRef(new THREE.Vector3());
@@ -282,11 +361,17 @@ function Ground({ place, timeRef, onReady, onProgress }: GroundProps) {
   useEffect(() => {
     let cancelled = false;
     let loaded = 0;
+    const total = evidenceGround ? TILE_COUNT_WITH_EVIDENCE : TILE_COUNT;
     const anisotropy = Math.min(8, gl.capabilities.getMaxAnisotropy());
-    build(place, anisotropy, () => {
-      loaded += 1;
-      onProgress?.(loaded, TILE_COUNT);
-    })
+    build(
+      place,
+      anisotropy,
+      () => {
+        loaded += 1;
+        onProgress?.(loaded, total);
+      },
+      evidenceGround,
+    )
       .then((result) => {
         if (cancelled) return;
         setBuilt(result);
@@ -318,10 +403,12 @@ function Ground({ place, timeRef, onReady, onProgress }: GroundProps) {
     const u = clamp01(ms / DIVE_MS);
     const t = easeInOutSine(u);
     const after = Math.max(0, ms - DIVE_MS);
+    const endAltitude = place.endAltitudeKm ?? END_ALTITUDE_KM;
+    const endPitch = place.endPitch ?? END_PITCH;
     const altitude =
-      START_ALTITUDE_KM * Math.pow(END_ALTITUDE_KM / START_ALTITUDE_KM, t) +
+      START_ALTITUDE_KM * Math.pow(endAltitude / START_ALTITUDE_KM, t) +
       BOB_KM * Math.sin((after / BOB_PERIOD_MS) * Math.PI * 2);
-    const pitch = toRadians(START_PITCH + (END_PITCH - START_PITCH) * t);
+    const pitch = toRadians(START_PITCH + (endPitch - START_PITCH) * t);
     const drift = (after / 1000) * DRIFT_DEG_PER_S;
     const heading = toRadians(place.heading + HEADING_SWING * (1 - t) + drift);
     const distance = altitude / Math.tan(-pitch);
@@ -430,6 +517,8 @@ function Sky({ air }: { air: Air }) {
 
 export interface TerrainSceneProps {
   place: DescentPlace;
+  /** Dated image to land on instead of the finest undated tiles. */
+  evidenceGround?: EvidenceGround;
   /** Milliseconds since the dive began, read every frame. */
   timeRef: MutableRefObject<number>;
   onReady: () => void;

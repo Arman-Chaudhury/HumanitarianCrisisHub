@@ -8,6 +8,9 @@ import CrisisPhotos from "@/components/explorer/CrisisPhotos";
 import StatusLabel from "@/components/explorer/StatusLabel";
 import LatestUpdates from "@/components/explorer/LatestUpdates";
 import LiveIndicators from "@/components/LiveIndicators";
+import SatelliteEvidence from "@/components/evidence/SatelliteEvidence";
+import { getEvidence } from "@/components/evidence/evidence";
+import { getEvidenceRecord } from "@/lib/evidence";
 
 interface CrisisPageProps {
   params: { slug: string };
@@ -45,6 +48,8 @@ export async function generateMetadata({
 export default function CrisisPage({ params }: CrisisPageProps) {
   const crisis = getCrisisBySlug(params.slug);
   if (!crisis) notFound();
+  const evidence = getEvidence(crisis.slug);
+  const evidenceRecord = evidence ? getEvidenceRecord(crisis.slug) : null;
 
   const reviewed = new Date(crisis.lastUpdated).toLocaleDateString("en-US", {
     year: "numeric",
@@ -102,6 +107,9 @@ export default function CrisisPage({ params }: CrisisPageProps) {
       <section aria-label="Key statistics" className="my-10">
         <StatsBar stats={crisis.stats} />
       </section>
+      {evidence && evidenceRecord && (
+        <SatelliteEvidence evidence={evidence} record={evidenceRecord} />
+      )}
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <section id="background" className="scroll-mt-24">
           <h2 className="mb-5 text-2xl font-semibold text-gray-900">
