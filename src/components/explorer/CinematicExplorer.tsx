@@ -249,7 +249,8 @@ export default function CinematicExplorer({
         intro < 0.01 ? "hidden" : "visible";
     }
     if (hintRef.current) hintRef.current.style.opacity = String(hint);
-    if (nightRef.current) nightRef.current.style.opacity = String(1 - settle);
+    // The backdrop stays dark through the whole stage, including the settled
+    // explorer, so nothing flips from dark to light while scrolling.
     if (frameRef.current) frameRef.current.style.opacity = String(settle);
     if (controlsRef.current) controlsRef.current.style.opacity = String(settle);
     if (panelRef.current) {
@@ -383,7 +384,7 @@ export default function CinematicExplorer({
     >
       <div
         ref={stageRef}
-        className="sticky overflow-hidden bg-white"
+        className="sticky overflow-hidden bg-globe-night"
         style={{
           top: headerHeight,
           height: `calc(100vh - ${headerHeight}px)`,
@@ -401,7 +402,7 @@ export default function CinematicExplorer({
               <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]">
                 <div
                   ref={slotRef}
-                  className="border-r border-gray-200 bg-globe-day"
+                  className="border-r border-gray-200 bg-globe-night"
                 />
                 <aside
                   ref={panelRef}
@@ -452,15 +453,15 @@ export default function CinematicExplorer({
           className="pointer-events-none absolute z-20 opacity-0"
         >
           <div className="absolute left-5 top-5">
-            <p className="text-sm font-semibold text-gray-900">
+            <p className="text-sm font-semibold text-white">
               Global crisis explorer
             </p>
-            <p className="mt-1 text-xs text-gray-600">
+            <p className="mt-1 text-xs text-gray-300">
               {crises.length} documented crises
             </p>
           </div>
           <div className="absolute inset-x-5 bottom-5 flex items-center justify-between gap-4">
-            <p className="text-xs text-gray-600">
+            <p className="text-xs text-gray-300">
               Drag to rotate · Select a marker
             </p>
             <div

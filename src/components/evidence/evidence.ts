@@ -25,6 +25,12 @@ export interface Evidence {
   after: string;
   /** What the viewer can see change between the two, in plain words. */
   shows: string;
+  /**
+   * The subject of the comparison. The change highlight is computed only
+   * inside this circle, so ordinary seasonal change in the surrounding
+   * farmland does not drown the place itself.
+   */
+  focus: { lat: number; lng: number; radiusKm: number; label: string };
   /** Reporting the captions rest on. */
   sources: EvidenceSource[];
 }
@@ -59,6 +65,7 @@ export const EVIDENCE: Record<string, Evidence> = {
       "Twelve days after the Rapid Support Forces overran the camp in a four-day assault. Famine had been confirmed here the previous August.",
     shows:
       "The dark mass left of centre is the camp. In the later image its southern quarters are broken up and darkened where shelters burned, and most residents had fled toward Tawila and El Fasher.",
+    focus: { lat: 13.494, lng: 25.3, radiusKm: 2.7, label: "the camp" },
     sources: [
       {
         label: "IPC Famine Review Committee, Zamzam camp, August 2024",

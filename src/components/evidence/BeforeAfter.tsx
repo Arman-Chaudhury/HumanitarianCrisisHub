@@ -8,6 +8,102 @@ import {
   type EvidenceRecord,
 } from "./evidence";
 
+/** Working size of the change computation; coarser than the image, which also smooths speckle. */
+const MASK_SIZE = 384;
+/** Brightness change, on a 0 to 1 scale, below which a pixel counts as unchanged. */
+const CHANGE_FLOOR = 0.08;
+/** Change at which the tint reaches full strength. */
+const CHANGE_CEILING = 0.22;
+
+/**
+ * Returns a data URL of a transparent image that tints, in one colour, the
+ * ground inside the focus circle whose brightness changed between the two
+ * scenes. Each scene is first scaled to the same mean brightness, so a hazier
+ * or sunnier day does not read as change; then small differences are
+ * discarded and the rest is blurred a little so single-pixel noise does not
+ * show. Outside the focus the mask is clear: that ground changes with the
+ * seasons, and it is not the subject.
+ */
+function computeChangeMask(
+  before: HTMLImageElement,
+  after: HTMLImageElement,
+  record: EvidenceRecord,
+  focus: Evidence["focus"],
+): string | null {
+  // The focus circle in mask pixels.
+  const [west, south, east, north] = record.bbox;
+  const size = MASK_SIZE;
+  const fx = ((focus.lng - west) / (east - west)) * size;
+  const fy = ((north - focus.lat) / (north - south)) * size;
+  const radius = (focus.radiusKm / record.sizeKm) * size;
+  const feather = radius * 0.15;
+  const read = (image: HTMLImageElement) => {
+    const canvas = document.createElement("canvas");
+    canvas.width = size;
+    canvas.height = size;
+    const context = canvas.getContext("2d", { willReadFrequently: true });
+    if (!context) return null;
+    context.drawImage(image, 0, 0, size, size);
+    const { data } = context.getImageData(0, 0, size, size);
+    const luma = new Float32Array(size * size);
+    let total = 0;
+    for (let i = 0; i < luma.length; i++) {
+      const value =
+        (0.299 * data[i * 4] + 0.587 * data[i * 4 + 1] + 0.114 * data[i * 4 + 2]) /
+        255;
+      luma[i] = value;
+      total += value;
+    }
+    return { luma, mean: total / luma.length };
+  };
+  const a = read(before);
+  const b = read(after);
+  if (!a || !b) return null;
+
+  // Signed difference, each image normalised to its own mean brightness.
+  const diff = new Float32Array(size * size);
+  for (let i = 0; i < diff.length; i++) {
+    diff[i] = b.luma[i] / b.mean - a.luma[i] / a.mean;
+  }
+  // 3x3 box blur to drop speckle.
+  const blurred = new Float32Array(size * size);
+  for (let y = 1; y < size - 1; y++) {
+    for (let x = 1; x < size - 1; x++) {
+      let sum = 0;
+      for (let dy = -1; dy <= 1; dy++) {
+        for (let dx = -1; dx <= 1; dx++) sum += diff[(y + dy) * size + x + dx];
+      }
+      blurred[y * size + x] = sum / 9;
+    }
+  }
+
+  const out = document.createElement("canvas");
+  out.width = size;
+  out.height = size;
+  const context = out.getContext("2d");
+  if (!context) return null;
+  const image = context.createImageData(size, size);
+  for (let i = 0; i < blurred.length; i++) {
+    const magnitude = Math.abs(blurred[i]);
+    if (magnitude < CHANGE_FLOOR) continue;
+    const x = i % size;
+    const y = (i - x) / size;
+    const distance = Math.hypot(x - fx, y - fy);
+    if (distance > radius) continue;
+    const inside = Math.min(1, (radius - distance) / feather);
+    const strength = Math.min(
+      1,
+      (magnitude - CHANGE_FLOOR) / (CHANGE_CEILING - CHANGE_FLOOR),
+    );
+    image.data[i * 4] = 225;
+    image.data[i * 4 + 1] = 29;
+    image.data[i * 4 + 2] = 72;
+    image.data[i * 4 + 3] = Math.round((110 + 145 * strength) * inside);
+  }
+  context.putImageData(image, 0, 0);
+  return out.toDataURL("image/png");
+}
+
 interface BeforeAfterProps {
   evidence: Evidence;
   record: EvidenceRecord;
@@ -40,6 +136,34 @@ export default function BeforeAfter({
   const [position, setPosition] = useState(autoplay ? 0 : 50);
   const [dragging, setDragging] = useState(false);
   const touchedRef = useRef(false);
+  const [highlight, setHighlight] = useState(true);
+  const [changeMask, setChangeMask] = useState<string | null>(null);
+
+  /* ── Where the ground changed, computed from the two scenes themselves:
+   * pixels whose brightness moved by more than the noise, after each image
+   * is normalised for the overall difference in light between the days. ── */
+  useEffect(() => {
+    let cancelled = false;
+    const load = (src: string) =>
+      new Promise<HTMLImageElement>((resolve, reject) => {
+        const image = new Image();
+        image.onload = () => resolve(image);
+        image.onerror = reject;
+        image.src = src;
+      });
+    Promise.all([
+      load(evidenceImagePath(evidence.slug, "before")),
+      load(evidenceImagePath(evidence.slug, "after")),
+    ])
+      .then(([before, after]) => {
+        if (cancelled) return;
+        setChangeMask(computeChangeMask(before, after, record, evidence.focus));
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [evidence.slug, evidence.focus, record]);
 
   /* ── One sweep from left to right, cancelled by any interaction. ── */
   useEffect(() => {
@@ -91,9 +215,9 @@ export default function BeforeAfter({
 
   const beforeDate = formatEvidenceDate(record.before.date);
   const afterDate = formatEvidenceDate(record.after.date);
-  const imageClass = fill
-    ? "absolute inset-0 h-full w-full object-cover"
-    : "absolute inset-0 h-full w-full object-cover";
+  // A modest contrast lift for display only; the files are the raw scenes.
+  const imageClass =
+    "absolute inset-0 h-full w-full object-cover [filter:contrast(1.18)_saturate(1.12)]";
 
   return (
     <div
@@ -122,6 +246,15 @@ export default function BeforeAfter({
           draggable={false}
           className={imageClass}
         />
+        {highlight && changeMask && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={changeMask}
+            alt="Ground that changed between the two dates, tinted red"
+            draggable={false}
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+        )}
       </div>
 
       {/* Date labels: each sits over the image it describes. Full-screen, they
@@ -158,10 +291,31 @@ export default function BeforeAfter({
         </span>
       </button>
 
-      {/* Scale and credit. */}
-      <p className="pointer-events-none absolute bottom-2 left-3 bg-white/85 px-2 py-1 text-[11px] text-gray-800">
-        {evidence.sizeKm} km across · {record.nativeResolutionM} m per pixel
-      </p>
+      {/* Change toggle, scale and credit. */}
+      <div className="absolute bottom-2 left-3 flex flex-wrap items-center gap-2">
+        {changeMask && (
+          <button
+            type="button"
+            aria-pressed={highlight}
+            onPointerDown={(event) => event.stopPropagation()}
+            onClick={() => setHighlight((current) => !current)}
+            className={`flex min-h-9 items-center gap-2 border px-2.5 text-[12px] font-medium ${highlight ? "border-gray-900 bg-white text-gray-900" : "border-gray-300 bg-white/85 text-gray-700"}`}
+          >
+            <span
+              aria-hidden="true"
+              className="inline-block h-3 w-3 rounded-sm"
+              style={{ background: "rgba(225,29,72,0.75)" }}
+            />
+            Highlight change
+          </button>
+        )}
+        <p className="pointer-events-none bg-white/85 px-2 py-1 text-[11px] text-gray-800">
+          {evidence.sizeKm} km across · {record.nativeResolutionM} m per pixel
+          {highlight && changeMask
+            ? ` · red: ground in ${evidence.focus.label} whose brightness changed, computed from the two scenes`
+            : ""}
+        </p>
+      </div>
       <p className="pointer-events-none absolute bottom-2 right-3 max-w-[55%] bg-white/85 px-2 py-1 text-right text-[11px] text-gray-800">
         {record.credit}
       </p>
