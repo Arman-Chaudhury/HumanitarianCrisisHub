@@ -26,6 +26,18 @@
     "cloudCover": 3.49,
     "platform": "Sentinel-2C"
   },
+  "context": {
+    "bbox": [
+      25.1517277,
+      13.205310506817153,
+      25.521246966561907,
+      13.5670592
+    ],
+    "sizeKm": 40,
+    "pixels": 1536,
+    "metresPerPixel": 26,
+    "date": "2023-04-06"
+  },
   "source": "Copernicus Sentinel-2, via Microsoft Planetary Computer",
   "credit": "Contains modified Copernicus Sentinel data 2026",
   "fetched": "2026-10-19"

@@ -46,6 +46,14 @@ export interface EvidenceRecord {
   nativeResolutionM: number;
   before: { date: string; sceneId: string; cloudCover: number; platform: string };
   after: { date: string; sceneId: string; cloudCover: number; platform: string };
+  /** Wider view from the "before" day, flown over in the descent. */
+  context?: {
+    bbox: [number, number, number, number];
+    sizeKm: number;
+    pixels: number;
+    metresPerPixel: number;
+    date: string;
+  };
   source: string;
   credit: string;
   fetched: string;
@@ -87,7 +95,10 @@ export function getEvidence(slug: string): Evidence | undefined {
   return EVIDENCE[slug];
 }
 
-export function evidenceImagePath(slug: string, which: "before" | "after") {
+export function evidenceImagePath(
+  slug: string,
+  which: "before" | "after" | "context",
+) {
   return `/evidence/${slug}-${which}.png`;
 }
 

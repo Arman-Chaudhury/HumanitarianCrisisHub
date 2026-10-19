@@ -57,7 +57,8 @@ export const DESCENT_PLACES: Record<string, DescentPlace> = {
     place: "Zamzam camp",
     lat: 13.49,
     lng: 25.31,
-    heading: 20,
+    // Looking south-west across the camp toward the open desert.
+    heading: 200,
     elevation: 720,
     caption:
       "South of El Fasher in North Darfur. Famine was confirmed here in August 2024, and in April 2025 the camp was overrun and largely emptied.",
@@ -69,9 +70,10 @@ export const DESCENT_PLACES: Record<string, DescentPlace> = {
       zenith: "#6d8fb3",
       visibilityKm: 32,
     },
-    // The camp is kilometres across, so the dive ends high enough to see it whole.
-    endAltitudeKm: 0.9,
-    endPitch: -16,
+    // Low and nearly level: the camp is flat ground, and only foreshortening
+    // and haze give it depth.
+    endAltitudeKm: 0.45,
+    endPitch: -11,
   },
 };
 

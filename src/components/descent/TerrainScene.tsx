@@ -56,6 +56,24 @@ export interface EvidenceGround {
   /** [west, south, east, north] in degrees. */
   bbox: [number, number, number, number];
   credit: string;
+  /** Wider view from the same day, replacing the undated tiles around the place. */
+  context?: { url: string; bbox: [number, number, number, number] };
+}
+
+/** A square of ground placed by its geographic bounds in the local frame. */
+function patchFromBbox(
+  bbox: [number, number, number, number],
+  lat: number,
+  lng: number,
+) {
+  const [west, south, east, north] = bbox;
+  const centreLat = (south + north) / 2;
+  const centreLng = (west + east) / 2;
+  return {
+    sizeKm: (east - west) * kmPerDegLng(centreLat),
+    centreX: (centreLng - lng) * kmPerDegLng(lat),
+    centreZ: -(centreLat - lat) * KM_PER_DEG_LAT,
+  };
 }
 
 function loadImage(url: string): Promise<HTMLImageElement> {
@@ -239,6 +257,12 @@ async function build(
   const nearPatch = makePatch(lat, lng, NEAR.z, NEAR.n);
   const landingPatch = makePatch(lat, lng, LANDING.z, LANDING.n);
 
+  const context = evidenceGround?.context;
+  const counted = (url: string) =>
+    loadImage(url).then((image) => {
+      onProgress();
+      return image;
+    });
   const [
     grid,
     farCanvas,
@@ -246,20 +270,18 @@ async function build(
     nearCanvas,
     landingCanvas,
     evidenceImage,
+    contextImage,
     buildingsFile,
   ] = await Promise.all([
     loadTerrain(terrainPatch, onProgress),
     loadImagery(farPatch, onProgress),
-    loadImagery(midPatch, onProgress),
-    loadImagery(nearPatch, onProgress),
-    // The dated image replaces the finest undated tiles.
+    // A dated context view replaces the middle and near undated tiles, and
+    // the dated place view replaces the finest ones.
+    context ? null : loadImagery(midPatch, onProgress),
+    context ? null : loadImagery(nearPatch, onProgress),
     evidenceGround ? null : loadImagery(landingPatch, onProgress),
-    evidenceGround
-      ? loadImage(evidenceGround.url).then((image) => {
-          onProgress();
-          return image;
-        })
-      : null,
+    evidenceGround ? counted(evidenceGround.url) : null,
+    context ? counted(context.url) : null,
     loadBuildingsFile(place.slug),
   ]);
 
@@ -272,24 +294,50 @@ async function build(
           landingCanvas
             ? { canvas: landingCanvas, patch: landingPatch }
             : null,
-          { canvas: nearCanvas, patch: nearPatch },
+          nearCanvas ? { canvas: nearCanvas, patch: nearPatch } : null,
         ].filter((source): source is NonNullable<typeof source> => !!source),
       )
     : null;
 
+  // The middle ground: the dated context view, or the undated tiles.
+  const middleLevels: GroundLevel[] =
+    context && contextImage
+      ? [
+          (() => {
+            const patch = patchFromBbox(context.bbox, lat, lng);
+            return {
+              geometry: makeGround(patch, 256, grid, baseKm),
+              texture: makeTexture(contextImage, anisotropy),
+              position: new THREE.Vector3(patch.centreX, 0.002, patch.centreZ),
+              lit: true,
+            };
+          })(),
+        ]
+      : [
+          {
+            geometry: makeGround(midPatch, 256, grid, baseKm),
+            texture: makeTexture(midCanvas as HTMLCanvasElement, anisotropy),
+            position: new THREE.Vector3(midPatch.centreX, 0, midPatch.centreZ),
+            lit: false,
+          },
+          {
+            geometry: makeGround(nearPatch, 192, grid, baseKm),
+            texture: makeTexture(nearCanvas as HTMLCanvasElement, anisotropy),
+            position: new THREE.Vector3(
+              nearPatch.centreX,
+              0.003,
+              nearPatch.centreZ,
+            ),
+            lit: true,
+          },
+        ];
+
   // The dated image, placed by its own bounds in the local frame.
   let topLevel: GroundLevel;
   if (evidenceGround && evidenceImage) {
-    const [west, south, east, north] = evidenceGround.bbox;
-    const centreLat = (south + north) / 2;
-    const centreLng = (west + east) / 2;
-    const patch = {
-      sizeKm: (east - west) * kmPerDegLng(centreLat),
-      centreX: (centreLng - lng) * kmPerDegLng(lat),
-      centreZ: -(centreLat - lat) * KM_PER_DEG_LAT,
-    };
+    const patch = patchFromBbox(evidenceGround.bbox, lat, lng);
     topLevel = {
-      geometry: makeGround(patch, 128, grid, baseKm),
+      geometry: makeGround(patch, 192, grid, baseKm),
       texture: makeTexture(evidenceImage, anisotropy),
       position: new THREE.Vector3(patch.centreX, 0.006, patch.centreZ),
       lit: true,
@@ -317,22 +365,7 @@ async function build(
         position: new THREE.Vector3(farPatch.centreX, 0, farPatch.centreZ),
         lit: false,
       },
-      {
-        geometry: makeGround(midPatch, 256, grid, baseKm),
-        texture: makeTexture(midCanvas, anisotropy),
-        position: new THREE.Vector3(midPatch.centreX, 0, midPatch.centreZ),
-        lit: false,
-      },
-      {
-        geometry: makeGround(nearPatch, 192, grid, baseKm),
-        texture: makeTexture(nearCanvas, anisotropy),
-        position: new THREE.Vector3(
-          nearPatch.centreX,
-          0.003,
-          nearPatch.centreZ,
-        ),
-        lit: true,
-      },
+      ...middleLevels,
       topLevel,
     ],
   };
@@ -361,7 +394,11 @@ function Ground({
   useEffect(() => {
     let cancelled = false;
     let loaded = 0;
-    const total = evidenceGround ? TILE_COUNT_WITH_EVIDENCE : TILE_COUNT;
+    const total = evidenceGround?.context
+      ? FAR.n ** 2 + TERRAIN.n ** 2 + 2
+      : evidenceGround
+        ? TILE_COUNT_WITH_EVIDENCE
+        : TILE_COUNT;
     const anisotropy = Math.min(8, gl.capabilities.getMaxAnisotropy());
     build(
       place,
@@ -437,11 +474,23 @@ function Ground({
           receiveShadow={level.lit}
         >
           {/* Satellite imagery already carries the sun's shading, so the
-              outer levels are unlit; the inner ones take building shadows. */}
+              outer levels are unlit; the inner ones take building shadows.
+              Each level is pulled slightly toward the camera in depth, so a
+              finer level never pokes through the one laid over it. */}
           {level.lit ? (
-            <meshLambertMaterial map={level.texture} />
+            <meshLambertMaterial
+              map={level.texture}
+              polygonOffset
+              polygonOffsetFactor={-2 * index}
+              polygonOffsetUnits={-2 * index}
+            />
           ) : (
-            <meshBasicMaterial map={level.texture} />
+            <meshBasicMaterial
+              map={level.texture}
+              polygonOffset
+              polygonOffsetFactor={-2 * index}
+              polygonOffsetUnits={-2 * index}
+            />
           )}
         </mesh>
       ))}

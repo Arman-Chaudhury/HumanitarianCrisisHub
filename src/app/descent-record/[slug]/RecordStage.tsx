@@ -60,6 +60,12 @@ export default function RecordStage({
             url: evidenceImagePath(evidence.slug, "before"),
             bbox: record.bbox,
             credit: record.credit,
+            context: record.context
+              ? {
+                  url: evidenceImagePath(evidence.slug, "context"),
+                  bbox: record.context.bbox,
+                }
+              : undefined,
           });
         }
       })

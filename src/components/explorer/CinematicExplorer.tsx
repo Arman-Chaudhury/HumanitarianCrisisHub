@@ -384,7 +384,7 @@ export default function CinematicExplorer({
     >
       <div
         ref={stageRef}
-        className="sticky overflow-hidden bg-globe-night"
+        className="sticky overflow-hidden bg-white"
         style={{
           top: headerHeight,
           height: `calc(100vh - ${headerHeight}px)`,
@@ -402,7 +402,7 @@ export default function CinematicExplorer({
               <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]">
                 <div
                   ref={slotRef}
-                  className="border-r border-gray-200 bg-globe-night"
+                  className="border-r border-gray-200 bg-globe-day"
                 />
                 <aside
                   ref={panelRef}
@@ -453,15 +453,15 @@ export default function CinematicExplorer({
           className="pointer-events-none absolute z-20 opacity-0"
         >
           <div className="absolute left-5 top-5">
-            <p className="text-sm font-semibold text-white">
+            <p className="text-sm font-semibold text-gray-900">
               Global crisis explorer
             </p>
-            <p className="mt-1 text-xs text-gray-300">
+            <p className="mt-1 text-xs text-gray-600">
               {crises.length} documented crises
             </p>
           </div>
           <div className="absolute inset-x-5 bottom-5 flex items-center justify-between gap-4">
-            <p className="text-xs text-gray-300">
+            <p className="text-xs text-gray-600">
               Drag to rotate · Select a marker
             </p>
             <div
@@ -493,22 +493,22 @@ export default function CinematicExplorer({
           ref={headlineRef}
           className="pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-start px-6 pt-12 text-center"
         >
-          <h1 className="text-4xl font-semibold leading-tight tracking-tight text-white xl:text-[52px]">
+          <h1 className="text-4xl font-semibold leading-tight tracking-tight text-gray-900 xl:text-[52px]">
             {crises.length} Humanitarian Crises
             <span className="block font-normal">
               What is happening, and how to help.
             </span>
           </h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-gray-300">
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-gray-700">
             Sourced briefings on humanitarian emergencies, with organizations
             working alongside the people affected.
           </p>
-          <p className="mt-4 text-sm text-gray-400">Scroll to explore</p>
+          <p className="mt-4 text-sm text-gray-500">Scroll to explore</p>
         </div>
 
         <p
           ref={hintRef}
-          className="pointer-events-none absolute inset-x-0 bottom-8 z-20 text-center text-sm text-gray-400 opacity-0"
+          className="pointer-events-none absolute inset-x-0 bottom-8 z-20 text-center text-sm text-gray-600 opacity-0"
         >
           Drag to rotate. Select a marker, or keep scrolling.
         </p>

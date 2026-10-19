@@ -5,11 +5,17 @@
  *
  *   public/evidence/<slug>-before.png
  *   public/evidence/<slug>-after.png
+ *   public/evidence/<slug>-context.png   wider view from the "before" day
  *   public/evidence/<slug>.json
  *
  * Usage:
  *   node scripts/fetch-evidence.mjs <slug> --lat 13.49 --lng 25.31 --km 10 \
- *     --before 2023-02-01/2023-04-30 --after 2025-04-20/2025-06-30 [--px 1536]
+ *     --before 2023-02-01/2023-04-30 --after 2025-04-20/2025-06-30 \
+ *     [--px 1536] [--context-km 40]
+ *
+ * The context view is the ground the descent flies over around the place.
+ * It comes from the same "before" scene; if a centred box of that size would
+ * cross the scene's edge, it is slid within the scene so it stays one image.
  *
  * Each window is searched for clear scenes whose footprint contains the whole
  * box, so the picture is one image taken on one day, never a mosaic. The
@@ -36,6 +42,9 @@ const lat = Number(option("lat"));
 const lng = Number(option("lng"));
 const km = Number(option("km") ?? 10);
 const px = Number(option("px") ?? 1536);
+const contextKm = Number(option("context-km") ?? km * 4);
+/** Coarser than the place view; it is seen from further away and must load fast. */
+const contextPx = 1536;
 const before = option("before");
 const after = option("after");
 if (!slug || !Number.isFinite(lat) || !Number.isFinite(lng) || !before || !after) {
@@ -45,18 +54,33 @@ if (!slug || !Number.isFinite(lat) || !Number.isFinite(lng) || !before || !after
   process.exit(1);
 }
 
-/** Square box of `km` on a side centred on the point, in degrees. */
-const halfLat = km / 2 / 110.574;
-const halfLng = km / 2 / (111.32 * Math.cos((lat * Math.PI) / 180));
-const bbox = [lng - halfLng, lat - halfLat, lng + halfLng, lat + halfLat];
+/** Square box of `size` km on a side centred on the point, in degrees. */
+function boxAround(size) {
+  const halfLat = size / 2 / 110.574;
+  const halfLng = size / 2 / (111.32 * Math.cos((lat * Math.PI) / 180));
+  return [lng - halfLng, lat - halfLat, lng + halfLng, lat + halfLat];
+}
+const bbox = boxAround(km);
 
-function contains(sceneBbox) {
+function contains(sceneBbox, box = bbox) {
   return (
-    sceneBbox[0] <= bbox[0] &&
-    sceneBbox[1] <= bbox[1] &&
-    sceneBbox[2] >= bbox[2] &&
-    sceneBbox[3] >= bbox[3]
+    sceneBbox[0] <= box[0] &&
+    sceneBbox[1] <= box[1] &&
+    sceneBbox[2] >= box[2] &&
+    sceneBbox[3] >= box[3]
   );
+}
+
+/** Slides a box inside the scene's bounds, keeping its size. */
+function slideInto(box, sceneBbox) {
+  const width = box[2] - box[0];
+  const height = box[3] - box[1];
+  if (width > sceneBbox[2] - sceneBbox[0] || height > sceneBbox[3] - sceneBbox[1]) {
+    throw new Error("context box is larger than the scene; lower --context-km");
+  }
+  const west = Math.min(Math.max(box[0], sceneBbox[0]), sceneBbox[2] - width);
+  const south = Math.min(Math.max(box[1], sceneBbox[1]), sceneBbox[3] - height);
+  return [west, south, west + width, south + height];
 }
 
 async function findScene(window, label) {
@@ -89,8 +113,8 @@ async function findScene(window, label) {
   return scene;
 }
 
-async function download(scene, path) {
-  const url = `${DATA}/${bbox.join(",")}/${px}x${px}.png?collection=${COLLECTION}&item=${scene.id}&assets=visual`;
+async function download(scene, path, box = bbox, pixels = px) {
+  const url = `${DATA}/${box.join(",")}/${pixels}x${pixels}.png?collection=${COLLECTION}&item=${scene.id}&assets=visual`;
   const response = await fetch(url);
   if (!response.ok) throw new Error(`image fetch failed: ${response.status}`);
   writeFileSync(path, Buffer.from(await response.arrayBuffer()));
@@ -113,9 +137,11 @@ const [beforeScene, afterScene] = await Promise.all([
 ]);
 console.log(`before: ${beforeScene.properties.datetime.slice(0, 10)} ${beforeScene.id}`);
 console.log(`after:  ${afterScene.properties.datetime.slice(0, 10)} ${afterScene.id}`);
+const contextBox = slideInto(boxAround(contextKm), beforeScene.bbox);
 await Promise.all([
   download(beforeScene, `public/evidence/${slug}-before.png`),
   download(afterScene, `public/evidence/${slug}-after.png`),
+  download(beforeScene, `public/evidence/${slug}-context.png`, contextBox, contextPx),
 ]);
 
 const year = new Date().getUTCFullYear();
@@ -132,6 +158,13 @@ writeFileSync(
       nativeResolutionM: 10,
       before: describe(beforeScene),
       after: describe(afterScene),
+      context: {
+        bbox: contextBox,
+        sizeKm: contextKm,
+        pixels: contextPx,
+        metresPerPixel: Number(((contextKm * 1000) / contextPx).toFixed(1)),
+        date: beforeScene.properties.datetime.slice(0, 10),
+      },
       source: "Copernicus Sentinel-2, via Microsoft Planetary Computer",
       credit: `Contains modified Copernicus Sentinel data ${year}`,
       fetched: new Date().toISOString().slice(0, 10),

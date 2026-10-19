@@ -251,6 +251,12 @@ export default function DescentOverlay({
           url: evidenceImagePath(evidence.slug, "before"),
           bbox: record.bbox,
           credit: record.credit,
+          context: record.context
+            ? {
+                url: evidenceImagePath(evidence.slug, "context"),
+                bbox: record.context.bbox,
+              }
+            : undefined,
         }
       : undefined;
   const showVideo = mode === "video" && !groundDone && !videoFailed;

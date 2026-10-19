@@ -146,7 +146,7 @@ export default function EarthLayers({ groupRef, children, lite = false }: EarthL
 
           // Thin daylight rim where the atmosphere is seen edge-on.
           float fresnel = pow(1.0 - max(dot(n, v), 0.0), 3.5);
-          col += vec3(0.32, 0.55, 1.0) * fresnel * lit * 0.55;
+          col += vec3(0.32, 0.55, 1.0) * fresnel * lit * 0.35;
 
           gl_FragColor = vec4(col, uFade);
           #include <tonemapping_fragment>
@@ -156,56 +156,6 @@ export default function EarthLayers({ groupRef, children, lite = false }: EarthL
     });
   }, [dayMap, nightMap, specularMap]);
 
-  // The air seen edge-on: a shell just outside the surface, drawn from the
-  // inside so only its rim shows, brightest on the sunlit limb and fading
-  // through the terminator. This is most of what makes the globe look round.
-  const atmosphereMaterial = useMemo(
-    () =>
-      new THREE.ShaderMaterial({
-        side: THREE.BackSide,
-        transparent: true,
-        depthWrite: false,
-        blending: THREE.AdditiveBlending,
-        uniforms: {
-          uSunDir: { value: SUN_DIR.clone() },
-          uFade: { value: 0 },
-        },
-        vertexShader: /* glsl */ `
-          varying vec3 vNormal;
-          varying vec3 vView;
-          void main() {
-            vNormal = normalize(normalMatrix * normal);
-            vec4 mv = modelViewMatrix * vec4(position, 1.0);
-            vView = normalize(-mv.xyz);
-            gl_Position = projectionMatrix * mv;
-          }
-        `,
-        fragmentShader: /* glsl */ `
-          uniform vec3 uSunDir;
-          uniform float uFade;
-          varying vec3 vNormal;
-          varying vec3 vView;
-          void main() {
-            vec3 n = normalize(vNormal);
-            vec3 v = normalize(vView);
-            // Seen from inside, the shell's far wall is hit at a grazing
-            // angle just outside the globe's edge and squarely further out,
-            // so the glow is strongest against the limb and fades outward.
-            float grazing = 1.0 - abs(dot(n, v));
-            float rim = pow(grazing, 4.0);
-            float lit = smoothstep(-0.35, 0.25, dot(n, normalize(uSunDir)));
-            vec3 col = mix(vec3(0.18, 0.4, 0.95), vec3(0.45, 0.68, 1.0), rim);
-            // Colour and alpha scale together, so where there is no glow the
-            // transparent canvas stays transparent over the page backdrop.
-            float strength = rim * lit * uFade;
-            gl_FragColor = vec4(col * 1.15, 1.0) * strength;
-            #include <tonemapping_fragment>
-            #include <colorspace_fragment>
-          }
-        `,
-      }),
-    [],
-  );
 
   // Swap in the large day map once it arrives. Changing a uniform's value
   // does not rebuild the shader, so this is free.
@@ -220,7 +170,6 @@ export default function EarthLayers({ groupRef, children, lite = false }: EarthL
     if (surfaceMaterial) {
       const u = surfaceMaterial.uniforms.uFade;
       u.value = Math.min(1, u.value + delta * 1.2);
-      atmosphereMaterial.uniforms.uFade.value = u.value;
     }
     if (cloudsRef.current) {
       // Clouds drift slightly faster than the surface
@@ -254,14 +203,6 @@ export default function EarthLayers({ groupRef, children, lite = false }: EarthL
 
         {children}
       </group>
-
-      {/* Atmosphere shell, outside the clouds. Skipped on the lite path. */}
-      {!lite && surfaceMaterial && (
-        <mesh renderOrder={2}>
-          <sphereGeometry args={[2.11, 96, 96]} />
-          <primitive object={atmosphereMaterial} attach="material" />
-        </mesh>
-      )}
 
       {/* Cloud layer — rotates faster and outside the rotating group so
           its motion is independent of the hotspot rotation. */}
