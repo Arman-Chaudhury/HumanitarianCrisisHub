@@ -23,6 +23,13 @@ export interface DescentPlace {
   endAltitudeKm?: number;
   /** Camera pitch at the end, degrees below level. */
   endPitch?: number;
+  /**
+   * Finest undated imagery to lay over the place itself, as a Web Mercator
+   * zoom and a side length in tiles. Worth setting where the tile service
+   * carries sub-metre imagery that the dated scene cannot match; the credit
+   * line says so.
+   */
+  sharp?: { z: number; n: number };
 }
 
 /**
@@ -70,10 +77,13 @@ export const DESCENT_PLACES: Record<string, DescentPlace> = {
       zenith: "#6d8fb3",
       visibilityKm: 32,
     },
-    // Low and nearly level: the camp is flat ground, and only foreshortening
-    // and haze give it depth.
-    endAltitudeKm: 0.45,
-    endPitch: -11,
+    // Looking well down at the camp: the ground here is flat, so its depth
+    // comes from the detail of the shelters and compounds, not from relief.
+    endAltitudeKm: 0.9,
+    endPitch: -42,
+    // Esri carries roughly 1 m imagery of the camp at zoom 17 (blank beyond);
+    // 16 tiles make about 4.7 km, enough to hold the whole camp.
+    sharp: { z: 17, n: 16 },
   },
 };
 

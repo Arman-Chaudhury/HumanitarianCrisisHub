@@ -461,7 +461,7 @@ export default function DescentOverlay({
         ) : phase === "dive" || phase === "arrival" ? (
           <>
             {evidenceGround
-              ? `Ground: Copernicus Sentinel-2, ${evidenceGround.credit}. Surroundings: ${IMAGERY_CREDIT}`
+              ? `${place.sharp ? "Camp (undated): " + IMAGERY_CREDIT + ". " : ""}Ground: Copernicus Sentinel-2, ${evidenceGround.credit}. Surroundings: ${IMAGERY_CREDIT}`
               : IMAGERY_CREDIT}
             <br />
             {TERRAIN_CREDIT} · {BUILDINGS_CREDIT}

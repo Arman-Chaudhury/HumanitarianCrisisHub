@@ -96,7 +96,11 @@ async function eachTile(
   await Promise.all(Array.from({ length: concurrency }, worker));
 }
 
-/** Stitches the patch's imagery into one canvas. Missing tiles stay haze-grey. */
+/**
+ * Stitches the patch's imagery into one canvas. A tile the service lacks is
+ * filled from the quarter of its parent tile that covers the same ground, so
+ * a gap in the finest imagery shows coarser ground rather than a hole.
+ */
 export async function loadImagery(
   patch: Patch,
   onProgress?: () => void,
@@ -109,7 +113,25 @@ export async function loadImagery(
   context.fillRect(0, 0, canvas.width, canvas.height);
   await eachTile(patch, 6, async (x, y, column, row) => {
     const image = await loadImage(IMAGERY_URL(patch.z, x, y));
-    if (image) context.drawImage(image, column * TILE_PX, row * TILE_PX);
+    if (image) {
+      context.drawImage(image, column * TILE_PX, row * TILE_PX);
+    } else if (patch.z > 0) {
+      const parent = await loadImage(IMAGERY_URL(patch.z - 1, x >> 1, y >> 1));
+      if (parent) {
+        const half = TILE_PX / 2;
+        context.drawImage(
+          parent,
+          (x & 1) * half,
+          (y & 1) * half,
+          half,
+          half,
+          column * TILE_PX,
+          row * TILE_PX,
+          TILE_PX,
+          TILE_PX,
+        );
+      }
+    }
     onProgress?.();
   });
   return canvas;

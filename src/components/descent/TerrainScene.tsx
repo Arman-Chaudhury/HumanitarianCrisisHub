@@ -86,6 +86,79 @@ function loadImage(url: string): Promise<HTMLImageElement> {
   });
 }
 
+/**
+ * Blends a sharp undated patch into the dated ground beneath it: its colour
+ * balance is matched to the dated image over the same ground (a gain per
+ * channel, nothing more), and its edges fade out so the join does not show.
+ */
+function blendIntoGround(
+  canvas: HTMLCanvasElement,
+  patch: Pick<Patch, "sizeKm" | "centreX" | "centreZ">,
+  ground: HTMLImageElement,
+  groundPatch: Pick<Patch, "sizeKm" | "centreX" | "centreZ">,
+  featherFraction: number,
+) {
+  const SAMPLE = 64;
+  const mean = (
+    source: CanvasImageSource,
+    sx: number,
+    sy: number,
+    sw: number,
+    sh: number,
+  ) => {
+    const small = document.createElement("canvas");
+    small.width = small.height = SAMPLE;
+    const context = small.getContext("2d", { willReadFrequently: true });
+    if (!context) return null;
+    context.drawImage(source, sx, sy, sw, sh, 0, 0, SAMPLE, SAMPLE);
+    const pixels = context.getImageData(0, 0, SAMPLE, SAMPLE).data;
+    const sum = [0, 0, 0];
+    for (let i = 0; i < pixels.length; i += 4) {
+      sum[0] += pixels[i];
+      sum[1] += pixels[i + 1];
+      sum[2] += pixels[i + 2];
+    }
+    return sum.map((value) => value / (SAMPLE * SAMPLE));
+  };
+  // The part of the dated image under this patch.
+  const scale = ground.naturalWidth / groundPatch.sizeKm;
+  const groundLeft = groundPatch.centreX - groundPatch.sizeKm / 2;
+  const groundTop = groundPatch.centreZ - groundPatch.sizeKm / 2;
+  const left = (patch.centreX - patch.sizeKm / 2 - groundLeft) * scale;
+  const top = (patch.centreZ - patch.sizeKm / 2 - groundTop) * scale;
+  const side = patch.sizeKm * scale;
+  const want = mean(ground, left, top, side, side);
+  const have = mean(canvas, 0, 0, canvas.width, canvas.height);
+  const gain =
+    want && have
+      ? want.map((w, i) =>
+          Math.min(1.6, Math.max(0.6, w / Math.max(1, have[i]))),
+        )
+      : [1, 1, 1];
+
+  const context = canvas.getContext("2d", { willReadFrequently: true });
+  if (!context) return;
+  const { width, height } = canvas;
+  const image = context.getImageData(0, 0, width, height);
+  const pixels = image.data;
+  const feather = Math.max(1, Math.round(width * featherFraction));
+  for (let y = 0; y < height; y++) {
+    const edgeY = Math.min(y, height - 1 - y);
+    for (let x = 0; x < width; x++) {
+      const i = (y * width + x) * 4;
+      pixels[i] = Math.min(255, pixels[i] * gain[0]);
+      pixels[i + 1] = Math.min(255, pixels[i + 1] * gain[1]);
+      pixels[i + 2] = Math.min(255, pixels[i + 2] * gain[2]);
+      const edge = Math.min(edgeY, x, width - 1 - x);
+      if (edge < feather) {
+        const t = edge / feather;
+        pixels[i + 3] = Math.round(255 * t * t * (3 - 2 * t));
+      }
+    }
+  }
+  context.putImageData(image, 0, 0);
+}
+
 /* ── Camera path ─────────────────────────────────────────────────────────── */
 const START_ALTITUDE_KM = 20;
 /** Low enough that buildings stand against the skyline. */
@@ -188,6 +261,8 @@ interface GroundLevel {
   position: THREE.Vector3;
   /** Lit and shadowed; only the inner levels, where buildings stand. */
   lit: boolean;
+  /** Has faded edges, so it is drawn with alpha over the level beneath. */
+  transparent?: boolean;
 }
 
 interface Built {
@@ -256,6 +331,9 @@ async function build(
   const farPatch = makePatch(lat, lng, FAR.z, FAR.n);
   const nearPatch = makePatch(lat, lng, NEAR.z, NEAR.n);
   const landingPatch = makePatch(lat, lng, LANDING.z, LANDING.n);
+  const sharpPatch = place.sharp
+    ? makePatch(lat, lng, place.sharp.z, place.sharp.n)
+    : null;
 
   const context = evidenceGround?.context;
   const counted = (url: string) =>
@@ -271,6 +349,7 @@ async function build(
     landingCanvas,
     evidenceImage,
     contextImage,
+    sharpCanvas,
     buildingsFile,
   ] = await Promise.all([
     loadTerrain(terrainPatch, onProgress),
@@ -282,6 +361,7 @@ async function build(
     evidenceGround ? null : loadImagery(landingPatch, onProgress),
     evidenceGround ? counted(evidenceGround.url) : null,
     context ? counted(context.url) : null,
+    sharpPatch ? loadImagery(sharpPatch, onProgress) : null,
     loadBuildingsFile(place.slug),
   ]);
 
@@ -355,6 +435,32 @@ async function build(
     };
   }
 
+  // The sharpest imagery there is of the place itself, over everything else,
+  // toned and feathered to sit in the dated ground around it.
+  const sharpLevels: GroundLevel[] = [];
+  if (sharpPatch && sharpCanvas) {
+    if (evidenceGround && evidenceImage) {
+      blendIntoGround(
+        sharpCanvas,
+        sharpPatch,
+        evidenceImage,
+        patchFromBbox(evidenceGround.bbox, lat, lng),
+        0.1,
+      );
+    }
+    sharpLevels.push({
+      geometry: makeGround(sharpPatch, 128, grid, baseKm),
+      texture: makeTexture(sharpCanvas, anisotropy),
+      position: new THREE.Vector3(
+        sharpPatch.centreX,
+        0.009,
+        sharpPatch.centreZ,
+      ),
+      lit: true,
+      transparent: true,
+    });
+  }
+
   return {
     targetHeightKm: sampleHeight(grid, 0, 0) / 1000,
     buildings,
@@ -367,6 +473,7 @@ async function build(
       },
       ...middleLevels,
       topLevel,
+      ...sharpLevels,
     ],
   };
 }
@@ -394,11 +501,12 @@ function Ground({
   useEffect(() => {
     let cancelled = false;
     let loaded = 0;
-    const total = evidenceGround?.context
-      ? FAR.n ** 2 + TERRAIN.n ** 2 + 2
-      : evidenceGround
-        ? TILE_COUNT_WITH_EVIDENCE
-        : TILE_COUNT;
+    const total =
+      (evidenceGround?.context
+        ? FAR.n ** 2 + TERRAIN.n ** 2 + 2
+        : evidenceGround
+          ? TILE_COUNT_WITH_EVIDENCE
+          : TILE_COUNT) + (place.sharp ? place.sharp.n ** 2 : 0);
     const anisotropy = Math.min(8, gl.capabilities.getMaxAnisotropy());
     build(
       place,
@@ -480,6 +588,7 @@ function Ground({
           {level.lit ? (
             <meshLambertMaterial
               map={level.texture}
+              transparent={!!level.transparent}
               polygonOffset
               polygonOffsetFactor={-2 * index}
               polygonOffsetUnits={-2 * index}
