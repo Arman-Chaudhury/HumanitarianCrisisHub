@@ -65,3 +65,44 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--text-dim);
 }
+
+/* The globe stage draws its own cursor: a cream point that opens into a
+   glass lens over the Earth. The system cursor is hidden only while the
+   point is drawing. */
+.hide-cursor,
+.hide-cursor * {
+  cursor: none !important;
+}
+.stage-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 50px;
+  height: 50px;
+  z-index: 2147483647;
+  pointer-events: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 999px;
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.25),
+    inset 0 -1px 2px rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: brightness(1.12) saturate(1.15);
+  -webkit-backdrop-filter: brightness(1.12) saturate(1.15);
+  will-change: transform;
+  contain: layout style;
+  transition:
+    background-color 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+.stage-cursor.point {
+  background: rgba(255, 253, 226, 0.92);
+  border-color: transparent;
+  box-shadow: 0 0 8px rgba(255, 253, 226, 0.5);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.stage-cursor[hidden] {
+  display: none;
+}

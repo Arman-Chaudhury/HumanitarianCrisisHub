@@ -80,6 +80,8 @@ interface CinematicGlobeProps {
   onFocusExtent?: (extent: number) => void;
   /** Mobile profile: day-map only, lower DPR, camera starts orbital. */
   lite?: boolean;
+  /** Fetch the 8192-pixel surface map as well; for a globe filling a large screen. */
+  uhd?: boolean;
   /** Mount OrbitControls while interactive (off on touch so pages still scroll). */
   allowDrag?: boolean;
   /** Render hotspot name labels. */
@@ -388,6 +390,7 @@ function RotatingScene({
   outlines,
   onSelectCrisis,
   lite = false,
+  uhd = false,
   autoRotate = true,
 }: RotatingSceneProps) {
   const groupRef = useRef<THREE.Group | null>(null);
@@ -407,7 +410,7 @@ function RotatingScene({
   const outline = selected && outlines?.[selected.slug];
 
   return (
-    <EarthLayers groupRef={groupRef} lite={lite}>
+    <EarthLayers groupRef={groupRef} lite={lite} uhd={uhd}>
       {selected && outline && interactive && (
         <CrisisOutline
           key={selected.slug}
@@ -440,6 +443,7 @@ export default function CinematicGlobe({
   onSelectCrisis,
   onFocusExtent,
   lite = false,
+  uhd = false,
   allowDrag = true,
   showLabels = true,
   paused = false,
@@ -553,6 +557,7 @@ export default function CinematicGlobe({
           outlines={outlines}
           onSelectCrisis={selectAndFocus}
           lite={lite}
+          uhd={uhd}
           autoRotate={autoRotate}
         />
       </Suspense>

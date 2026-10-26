@@ -5,7 +5,9 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Crisis } from "@/types/crisis";
 import {
+  GLOBE_RADIUS,
   ORBITAL_DISTANCE,
+  ORBITAL_FOV,
   ZOOM_MAX,
   ZOOM_MIN,
   type LabelBounds,
@@ -15,6 +17,7 @@ import { STATUS_COLORS, STATUS_LABELS } from "@/lib/statusColors";
 import { APPROACH_MS, getDescentPlace } from "@/components/descent/places";
 import type { CrisisStatus } from "@/types/crisis";
 import Dossier from "./Dossier";
+import StageCursor from "./StageCursor";
 import StageSearch from "./StageSearch";
 import { hashForSlug, slugFromHash, stageUrl } from "./stageLink";
 
@@ -220,6 +223,22 @@ export default function StageExplorer({ crises, active }: StageExplorerProps) {
     [open],
   );
 
+  // Whether a point on the page lies on the Earth's disc: the globe's centre
+  // is the stage's centre moved by the view shift, and its apparent radius
+  // follows from the camera distance the zoom is heading for.
+  const hitGlobe = useCallback((clientX: number, clientY: number) => {
+    const stage = stageRef.current;
+    if (!stage) return false;
+    const box = stage.getBoundingClientRect();
+    const cx = box.left + box.width / 2 - viewShiftRef.current.x;
+    const cy = box.top + box.height / 2;
+    const distance = zoomTargetRef.current;
+    const angular = Math.asin(Math.min(1, GLOBE_RADIUS / distance));
+    const halfFov = (ORBITAL_FOV * Math.PI) / 360;
+    const radius = (box.height / 2) * (Math.tan(angular) / Math.tan(halfFov));
+    return Math.hypot(clientX - cx, clientY - cy) <= radius;
+  }, []);
+
   const zoom = (factor: number) => {
     zoomTargetRef.current = clamp(
       zoomTargetRef.current * factor,
@@ -274,6 +293,7 @@ export default function StageExplorer({ crises, active }: StageExplorerProps) {
             focusNonce={focusNonce}
             interactive
             startOrbital
+            uhd
             allowDrag
             autoRotate={!selectedSlug}
             paused={!inView}
@@ -382,6 +402,8 @@ export default function StageExplorer({ crises, active }: StageExplorerProps) {
           onClose={closeDescent}
         />
       )}
+
+      {active && <StageCursor stageRef={stageRef} hitGlobe={hitGlobe} />}
     </section>
   );
 }

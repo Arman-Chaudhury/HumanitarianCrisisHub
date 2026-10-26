@@ -23,6 +23,11 @@ import { TEXTURE_PATHS } from "./textures";
  */
 const SUN_DIR = new THREE.Vector3(1.0, 0.4, 0.35).normalize();
 
+/** Cloud cover from orbit, and the camera distances it fades across. */
+const CLOUDS_OPACITY = 0.55;
+const CLOUDS_FULL = 7.0;
+const CLOUDS_GONE = 4.2;
+
 function useOptionalTexture(
   url: string | null,
   colorSpace: THREE.ColorSpace = THREE.SRGBColorSpace,
@@ -60,11 +65,23 @@ interface EarthLayersProps {
   children?: React.ReactNode;
   /** Day map only — skips night/normal/specular/clouds to spare mobile GPUs. */
   lite?: boolean;
+  /** Also fetch the 8192-pixel map, for a globe that fills a large screen. */
+  uhd?: boolean;
 }
 
-export default function EarthLayers({ groupRef, children, lite = false }: EarthLayersProps) {
+export default function EarthLayers({
+  groupRef,
+  children,
+  lite = false,
+  uhd = false,
+}: EarthLayersProps) {
   const dayMap = useOptionalTexture(TEXTURE_PATHS.day);
   const dayHdMap = useOptionalTexture(lite ? null : TEXTURE_PATHS.dayHd);
+  // The finest map waits for the large one, so the surface sharpens in steps
+  // rather than fetching 6 MB before anything better than 2K is shown.
+  const dayUhdMap = useOptionalTexture(
+    !lite && uhd && dayHdMap ? TEXTURE_PATHS.dayUhd : null,
+  );
   // The water mask is data, not colour: keep it linear.
   const specularMap = useOptionalTexture(
     lite ? null : TEXTURE_PATHS.specular,
@@ -157,15 +174,16 @@ export default function EarthLayers({ groupRef, children, lite = false }: EarthL
   }, [dayMap, nightMap, specularMap]);
 
 
-  // Swap in the large day map once it arrives. Changing a uniform's value
+  // Swap in the finest day map that has arrived. Changing a uniform's value
   // does not rebuild the shader, so this is free.
   useEffect(() => {
-    if (surfaceMaterial && dayHdMap) {
-      surfaceMaterial.uniforms.uDay.value = dayHdMap;
+    const best = dayUhdMap ?? dayHdMap;
+    if (surfaceMaterial && best) {
+      surfaceMaterial.uniforms.uDay.value = best;
     }
-  }, [surfaceMaterial, dayHdMap]);
+  }, [surfaceMaterial, dayHdMap, dayUhdMap]);
 
-  useFrame((_state, delta) => {
+  useFrame((state, delta) => {
     // Ease the surface and clouds in once their textures have resolved.
     if (surfaceMaterial) {
       const u = surfaceMaterial.uniforms.uFade;
@@ -175,7 +193,15 @@ export default function EarthLayers({ groupRef, children, lite = false }: EarthL
       // Clouds drift slightly faster than the surface
       cloudsRef.current.rotation.y += delta * 0.063;
       const m = cloudsRef.current.material as THREE.MeshBasicMaterial;
-      m.opacity = Math.min(0.55, m.opacity + delta * 0.35);
+      // The cloud map is 2K: fine from orbit, a smear up close. It thins out
+      // as the camera closes in, so a zoomed-in country shows its ground.
+      const distance = state.camera.position.length();
+      const far = Math.min(
+        1,
+        Math.max(0, (distance - CLOUDS_GONE) / (CLOUDS_FULL - CLOUDS_GONE)),
+      );
+      const target = CLOUDS_OPACITY * far;
+      m.opacity += (target - m.opacity) * Math.min(1, delta * 2);
     }
   });
 
