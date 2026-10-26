@@ -92,6 +92,15 @@ interface CinematicGlobeProps {
   viewShiftRef?: MutableRefObject<ViewShift>;
   /** Restricts hotspot labels to part of the canvas. */
   labelBoundsRef?: MutableRefObject<LabelBounds | null>;
+  /** Start the camera in orbit, at full quality, with no horizon opening. */
+  startOrbital?: boolean;
+  /**
+   * A crisis the host wants centred and framed, chosen somewhere other than
+   * on the globe (a search, a link). Bump focusNonce to ask again for the
+   * same crisis.
+   */
+  focusSlug?: string | null;
+  focusNonce?: number;
 }
 
 /**
@@ -437,6 +446,9 @@ export default function CinematicGlobe({
   autoRotate = true,
   viewShiftRef,
   labelBoundsRef,
+  startOrbital = false,
+  focusSlug = null,
+  focusNonce = 0,
 }: CinematicGlobeProps) {
   // Registry of hotspot scene nodes (for world-position lookups) and the
   // planner-approved set of visible labels — both mutable, read every frame.
@@ -484,10 +496,23 @@ export default function CinematicGlobe({
     [onSelectCrisis, onFocusExtent, zoomTargetRef],
   );
 
+  // A crisis chosen off the globe is framed the same way as a clicked marker.
+  // FocusRig keeps asking each frame until the marker's node exists, so this
+  // also works for a crisis named in the address before the scene is built.
+  useEffect(() => {
+    if (!focusSlug || !interactive) return;
+    focusSlugRef.current = focusSlug;
+    holdRef.current = true;
+    const extent = outlinesRef.current?.[focusSlug]?.extent ?? 8;
+    if (onFocusExtent) onFocusExtent(extent);
+    else zoomTargetRef.current = fitDistance(extent);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focusSlug, focusNonce, interactive]);
+
   return (
     <Canvas
       camera={
-        lite
+        lite || startOrbital
           ? {
               position: [ORBITAL_POS.x, ORBITAL_POS.y, ORBITAL_POS.z],
               fov: ORBITAL_FOV,

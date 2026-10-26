@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { Crisis } from "@/types/crisis";
-import CinematicExplorer from "./CinematicExplorer";
+import StageExplorer from "./StageExplorer";
 import Explorer from "./Explorer";
 
 /**
@@ -49,9 +49,9 @@ function PlainHome({ crises }: { crises: Crisis[] }) {
 }
 
 /**
- * Chooses between the full-screen opening that settles into the explorer and
- * the explorer on its own. The opening needs a desktop pointer, room on
- * screen, motion allowed, and WebGL.
+ * Chooses between the full-screen globe stage and the explorer in normal page
+ * flow. The stage needs a desktop pointer, room on screen, motion allowed,
+ * and WebGL.
  */
 export default function HomeExperience({ crises }: { crises: Crisis[] }) {
   const [mode, setMode] = useState<Mode>("unknown");
@@ -69,7 +69,7 @@ export default function HomeExperience({ crises }: { crises: Crisis[] }) {
     <>
       {mode !== "plain" && (
         <div className="hidden cinematic:block">
-          <CinematicExplorer crises={crises} active={mode === "cinematic"} />
+          <StageExplorer crises={crises} active={mode === "cinematic"} />
         </div>
       )}
       {mode !== "cinematic" && (

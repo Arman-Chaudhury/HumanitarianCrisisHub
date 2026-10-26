@@ -3,13 +3,17 @@ import type { Crisis } from "@/types/crisis";
 interface CrisisPhotosProps {
   crisis: Crisis;
   compact?: boolean;
+  /** Dark when the photographs sit on the globe stage's glass panel. */
+  tone?: "light" | "dark";
 }
 
 export default function CrisisPhotos({
   crisis,
   compact = false,
+  tone = "light",
 }: CrisisPhotosProps) {
   if (!crisis.photos?.length) return null;
+  const dark = tone === "dark";
 
   return (
     <div
@@ -34,12 +38,14 @@ export default function CrisisPhotos({
               className={`w-full object-cover ${compact ? "aspect-[16/9]" : index === 0 ? "aspect-[4/3] md:aspect-[2/1]" : "aspect-[4/3]"}`}
             />
             {credit && (
-              <figcaption className="mt-2 text-xs leading-relaxed text-gray-600">
+              <figcaption
+                className={`mt-2 text-xs leading-relaxed ${dark ? "text-white/55" : "text-gray-600"}`}
+              >
                 <a
                   href={credit.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="underline underline-offset-2 hover:text-gray-900"
+                  className={`underline underline-offset-2 ${dark ? "hover:text-white" : "hover:text-gray-900"}`}
                 >
                   {credit.artist}
                 </a>
