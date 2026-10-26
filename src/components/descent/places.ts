@@ -98,7 +98,7 @@ export function descentVideoPath(slug: string): string {
 
 /* Timings shared by the globe approach and the overlay. */
 export const APPROACH_MS = 2400;
-export const DIVE_MS = 8500;
+export const DIVE_MS = 9500;
 export const ARRIVAL_HOLD_MS = 2600;
 export const PHOTO_MS = 3600;
 

@@ -14,7 +14,14 @@ function formatReviewDate(isoDate: string): string {
 }
 
 /** Summary of the crisis currently selected on the globe. */
-export default function CrisisPanel({ crisis }: { crisis: Crisis }) {
+export default function CrisisPanel({
+  crisis,
+  onDescend,
+}: {
+  crisis: Crisis;
+  /** Opens the descent to a place in this crisis; absent when there is none. */
+  onDescend?: () => void;
+}) {
   return (
     <>
       <div aria-live="polite" aria-atomic="true">
@@ -58,6 +65,15 @@ export default function CrisisPanel({ crisis }: { crisis: Crisis }) {
       >
         Read full briefing <span aria-hidden="true">→</span>
       </Link>
+      {onDescend && (
+        <button
+          type="button"
+          onClick={onDescend}
+          className="mt-3 flex min-h-11 w-full items-center justify-between border border-gray-300 px-4 py-3 text-left text-sm font-medium text-gray-900 hover:bg-gray-50"
+        >
+          See the place from above <span aria-hidden="true">↘</span>
+        </button>
+      )}
       <div className="mt-6">
         <CrisisPhotos crisis={crisis} compact />
       </div>

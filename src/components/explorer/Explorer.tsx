@@ -1,9 +1,10 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import type { Crisis } from "@/types/crisis";
 import ExplorerGlobe from "./ExplorerGlobe";
+import { hashForSlug, slugFromHash } from "./stageLink";
 import CrisisPanel from "./CrisisPanel";
 import ExplorerLegend from "./ExplorerLegend";
 import { getDescentPlace } from "@/components/descent/places";
@@ -26,12 +27,27 @@ export default function Explorer({ crises }: { crises: Crisis[] }) {
   const [descentSlug, setDescentSlug] = useState<string | null>(null);
   const selected = crises.find((crisis) => crisis.slug === selectedSlug);
 
-  // A marker with a descent plays the recorded dive, or shows the
-  // photographs alone when the viewer prefers reduced motion.
+  // A link to one crisis (`#v=<slug>`) opens on it, and choosing one keeps
+  // the address shareable, the same as on the globe stage.
+  useEffect(() => {
+    const slug = slugFromHash(window.location.hash);
+    if (slug && crises.some((crisis) => crisis.slug === slug)) {
+      setSelectedSlug(slug);
+    }
+  }, [crises]);
+
   const selectCrisis = useCallback((slug: string) => {
     setSelectedSlug(slug);
-    if (getDescentPlace(slug)) setDescentSlug(slug);
+    window.history.replaceState(window.history.state, "", hashForSlug(slug));
   }, []);
+  // The descent is a choice made from the panel, never a consequence of a
+  // click on the globe: the recorded dive plays, or the photographs alone
+  // when the viewer prefers reduced motion.
+  const descend = useCallback(() => {
+    if (selectedSlug && getDescentPlace(selectedSlug)) {
+      setDescentSlug(selectedSlug);
+    }
+  }, [selectedSlug]);
 
   if (!selected) return null;
   const descentCrisis = descentSlug
@@ -56,7 +72,10 @@ export default function Explorer({ crises }: { crises: Crisis[] }) {
           aria-label="Selected crisis"
           className="min-w-0 bg-white p-6 lg:max-h-[720px] lg:overflow-y-auto"
         >
-          <CrisisPanel crisis={selected} />
+          <CrisisPanel
+            crisis={selected}
+            onDescend={getDescentPlace(selected.slug) ? descend : undefined}
+          />
         </aside>
       </div>
       <ExplorerLegend />
