@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, type RefObject } from "react";
+import { useEffect, useRef, useState, type RefObject } from "react";
+import { createPortal } from "react-dom";
 
 /* Sizes in px. The point is the cursor everywhere on the stage; it grows a
  * little over anything clickable and opens into a glass lens over the globe. */
@@ -28,6 +29,11 @@ export default function StageCursor({ stageRef, hitGlobe }: StageCursorProps) {
   const lensRef = useRef<HTMLDivElement>(null);
   const hitRef = useRef(hitGlobe);
   hitRef.current = hitGlobe;
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   useEffect(() => {
     const lens = lensRef.current;
@@ -153,7 +159,14 @@ export default function StageCursor({ stageRef, hitGlobe }: StageCursorProps) {
       document.removeEventListener("visibilitychange", onVisibility);
       fine.removeEventListener("change", hide);
     };
-  }, [stageRef]);
+  }, [stageRef, mounted]);
 
-  return <div ref={lensRef} className="stage-cursor point" aria-hidden="true" hidden />;
+  // On the body, not inside the stage: the stage is transformed to span the
+  // viewport, and a fixed element inside a transformed ancestor is placed
+  // relative to that ancestor, which put the point below the real pointer.
+  if (!mounted) return null;
+  return createPortal(
+    <div ref={lensRef} className="stage-cursor point" aria-hidden="true" hidden />,
+    document.body,
+  );
 }
