@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "crises": {
     "aboriginal-australians": [
       {
@@ -43,22 +43,22 @@
     ],
     "afghanistan": [
       {
-        "title": "IFRC Afghanistan Factsheet January to September 2026 Review",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/afghanistan/ifrc-afghanistan-factsheet-january-september-2026-review",
-        "source": "International Federation of Red Cross and Red Crescent Societies"
+        "title": "Media: The distance to care is growing for women in Afghanistan",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/afghanistan/media-distance-care-growing-women-afghanistan",
+        "source": "Médecins Sans Frontières"
       },
       {
-        "title": "Afghanistan Education Cluster: Monthly Education Cluster Meeting Minutes - Nov 2026 (02 Nov 2026)",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/afghanistan/afghanistan-education-cluster-monthly-education-cluster-meeting-minutes-nov-2026-02-nov-2026",
-        "source": "Education Cluster"
+        "title": "World: Ghiras Symposium | Issue 35 - Forgotten Crises: Has Humanitarian Aid Become Hostage to Media Attention?",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/ghiras-symposium-issue-35-forgotten-crises-has-humanitarian-aid-become-hostage-media-attention",
+        "source": "Qatar Charity"
       },
       {
-        "title": "Afghanistan Education Cluster: Monthly Education Cluster Meeting Minutes - Oct 2026 (05 Oct 2026)",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/afghanistan/afghanistan-education-cluster-monthly-education-cluster-meeting-minutes-oct-2026-05-oct-2026",
-        "source": "Education Cluster"
+        "title": "Afghanistan: Millions Face Harsh Afghan Winter as Funding Cuts Put Lives at Risk",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/afghanistan/millions-face-harsh-afghan-winter-funding-cuts-put-lives-risk",
+        "source": "World Food Programme"
       }
     ],
     "amazon-indigenous": [
@@ -83,6 +83,12 @@
     ],
     "balochistan": [
       {
+        "title": "Afghanistan: Asia - Food Security Outlook: High prices and livelihood disruptions limit seasonal food security improvements, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/afghanistan/asia-food-security-outlook-high-prices-and-livelihood-disruptions-limit-seasonal-food-security-improvements-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
+      },
+      {
         "title": "UNHCR Afghanistan Situation Regional Update October 2026",
         "date": "2026-11-27",
         "url": "https://reliefweb.int/report/afghanistan/unhcr-afghanistan-situation-regional-update-october-2026",
@@ -93,15 +99,15 @@
         "date": "2026-11-26",
         "url": "https://reliefweb.int/report/pakistan/coi-query-response-pakistan-security-situation-balochistan-province-january-2026-22-november-2026",
         "source": "European Union Agency for Asylum"
-      },
-      {
-        "title": "Pakistan: Inter-Agency Winterization Strategy 2026 - 2027",
-        "date": "2026-11-20",
-        "url": "https://reliefweb.int/report/pakistan/pakistan-inter-agency-winterization-strategy-2026-2027",
-        "source": "International Organization for Migration"
       }
     ],
     "bangladesh-climate": [
+      {
+        "title": "World: Ghiras Symposium | Issue 35 - Forgotten Crises: Has Humanitarian Aid Become Hostage to Media Attention?",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/ghiras-symposium-issue-35-forgotten-crises-has-humanitarian-aid-become-hostage-media-attention",
+        "source": "Qatar Charity"
+      },
       {
         "title": "Nepal: Asia and the Pacific | DG ECHO Civil Protection and Humanitarian Aid Operations from January 2026 to November 2026 - DG ECHO Daily Map | 26/11/2026",
         "date": "2026-11-26",
@@ -113,12 +119,6 @@
         "date": "2026-11-26",
         "url": "https://reliefweb.int/report/bangladesh/disaster-management-reference-handbook-november-2026-bangladesh",
         "source": "Center for Excellence in Disaster Management and Humanitarian Assistance"
-      },
-      {
-        "title": "World: COP31: Are we truly moving from commitments to delivery?",
-        "date": "2026-11-25",
-        "url": "https://reliefweb.int/report/world/cop31-are-we-truly-moving-commitments-delivery",
-        "source": "Concern Worldwide"
       }
     ],
     "belarus": [
@@ -143,125 +143,131 @@
     ],
     "burkina-faso": [
       {
-        "title": "World: Major new funding announced for Gavi’s malaria vaccine programme",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/world/major-new-funding-announced-gavis-malaria-vaccine-programme",
-        "source": "GAVI Alliance"
+        "title": "World: Ghiras Symposium | Issue 35 - Forgotten Crises: Has Humanitarian Aid Become Hostage to Media Attention?",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/ghiras-symposium-issue-35-forgotten-crises-has-humanitarian-aid-become-hostage-media-attention",
+        "source": "Qatar Charity"
       },
       {
-        "title": "Niger - mise à jour opérationnelle trimestrielle - juillet à septembre 2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/niger/niger-mise-jour-operationnelle-trimestrielle-juillet-septembre-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 1st December 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-1st-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "World: Mixed Migration Review 2026 - Migration in the age of polycrisis",
-        "date": "2026-11-26",
-        "url": "https://reliefweb.int/report/world/mixed-migration-review-2026-migration-age-polycrisis",
-        "source": "Mixed Migration Centre"
+        "title": "Burkina Faso: West Africa - Food Security Outlook: Conflict and El Niño production losses limit seasonal improvements across West Africa, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/burkina-faso/west-africa-food-security-outlook-conflict-and-el-nino-production-losses-limit-seasonal-improvements-across-west-africa-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
       }
     ],
     "cameroon": [
       {
-        "title": "UNHCR Nigeria Forcibly Displaced Populations Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-forcibly-displaced-populations-dashboard-1-november-2026",
+        "title": "CAR Dashboard VolRep - Année 2026 - 09 novembre 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/central-african-republic/car-dashboard-volrep-annee-2026-09-novembre-2026",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "UNHCR Lake Chad Basin: Nigerian Refugees & Repatriation Overview - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-lake-chad-basin-nigerian-refugees-repatriation-overview-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "World: Ghiras Symposium | Issue 35 - Forgotten Crises: Has Humanitarian Aid Become Hostage to Media Attention?",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/ghiras-symposium-issue-35-forgotten-crises-has-humanitarian-aid-become-hostage-media-attention",
+        "source": "Qatar Charity"
       },
       {
-        "title": "UNHCR Nigeria Refugees & Asylum-seekers Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-refugees-asylum-seekers-dashboard-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 1st December 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-1st-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
     "central-african-republic": [
       {
-        "title": "UNHCR Nigeria Refugees & Asylum-seekers Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-refugees-asylum-seekers-dashboard-1-november-2026",
+        "title": "CAR Dashboard VolRep - Année 2026 - 09 novembre 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/central-african-republic/car-dashboard-volrep-annee-2026-09-novembre-2026",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Sudan: El Niño suma nuevos puntos críticos del hambre mientras los conflictos siguen aumentando el riesgo de hambruna, advierten la FAO y WFP",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/sudan/el-nino-suma-nuevos-puntos-criticos-del-hambre-mientras-los-conflictos-siguen-aumentando-el-riesgo-de-hambruna-advierten-la-fao-y-wfp",
-        "source": "Food and Agriculture Organization of the United Nations"
+        "title": "CAR Dashboard VolRep - Année 2017 - 09 novembre 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/central-african-republic/car-dashboard-volrep-annee-2017-09-novembre-2026",
+        "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "World: El Niño crée de nouveaux foyers de faim tandis que les conflits continuent d’alimenter le risque de famine, alertent la FAO et le PAM",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/world/el-nino-cree-de-nouveaux-foyers-de-faim-tandis-que-les-conflits-continuent-dalimenter-le-risque-de-famine-alertent-la-fao-et-le-pam",
-        "source": "Food and Agriculture Organization of the United Nations"
+        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 1st December 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-1st-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
     "chad": [
       {
-        "title": "UNHCR Nigeria Forcibly Displaced Populations Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-forcibly-displaced-populations-dashboard-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Chad: Audit de Sûreté: City of Adré and temporary reception site (Période d’évaluation : novembre 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/chad/audit-de-surete-city-adre-and-temporary-reception-site-periode-devaluation-novembre-2026",
+        "source": "Agency for Technical Cooperation and Development"
       },
       {
-        "title": "UNHCR Lake Chad Basin: Nigerian Refugees & Repatriation Overview - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-lake-chad-basin-nigerian-refugees-repatriation-overview-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 1st December 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-1st-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "CORE Emergency situation in Chad: Update on arrivals from Sudan (29 Nov. 2026)",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/chad/core-emergency-situation-chad-update-arrivals-sudan-29-nov-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Burkina Faso: West Africa - Food Security Outlook: Conflict and El Niño production losses limit seasonal improvements across West Africa, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/burkina-faso/west-africa-food-security-outlook-conflict-and-el-nino-production-losses-limit-seasonal-improvements-across-west-africa-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
       }
     ],
     "colombia": [
       {
-        "title": "World: Países de las Américas fortalecen los sistemas de asilo y protección social para avanzar en la inclusión de las personas refugiadas",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/world/paises-de-las-americas-fortalecen-los-sistemas-de-asilo-y-proteccion-social-para-avanzar-en-la-inclusion-de-las-personas-refugiadas",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Latin America and the Caribbean - Food Security Outlook : Emergency (IPC Phase 4) persists in Haiti as El Niño drives higher needs in the region, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/haiti/latin-america-and-caribbean-food-security-outlook-emergency-ipc-phase-4-persists-haiti-el-nino-drives-higher-needs-region-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
       },
       {
-        "title": "World: ACNUR advierte de que los recortes de financiación exponen a las mujeres y niñas refugiadas a un mayor riesgo de sufrir violencia de género",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/world/acnur-advierte-de-que-los-recortes-de-financiacion-exponen-las-mujeres-y-ninas-refugiadas-un-mayor-riesgo-de-sufrir-violencia-de-genero-0",
-        "source": "UN High Commissioner for Refugees"
+        "title": "World: Global Price Watch October 2026 Prices (November 30, 2026)",
+        "date": "2026-11-30",
+        "url": "https://reliefweb.int/report/world/global-price-watch-october-2026-prices-november-30-2026",
+        "source": "Famine Early Warning System Network"
       },
       {
-        "title": "UNHCR Spain Fact Sheet, September 2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/spain/unhcr-spain-fact-sheet-september-2026",
+        "title": "ACNUR Colombia | Diagnósticos participativos 2026 - Participación comunitaria",
+        "date": "2026-11-30",
+        "url": "https://reliefweb.int/report/colombia/acnur-colombia-diagnosticos-participativos-2026-participacion-comunitaria",
         "source": "UN High Commissioner for Refugees"
       }
     ],
     "congo": [
       {
-        "title": "UNHCR RBWCA - Democratic Republic of the Congo refugees situation - October 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-october-2026",
+        "title": "DR Congo: Afrique de l’Ouest et centrale : Derniers événements en bref (du 23 au 30 novembre 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-23-au-30-novembre-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "DR Congo: West and Central Africa: Latest Events at a glance (23–30 November 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-latest-events-glance-23-30-november-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "South Sudan Situation: UNHCR External Update #15 - October 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/south-sudan/south-sudan-situation-unhcr-external-update-15-october-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "UNICEF Democratic Republic of the Congo Ebola Situation Report No. 5 - 31 October 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-ebola-situation-report-no-5-31-october-2026",
-        "source": "UN Children's Fund"
-      },
-      {
-        "title": "Public health emergency of international concern (PHEIC) Epidemic of Ebola Bundibugyo virus disease in the Democratic Republic of the Congo: temporary recommendations, November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/public-health-emergency-international-concern-pheic-epidemic-ebola-bundibugyo-virus-disease-democratic-republic-congo-temporary-recommendations-november-2026",
-        "source": "World Health Organization"
       }
     ],
     "eritrea": [
+      {
+        "title": "World: Investing in Women to Transform Pastoral and Rangeland Landscapes - Opinion Piece by FAO Eastern Africa Head",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/investing-women-transform-pastoral-and-rangeland-landscapes-opinion-piece-fao-eastern-africa-head",
+        "source": "Food and Agriculture Organization of the United Nations"
+      },
       {
         "title": "Italy weekly sea arrivals update - 30 November 2026",
         "date": "2026-11-30",
@@ -273,52 +279,46 @@
         "date": "2026-11-27",
         "url": "https://reliefweb.int/report/sudan/sudan-situation-unhcr-monthly-external-update-124-october-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "UNHCR Switzerland Fact Sheet, September 2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/switzerland/unhcr-switzerland-fact-sheet-september-2026",
-        "source": "UN High Commissioner for Refugees"
       }
     ],
     "ethiopia": [
       {
-        "title": "UNHCR RBWCA - Democratic Republic of the Congo refugees situation - October 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-october-2026",
+        "title": "South Sudan Situation: UNHCR External Update #15 - October 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/south-sudan/south-sudan-situation-unhcr-external-update-15-october-2026",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Ethiopia — Flow Monitoring Snapshot Report (1-31 July 2026)",
-        "date": "2026-11-29",
-        "url": "https://reliefweb.int/report/ethiopia/ethiopia-flow-monitoring-snapshot-report-1-31-july-2026",
-        "source": "International Organization for Migration"
+        "title": "World: FAO: Healthy diets for all - Putting food to work for people, planet and prosperity",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/fao-healthy-diets-all-putting-food-work-people-planet-and-prosperity",
+        "source": "Food and Agriculture Organization of the United Nations"
       },
       {
-        "title": "Sudan Situation: UNHCR Monthly External Update #124 - October 2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/sudan/sudan-situation-unhcr-monthly-external-update-124-october-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "World: Investing in Women to Transform Pastoral and Rangeland Landscapes - Opinion Piece by FAO Eastern Africa Head",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/investing-women-transform-pastoral-and-rangeland-landscapes-opinion-piece-fao-eastern-africa-head",
+        "source": "Food and Agriculture Organization of the United Nations"
       }
     ],
     "haiti": [
       {
-        "title": "UNICEF Haiti Humanitarian Situation Report No. 3 - July-September 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/haiti/unicef-haiti-humanitarian-situation-report-no-3-july-september-2026",
-        "source": "UN Children's Fund"
+        "title": "EU releases €4.5 million more in humanitarian aid for Haiti",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/haiti/eu-releases-eur45-million-more-humanitarian-aid-haiti",
+        "source": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations"
       },
       {
-        "title": "Haiti: Haïti — Mise à jour sur la situation de déplacement dans les sites spontanés (Octobre 2026)",
-        "date": "2026-11-29",
-        "url": "https://reliefweb.int/report/haiti/haiti-mise-jour-sur-la-situation-de-deplacement-dans-les-sites-spontanes-octobre-2026",
-        "source": "International Organization for Migration"
+        "title": "Haiti - Meeting Minutes, November 6, 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/haiti/haiti-meeting-minutes-november-6-2026",
+        "source": "Logistics Cluster"
       },
       {
-        "title": "Haiti — Update on the displacement situation in spontaneous sites (October 2026)",
-        "date": "2026-11-29",
-        "url": "https://reliefweb.int/report/haiti/haiti-update-displacement-situation-spontaneous-sites-october-2026",
-        "source": "International Organization for Migration"
+        "title": "Latin America and the Caribbean - Food Security Outlook : Emergency (IPC Phase 4) persists in Haiti as El Niño drives higher needs in the region, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/haiti/latin-america-and-caribbean-food-security-outlook-emergency-ipc-phase-4-persists-haiti-el-nino-drives-higher-needs-region-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
       }
     ],
     "horn-of-africa-drought": [
@@ -343,25 +343,31 @@
     ],
     "iran": [
       {
+        "title": "Afghanistan: Asia - Food Security Outlook: High prices and livelihood disruptions limit seasonal food security improvements, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/afghanistan/asia-food-security-outlook-high-prices-and-livelihood-disruptions-limit-seasonal-food-security-improvements-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
+      },
+      {
+        "title": "Lebanon: Israeli Military’s School Visit Endangered Children’s Right to Education",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/lebanon/lebanon-israeli-militarys-school-visit-endangered-childrens-right-education",
+        "source": "Human Rights Watch"
+      },
+      {
         "title": "Afghanistan: Assisted Afghan returnees from Pakistan, Iran and other countries (from 22 November to 28 November 2026)",
         "date": "2026-11-29",
         "url": "https://reliefweb.int/report/afghanistan/afghanistan-assisted-afghan-returnees-pakistan-iran-and-other-countries-22-november-28-november-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "UNHCR Afghanistan Situation Regional Update October 2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/afghanistan/unhcr-afghanistan-situation-regional-update-october-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Nepal: Asia and the Pacific | DG ECHO Civil Protection and Humanitarian Aid Operations from January 2026 to November 2026 - DG ECHO Daily Map | 26/11/2026",
-        "date": "2026-11-26",
-        "url": "https://reliefweb.int/map/nepal/asia-and-pacific-dg-echo-civil-protection-and-humanitarian-aid-operations-january-2026-november-2026-dg-echo-daily-map-26112026",
-        "source": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations"
       }
     ],
     "iraq": [
+      {
+        "title": "Iraq Pluvial/Flash Flood 2026 - DREF Operation (MDRIQ022)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/iraq/iraq-pluvialflash-flood-2026-dref-operation-mdriq022",
+        "source": "International Federation of Red Cross and Red Crescent Societies"
+      },
       {
         "title": "Syria: Comprehensive Overview of Refugee Returns Dashboard, 26 November 2026",
         "date": "2026-11-29",
@@ -372,12 +378,6 @@
         "title": "UNHCR Sweden Fact Sheet, September 2026",
         "date": "2026-11-27",
         "url": "https://reliefweb.int/report/sweden/unhcr-sweden-fact-sheet-september-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Syria: Protection and Reintegration Insights, Voices of returnees and host communities across Syria, July - September 2026",
-        "date": "2026-11-24",
-        "url": "https://reliefweb.int/report/syrian-arab-republic/syria-protection-and-reintegration-insights-voices-returnees-and-host-communities-across-syria-july-september-2026",
         "source": "UN High Commissioner for Refugees"
       }
     ],
@@ -403,6 +403,12 @@
     ],
     "lake-chad": [
       {
+        "title": "Burkina Faso: West Africa - Food Security Outlook: Conflict and El Niño production losses limit seasonal improvements across West Africa, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/burkina-faso/west-africa-food-security-outlook-conflict-and-el-nino-production-losses-limit-seasonal-improvements-across-west-africa-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
+      },
+      {
         "title": "UNHCR Nigeria Forcibly Displaced Populations Dashboard - 1 November 2026",
         "date": "2026-11-30",
         "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-forcibly-displaced-populations-dashboard-1-november-2026",
@@ -413,132 +419,126 @@
         "date": "2026-11-30",
         "url": "https://reliefweb.int/report/nigeria/unhcr-lake-chad-basin-nigerian-refugees-repatriation-overview-1-november-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "WFP Cameroon Country Brief, November 2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/cameroon/wfp-cameroon-country-brief-november-2026",
-        "source": "World Food Programme"
       }
     ],
     "lebanon": [
       {
-        "title": "Lebanon Situation Analysis: [16/11/2026] - [22/11/2026]",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-16112026-22112026",
-        "source": "Data Friendly Space"
+        "title": "Lebanon Food Security Outlook Update: Insecurity and weak livelihood recovery sustain Crisis (IPC Phase 4) outcomes, November 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/lebanon/lebanon-food-security-outlook-update-insecurity-and-weak-livelihood-recovery-sustain-crisis-ipc-phase-4-outcomes-november-2026-may-2027",
+        "source": "Famine Early Warning System Network"
       },
       {
-        "title": "Syrian Arab Republic - Emergency Mobility Tracking and Cross Border Monitoring Situation Update - Round 25 (17 November 2026)",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-emergency-mobility-tracking-and-cross-border-monitoring-situation-update-round-25-17-november-2026",
-        "source": "International Organization for Migration"
+        "title": "World: Remarks by Séverine Rey, OCHA MENA Regional Head of Office at the Regional Launch of the Call to Action on Adolescent Girls' Reproductive Health and Rights in Crisis, 30 November 2026 [EN/AR]",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/remarks-severine-rey-ocha-mena-regional-head-office-regional-launch-call-action-adolescent-girls-reproductive-health-and-rights-crisis-30-november-2026-enar",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "Syria: Comprehensive Overview of Refugee Returns Dashboard, 26 November 2026",
-        "date": "2026-11-29",
-        "url": "https://reliefweb.int/report/syrian-arab-republic/comprehensive-overview-refugee-returns-dashboard-26-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "ICRC Vice-President: Anti-Personnel Mine Ban Convention a shared responsibility for a mine-free world",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/icrc-vice-president-anti-personnel-mine-ban-convention-shared-responsibility-mine-free-world",
+        "source": "International Committee of the Red Cross"
       }
     ],
     "libya": [
+      {
+        "title": "Afghanistan: EMR Polio Bulletin - Issue No. 1469, Week 47 (ending on 29/11/2026)",
+        "date": "2026-11-30",
+        "url": "https://reliefweb.int/report/afghanistan/emr-polio-bulletin-issue-no-1469-week-47-ending-29112026",
+        "source": "World Health Organization"
+      },
+      {
+        "title": "Libya — Migrant Report 61 (January – February 2026) [AR]",
+        "date": "2026-11-30",
+        "url": "https://reliefweb.int/report/libya/libya-migrant-report-61-january-february-2026-ar",
+        "source": "International Organization for Migration"
+      },
       {
         "title": "Italy weekly sea arrivals update - 30 November 2026",
         "date": "2026-11-30",
         "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-30-november-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "WFP Libya Market Price Monitoring, October 2026",
-        "date": "2026-11-29",
-        "url": "https://reliefweb.int/report/libya/wfp-libya-market-price-monitoring-october-2026",
-        "source": "World Food Programme"
-      },
-      {
-        "title": "Sudan Situation: UNHCR Monthly External Update #124 - October 2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/sudan/sudan-situation-unhcr-monthly-external-update-124-october-2026",
-        "source": "UN High Commissioner for Refugees"
       }
     ],
     "madagascar": [
       {
+        "title": "DR Congo: Southern Africa - Food Security Outlook: Conflict and El Niño to sustain severe food insecurity despite seasonal harvests, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/southern-africa-food-security-outlook-conflict-and-el-nino-sustain-severe-food-insecurity-despite-seasonal-harvests-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
+      },
+      {
+        "title": "World: Global Price Watch October 2026 Prices (November 30, 2026)",
+        "date": "2026-11-30",
+        "url": "https://reliefweb.int/report/world/global-price-watch-october-2026-prices-november-30-2026",
+        "source": "Famine Early Warning System Network"
+      },
+      {
         "title": "UNHCR RBWCA - Democratic Republic of the Congo refugees situation - October 2026",
         "date": "2026-11-30",
         "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-october-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Madagascar: Southern Africa and Indian Ocean (SAIO) region | Food insecurity (October 2026 – May 2027) - DG ECHO Daily Map | 27/11/2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/map/madagascar/southern-africa-and-indian-ocean-saio-region-food-insecurity-october-2026-may-2027-dg-echo-daily-map-27112026",
-        "source": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations"
-      },
-      {
-        "title": "Sudan: El Niño suma nuevos puntos críticos del hambre mientras los conflictos siguen aumentando el riesgo de hambruna, advierten la FAO y WFP",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/sudan/el-nino-suma-nuevos-puntos-criticos-del-hambre-mientras-los-conflictos-siguen-aumentando-el-riesgo-de-hambruna-advierten-la-fao-y-wfp",
-        "source": "Food and Agriculture Organization of the United Nations"
       }
     ],
     "mali": [
       {
-        "title": "Mali — Suivi des mouvements de transhumance (TTT), Régions de kayes, koulikoro et nioro (Mali) — Alerte – Tableau de bord #1 I Collecte de données : 27 août – 30 septembre 2026, Publication : Novembre 2026",
-        "date": "2026-11-29",
-        "url": "https://reliefweb.int/report/mali/mali-suivi-des-mouvements-de-transhumance-ttt-regions-de-kayes-koulikoro-et-nioro-mali-alerte-tableau-de-bord-1-i-collecte-de-donnees-27-aout-30-septembre-2026-publication-novembre-2026",
-        "source": "International Organization for Migration"
+        "title": "DR Congo: Afrique de l’Ouest et centrale : Derniers événements en bref (du 23 au 30 novembre 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-23-au-30-novembre-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "Sudan: El Niño suma nuevos puntos críticos del hambre mientras los conflictos siguen aumentando el riesgo de hambruna, advierten la FAO y WFP",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/sudan/el-nino-suma-nuevos-puntos-criticos-del-hambre-mientras-los-conflictos-siguen-aumentando-el-riesgo-de-hambruna-advierten-la-fao-y-wfp",
-        "source": "Food and Agriculture Organization of the United Nations"
+        "title": "DR Congo: West and Central Africa: Latest Events at a glance (23–30 November 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-latest-events-glance-23-30-november-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "World: El Niño crée de nouveaux foyers de faim tandis que les conflits continuent d’alimenter le risque de famine, alertent la FAO et le PAM",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/world/el-nino-cree-de-nouveaux-foyers-de-faim-tandis-que-les-conflits-continuent-dalimenter-le-risque-de-famine-alertent-la-fao-et-le-pam",
-        "source": "Food and Agriculture Organization of the United Nations"
+        "title": "Mali Complex Emergency 2026 - DREF Operational Update (MDRML022)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/mali/mali-complex-emergency-2026-dref-operational-update-mdrml022",
+        "source": "International Federation of Red Cross and Red Crescent Societies"
       }
     ],
     "mozambique": [
       {
-        "title": "UNHCR RBWCA - Democratic Republic of the Congo refugees situation - October 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-october-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Mozambique: Humanitarian Snapshot, as of October 2026 [ENG/PT]",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/mozambique/mozambique-humanitarian-snapshot-october-2026-engpt",
+        "title": "Mozambique: 2026 Humanitarian Response (Conflict), (as 30 September 2026) [EN/PT]",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/mozambique/mozambique-2026-humanitarian-response-conflict-30-september-2026-enpt",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "Madagascar: Southern Africa and Indian Ocean (SAIO) region | Food insecurity (October 2026 – May 2027) - DG ECHO Daily Map | 27/11/2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/map/madagascar/southern-africa-and-indian-ocean-saio-region-food-insecurity-october-2026-may-2027-dg-echo-daily-map-27112026",
-        "source": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations"
+        "title": "Mozambique – Escalating violence and new displacement in Cabo Delgado: Flash Update No. 1, as of 30 November 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacement-cabo-delgado-flash-update-no-1-30-november-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "DR Congo: Southern Africa - Food Security Outlook: Conflict and El Niño to sustain severe food insecurity despite seasonal harvests, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/southern-africa-food-security-outlook-conflict-and-el-nino-sustain-severe-food-insecurity-despite-seasonal-harvests-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
       }
     ],
     "myanmar": [
       {
-        "title": "Myanmar Humanitarian Access Snapshot - October 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-access-snapshot-october-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
+        "title": "World: Impact of El Niño in the South-East Asia Region- Public Health Situation Analysis (PHSA)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/impact-el-nino-south-east-asia-region-public-health-situation-analysis-phsa",
+        "source": "World Health Organization"
       },
       {
-        "title": "Myanmar Situation Analysis: [16/11/2026] - [22/11/2026]",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/myanmar/myanmar-situation-analysis-16112026-22112026",
-        "source": "Data Friendly Space"
+        "title": "World: Ghiras Symposium | Issue 35 - Forgotten Crises: Has Humanitarian Aid Become Hostage to Media Attention?",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/ghiras-symposium-issue-35-forgotten-crises-has-humanitarian-aid-become-hostage-media-attention",
+        "source": "Qatar Charity"
       },
       {
-        "title": "Thailand: La Alta Comisionada Adjunta de ACNUR celebra los avances en las políticas de Tailandia sobre soluciones para los refugiados de Myanmar y pide una mayor cooperación regional",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/thailand/la-alta-comisionada-adjunta-de-acnur-celebra-los-avances-en-las-politicas-de-tailandia-sobre-soluciones-para-los-refugiados-de-myanmar-y-pide-una-mayor-cooperacion-regional",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Myanmar Mechanism calls for information on deadly aerial attacks across Myanmar",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/myanmar/myanmar-mechanism-calls-information-deadly-aerial-attacks-across-myanmar",
+        "source": "UN Human Rights Council"
       }
     ],
     "nagorno-karabakh": [
@@ -563,42 +563,42 @@
     ],
     "niger": [
       {
-        "title": "UNHCR Nigeria Forcibly Displaced Populations Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-forcibly-displaced-populations-dashboard-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "DR Congo: Afrique de l’Ouest et centrale : Derniers événements en bref (du 23 au 30 novembre 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-23-au-30-novembre-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "UNHCR Lake Chad Basin: Nigerian Refugees & Repatriation Overview - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-lake-chad-basin-nigerian-refugees-repatriation-overview-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "DR Congo: West and Central Africa: Latest Events at a glance (23–30 November 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-latest-events-glance-23-30-november-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "UNHCR Nigeria Refugees & Asylum-seekers Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-refugees-asylum-seekers-dashboard-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Mali: Bulletin de surveillance multisectorielle sur les régions de Tombouctou et Taoudenni N°18 (août - septembre 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/mali/bulletin-de-surveillance-multisectorielle-sur-les-regions-de-tombouctou-et-taoudenni-ndeg18-aout-septembre-2026",
+        "source": "Action contre la Faim France"
       }
     ],
     "nigeria": [
       {
-        "title": "UNHCR Nigeria Forcibly Displaced Populations Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-forcibly-displaced-populations-dashboard-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "DR Congo: West and Central Africa: Latest Events at a glance (23–30 November 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-latest-events-glance-23-30-november-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "UNHCR Lake Chad Basin: Nigerian Refugees & Repatriation Overview - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-lake-chad-basin-nigerian-refugees-repatriation-overview-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 1st December 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-1st-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "UNHCR Nigeria Refugees & Asylum-seekers Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-refugees-asylum-seekers-dashboard-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Burkina Faso: West Africa - Food Security Outlook: Conflict and El Niño production losses limit seasonal improvements across West Africa, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/burkina-faso/west-africa-food-security-outlook-conflict-and-el-nino-production-losses-limit-seasonal-improvements-across-west-africa-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
       }
     ],
     "north-korea": [
@@ -663,81 +663,81 @@
     ],
     "palestine": [
       {
-        "title": "occupied Palestinian territory (oPt) Situation Analysis: [16/11/2026] - [22/11/2026]",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-opt-situation-analysis-16112026-22112026",
-        "source": "Data Friendly Space"
+        "title": "oPt: Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator – Briefing to the Security Council on the Middle East situation, 30 November 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-briefing-security-council-middle-east-situation-30-november-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "oPt: MSF condemns Israeli drone strike that killed two staff working in Gaza City clinic",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/occupied-palestinian-territory/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city-clinic",
-        "source": "Médecins Sans Frontières"
+        "title": "oPt: Urgent Call for International Intervention: Closure of Al-Shabbar Secondary School in Jerusalem Threatens the Right to Education",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/urgent-call-international-intervention-closure-al-shabbar-secondary-school-jerusalem-threatens-right-education",
+        "source": "Education Cluster"
       },
       {
-        "title": "oPt: UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) - 27 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-27-november-2026",
-        "source": "UN Children's Fund"
+        "title": "Attacks on Health Care in the occupied Palestinian territory (01 - 15 November 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/attacks-health-care-occupied-palestinian-territory-01-15-november-2026",
+        "source": "Insecurity Insight"
       }
     ],
     "rohingya": [
+      {
+        "title": "World: Ghiras Symposium | Issue 35 - Forgotten Crises: Has Humanitarian Aid Become Hostage to Media Attention?",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/ghiras-symposium-issue-35-forgotten-crises-has-humanitarian-aid-become-hostage-media-attention",
+        "source": "Qatar Charity"
+      },
+      {
+        "title": "Myanmar: Wave of deadly air strikes a ‘wake-up call’ on ongoing military violence",
+        "date": "2026-11-30",
+        "url": "https://reliefweb.int/report/myanmar/myanmar-wave-deadly-air-strikes-wake-call-ongoing-military-violence",
+        "source": "Amnesty International"
+      },
       {
         "title": "WFP Bangladesh Country Brief, November 2026",
         "date": "2026-11-27",
         "url": "https://reliefweb.int/report/bangladesh/wfp-bangladesh-country-brief-november-2026",
         "source": "World Food Programme"
-      },
-      {
-        "title": "Atrocity Alert No. 504: Myanmar (Burma), South Sudan and Mali",
-        "date": "2026-11-25",
-        "url": "https://reliefweb.int/report/myanmar/atrocity-alert-no-504-myanmar-burma-south-sudan-and-mali",
-        "source": "Global Centre for the Responsibility to Protect"
-      },
-      {
-        "title": "Bangladesh: Forgotten but Not Over: Qatar Charity Keeps the Rohingya Crisis in Focus [EN/AR]",
-        "date": "2026-11-25",
-        "url": "https://reliefweb.int/report/bangladesh/forgotten-not-over-qatar-charity-keeps-rohingya-crisis-focus-enar",
-        "source": "Qatar Charity"
       }
     ],
     "russia": [
+      {
+        "title": "Russia’s War on Ukraine | Generators and transformers donated to Ukraine - DG ECHO Daily Map | 01/12/2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/map/ukraine/russias-war-ukraine-generators-and-transformers-donated-ukraine-dg-echo-daily-map-01122026",
+        "source": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations"
+      },
+      {
+        "title": "Myanmar: Doo Tha Htoo District Interview: Political, human rights, and security situations in Hpa-an Township after Min Aung Hlaing’s installation as president (June 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/myanmar/doo-tha-htoo-district-interview-political-human-rights-and-security-situations-hpa-township-after-min-aung-hlaings-installation-president-june-2026",
+        "source": "Karen Human Rights Group"
+      },
       {
         "title": "World: Mixed Migration Review 2026 - Migration in the age of polycrisis",
         "date": "2026-11-26",
         "url": "https://reliefweb.int/report/world/mixed-migration-review-2026-migration-age-polycrisis",
         "source": "Mixed Migration Centre"
-      },
-      {
-        "title": "World: Statistical Inclusion of Forcibly Displaced and Stateless People in Asia & the Pacific (As of October 2026)",
-        "date": "2026-11-26",
-        "url": "https://reliefweb.int/map/world/statistical-inclusion-forcibly-displaced-and-stateless-people-asia-pacific-october-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "World: COP31: Are we truly moving from commitments to delivery?",
-        "date": "2026-11-25",
-        "url": "https://reliefweb.int/report/world/cop31-are-we-truly-moving-commitments-delivery",
-        "source": "Concern Worldwide"
       }
     ],
     "sahel": [
       {
+        "title": "World: Ghiras Symposium | Issue 35 - Forgotten Crises: Has Humanitarian Aid Become Hostage to Media Attention?",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/ghiras-symposium-issue-35-forgotten-crises-has-humanitarian-aid-become-hostage-media-attention",
+        "source": "Qatar Charity"
+      },
+      {
+        "title": "Burkina Faso: West Africa - Food Security Outlook: Conflict and El Niño production losses limit seasonal improvements across West Africa, October 2026 - May 2027",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/burkina-faso/west-africa-food-security-outlook-conflict-and-el-nino-production-losses-limit-seasonal-improvements-across-west-africa-october-2026-may-2027",
+        "source": "Famine Early Warning System Network"
+      },
+      {
         "title": "Sudan: El Niño suma nuevos puntos críticos del hambre mientras los conflictos siguen aumentando el riesgo de hambruna, advierten la FAO y WFP",
         "date": "2026-11-27",
         "url": "https://reliefweb.int/report/sudan/el-nino-suma-nuevos-puntos-criticos-del-hambre-mientras-los-conflictos-siguen-aumentando-el-riesgo-de-hambruna-advierten-la-fao-y-wfp",
-        "source": "Food and Agriculture Organization of the United Nations"
-      },
-      {
-        "title": "World: El Niño crée de nouveaux foyers de faim tandis que les conflits continuent d’alimenter le risque de famine, alertent la FAO et le PAM",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/world/el-nino-cree-de-nouveaux-foyers-de-faim-tandis-que-les-conflits-continuent-dalimenter-le-risque-de-famine-alertent-la-fao-et-le-pam",
-        "source": "Food and Agriculture Organization of the United Nations"
-      },
-      {
-        "title": "World: Hunger Hotspots FAO-WFP early warnings on acute food insecurity December 2026 to May 2027 outlook",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/world/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027-outlook",
         "source": "Food and Agriculture Organization of the United Nations"
       }
     ],
@@ -803,82 +803,82 @@
     ],
     "somalia": [
       {
-        "title": "Italy weekly sea arrivals update - 30 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-30-november-2026",
+        "title": "Map of New Displacement due to Escalation in the West Coast -Yemen Situation 28 Nov 2026.",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/map/yemen/map-new-displacement-due-escalation-west-coast-yemen-situation-28-nov-2026",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Somalia Flash Floods 2026 - DREF Operation (MDRSO029)",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/somalia/somalia-flash-floods-2026-dref-operation-mdrso029",
-        "source": "International Federation of Red Cross and Red Crescent Societies"
+        "title": "NRC Somalia: Monthly Programme Update (October 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/somalia/nrc-somalia-monthly-programme-update-october-2026",
+        "source": "Norwegian Refugee Council"
       },
       {
-        "title": "Ethiopia — Flow Monitoring Snapshot Report (1-31 July 2026)",
-        "date": "2026-11-29",
-        "url": "https://reliefweb.int/report/ethiopia/ethiopia-flow-monitoring-snapshot-report-1-31-july-2026",
-        "source": "International Organization for Migration"
+        "title": "World: Investing in Women to Transform Pastoral and Rangeland Landscapes - Opinion Piece by FAO Eastern Africa Head",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/investing-women-transform-pastoral-and-rangeland-landscapes-opinion-piece-fao-eastern-africa-head",
+        "source": "Food and Agriculture Organization of the United Nations"
       }
     ],
     "south-sudan": [
       {
-        "title": "South Sudan Humanitarian Needs and Response Plan 2027: Protection Cluster Guidance Note",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-protection-cluster-guidance-note",
-        "source": "Protection Cluster"
-      },
-      {
-        "title": "UNHCR RBWCA - Democratic Republic of the Congo refugees situation - October 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-october-2026",
+        "title": "South Sudan Situation: UNHCR External Update #15 - October 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/south-sudan/south-sudan-situation-unhcr-external-update-15-october-2026",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Remarks by the Special Representative of the Secretary-General and Head of the United Nations Mission in South Sudan, Anita Kiki Gbeho - AU-IGAD-UN Joint Task Force, Addis Ababa (27 November 2026)",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/south-sudan/remarks-special-representative-secretary-general-and-head-united-nations-mission-south-sudan-anita-kiki-gbeho-au-igad-un-joint-task-force-addis-ababa-27-november-2026",
-        "source": "UN Mission in South Sudan"
+        "title": "IAWG condemns the killing of a GOAL staff member in South Sudan and calls for accountability and stronger protection of aid workers",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/south-sudan/iawg-condemns-killing-goal-staff-member-south-sudan-and-calls-accountability-and-stronger-protection-aid-workers",
+        "source": "Inter-Agency Working Group East and Central Africa"
+      },
+      {
+        "title": "World: Investing in Women to Transform Pastoral and Rangeland Landscapes - Opinion Piece by FAO Eastern Africa Head",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/investing-women-transform-pastoral-and-rangeland-landscapes-opinion-piece-fao-eastern-africa-head",
+        "source": "Food and Agriculture Organization of the United Nations"
       }
     ],
     "sudan": [
       {
-        "title": "UNHCR Nigeria Refugees & Asylum-seekers Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-refugees-asylum-seekers-dashboard-1-november-2026",
+        "title": "Republic of Sudan: El Niño-related to Composite Drought Index (26 November 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/map/sudan/republic-sudan-el-nino-related-composite-drought-index-26-november-2026",
+        "source": "REACH Initiative"
+      },
+      {
+        "title": "South Sudan Situation: UNHCR External Update #15 - October 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/south-sudan/south-sudan-situation-unhcr-external-update-15-october-2026",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Sudan Receives First Shipments of 50-Truck Land Bridge to Support the Health Sector",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/sudan/sudan-receives-first-shipments-50-truck-land-bridge-support-health-sector",
-        "source": "Qatar Charity"
-      },
-      {
-        "title": "Italy weekly sea arrivals update - 30 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Sudan Needs Assessment – Khartoum | October 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/sudan/sudan-needs-assessment-khartoum-october-2026",
+        "source": "Welthungerhilfe"
       }
     ],
     "syria": [
       {
-        "title": "UNHCR Nigeria Refugees & Asylum-seekers Dashboard - 1 November 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/nigeria/unhcr-nigeria-refugees-asylum-seekers-dashboard-1-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Water Governance in Syria During the Transition: The Challenges of Conflict and Reconstruction and Options for Equity and Sustainability [EN/AR]",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/syrian-arab-republic/water-governance-syria-during-transition-challenges-conflict-and-reconstruction-and-options-equity-and-sustainability-enar",
+        "source": "Syrian Centre for Policy Research"
       },
       {
-        "title": "Syria Protection Sector Q3 Report | July – September 2026",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/syrian-arab-republic/syria-protection-sector-q3-report-july-september-2026",
+        "title": "Monthly Bulletin of Consumer Prices and Inflation in Syria Issue No. 10 – October 2026 [EN/AR]",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/syrian-arab-republic/monthly-bulletin-consumer-prices-and-inflation-syria-issue-no-10-october-2026-enar",
+        "source": "Syrian Centre for Policy Research"
+      },
+      {
+        "title": "Syria Protection Monitoring, Q3 2026 - Key Findings & Analysis",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/syrian-arab-republic/syria-protection-monitoring-q3-2026-key-findings-analysis",
         "source": "Protection Cluster"
-      },
-      {
-        "title": "UK education support in Syria reaches one million children [EN/AR]",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/syrian-arab-republic/uk-education-support-syria-reaches-one-million-children-enar",
-        "source": "Government of the United Kingdom"
       }
     ],
     "tamils-sri-lanka": [
@@ -943,22 +943,22 @@
     ],
     "ukraine": [
       {
-        "title": "Ukraine: Dnipropetrovska Shelter Cluster Meeting (27 November 2026) [Presentation] [EN/UK]",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/ukraine/ukraine-dnipropetrovska-shelter-cluster-meeting-27-november-2026-presentation-enuk",
-        "source": "Shelter Cluster"
+        "title": "Russia’s War on Ukraine | Generators and transformers donated to Ukraine - DG ECHO Daily Map | 01/12/2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/map/ukraine/russias-war-ukraine-generators-and-transformers-donated-ukraine-dg-echo-daily-map-01122026",
+        "source": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations"
       },
       {
-        "title": "Ukraine: Meaning-Making Workshop Outcome Document: Cross-Cutting Demographic Realities for 2027 HNRP Planning",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/ukraine/meaning-making-workshop-outcome-document-cross-cutting-demographic-realities-2027-hnrp-planning",
-        "source": "CARE"
+        "title": "World: FemSMS Launches New App To Coincide with #16DaysOfActivism [EN/UK]",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/world/femsms-launches-new-app-coincide-16daysofactivism-enuk",
+        "source": "Footage Foundation"
       },
       {
-        "title": "UNHCR Poland Fact Sheet, September 2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/poland/unhcr-poland-fact-sheet-september-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "HeRAMS Ukraine: Comparative analysis (October 2025 to October 2026)",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/ukraine/herams-ukraine-comparative-analysis-october-2025-october-2026",
+        "source": "World Health Organization"
       }
     ],
     "uyghurs": [
@@ -1023,22 +1023,22 @@
     ],
     "yemen": [
       {
-        "title": "Yemen: ICRC facilitates transfer of human remains across front lines",
-        "date": "2026-11-30",
-        "url": "https://reliefweb.int/report/yemen/yemen-icrc-facilitates-transfer-human-remains-across-front-lines",
-        "source": "International Committee of the Red Cross"
+        "title": "UN Special Envoy for Yemen concludes visit to Washington, D.C. | United Nations Peace Operations",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/yemen/un-special-envoy-yemen-concludes-visit-washington-dc-united-nations-peace-operations-0",
+        "source": "UN Office of the Special Envoy of the Secretary-General for Yemen"
       },
       {
-        "title": "Ethiopia — Flow Monitoring Snapshot Report (1-31 July 2026)",
-        "date": "2026-11-29",
-        "url": "https://reliefweb.int/report/ethiopia/ethiopia-flow-monitoring-snapshot-report-1-31-july-2026",
-        "source": "International Organization for Migration"
+        "title": "Yemen: Health Cluster Bulletin - July & August 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/yemen/yemen-health-cluster-bulletin-july-august-2026",
+        "source": "Health Cluster"
       },
       {
-        "title": "Yemen — Displacement Caused by Escalation in Western Yemen — Update #20 (25 November 2026)",
-        "date": "2026-11-29",
-        "url": "https://reliefweb.int/report/yemen/yemen-displacement-caused-escalation-western-yemen-update-20-25-november-2026",
-        "source": "International Organization for Migration"
+        "title": "Yemen: Health Cluster Bulletin - May & Jun 2026",
+        "date": "2026-12-01",
+        "url": "https://reliefweb.int/report/yemen/yemen-health-cluster-bulletin-may-jun-2026",
+        "source": "Health Cluster"
       }
     ]
   }
