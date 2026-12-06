@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "crises": {
     "aboriginal-australians": [
       {
@@ -663,6 +663,12 @@
     ],
     "palestine": [
       {
+        "title": "oPt: Gaza Protection Cluster Snapshot | Protection Monitoring | Reporting Period from 1 - 30 November 2026",
+        "date": "2026-12-06",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-protection-cluster-snapshot-protection-monitoring-reporting-period-1-30-november-2026",
+        "source": "Protection Cluster"
+      },
+      {
         "title": "oPt: “The flood left us with nothing. I am living in the mud” – Woman raising children alone in Gaza describes horrific conditions as winter worsens",
         "date": "2026-12-04",
         "url": "https://reliefweb.int/report/occupied-palestinian-territory/flood-left-us-nothing-i-am-living-mud-woman-raising-children-alone-gaza-describes-horrific-conditions-winter-worsens",
@@ -672,12 +678,6 @@
         "title": "oPt: Humanitarian Situation Report | 3 December 2026",
         "date": "2026-12-04",
         "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-3-december-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
-      },
-      {
-        "title": "oPt: Reported impact snapshot | Gaza Strip (2 December 2026)",
-        "date": "2026-12-04",
-        "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-2-december-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
@@ -843,6 +843,12 @@
     ],
     "sudan": [
       {
+        "title": "Sudan: First Protection Monitoring Snapshot – September–October 2026",
+        "date": "2026-12-06",
+        "url": "https://reliefweb.int/report/sudan/first-protection-monitoring-snapshot-september-october-2026",
+        "source": "Alight"
+      },
+      {
         "title": "South Sudan: Humanitarian Access Snapshot (November 2026)",
         "date": "2026-12-04",
         "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-access-snapshot-november-2026",
@@ -853,12 +859,6 @@
         "date": "2026-12-04",
         "url": "https://reliefweb.int/report/world/faos-global-emergency-and-resilience-appeal-2027-reducing-humanitarian-need",
         "source": "Food and Agriculture Organization of the United Nations"
-      },
-      {
-        "title": "EU provides €94 million in humanitarian aid for South Sudan in 2026",
-        "date": "2026-12-04",
-        "url": "https://reliefweb.int/report/south-sudan/eu-provides-eur94-million-humanitarian-aid-south-sudan-2026",
-        "source": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations"
       }
     ],
     "syria": [
@@ -943,6 +943,12 @@
     ],
     "ukraine": [
       {
+        "title": "WHO Ukraine Newsletter - November 2026",
+        "date": "2026-12-05",
+        "url": "https://reliefweb.int/report/ukraine/who-ukraine-newsletter-november-2026",
+        "source": "World Health Organization"
+      },
+      {
         "title": "Ukraine Health Cluster Partner Mobile Outreach Operations, December 2026",
         "date": "2026-12-04",
         "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-partner-mobile-outreach-operations-december-2026",
@@ -953,12 +959,6 @@
         "date": "2026-12-04",
         "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-bulletin-10-october-2026",
         "source": "Health Cluster"
-      },
-      {
-        "title": "Ukraine - Coordination Meeting minutes, Mykolaiv, 3 December 2026",
-        "date": "2026-12-04",
-        "url": "https://reliefweb.int/report/ukraine/ukraine-coordination-meeting-minutes-mykolaiv-3-december-2026",
-        "source": "Logistics Cluster"
       }
     ],
     "uyghurs": [
