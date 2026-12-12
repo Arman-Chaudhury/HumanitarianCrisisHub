@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "crises": {
     "aboriginal-australians": [
       {
@@ -43,21 +43,21 @@
     ],
     "afghanistan": [
       {
-        "title": "Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator – Briefing to the Security Council on Afghanistan, 10 December 2026",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/afghanistan/mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-briefing-security-council-afghanistan-10-december-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
+        "title": "Ukraine: UNHCR: Millions face freezing winter in damaged homes and makeshift shelters as funding shortages deepen",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/ukraine/unhcr-millions-face-freezing-winter-damaged-homes-and-makeshift-shelters-funding-shortages-deepen",
+        "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Afghanistan: Remarks by Assistant-Secretary General and Deputy Executive Director of UN Women Kirsi Madi at the UN Security Council 10,291st meeting about the situation in Afghanis",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/afghanistan/remarks-assistant-secretary-general-and-deputy-executive-director-un-women-kirsi-madi-un-security-council-10291st-meeting-about-situation-afghanis",
-        "source": "UN Women"
+        "title": "Iran-Afghanistan - Returns Emergency Response #36 (as of 5 December 2026)",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/afghanistan/iran-afghanistan-returns-emergency-response-36-5-december-2026",
+        "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "UNHCR Rwanda - Total Forcibly Displaced Population Figures (As of 30 November 2026)",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/rwanda/unhcr-rwanda-total-forcibly-displaced-population-figures-30-november-2026",
+        "title": "Pakistan-Afghanistan - Returns Emergency Response #58 (as of 5 December 2026)",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/afghanistan/pakistan-afghanistan-returns-emergency-response-58-5-december-2026",
         "source": "UN High Commissioner for Refugees"
       }
     ],
@@ -149,16 +149,16 @@
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "World: Fast facts: UNICEF marks 80 years of transforming children’s lives, yet millions remain vulnerable to conflict, poverty, climate hazards, and inequality",
+        "title": "World: UNICEF conmemora 80 años dedicados a transformar la vida de la infancia, pero millones de niños y niñas siguen estando expuestos a los conflictos, la pobreza, los peligros climáticos y la desigualdad",
         "date": "2026-12-11",
-        "url": "https://reliefweb.int/report/world/fast-facts-unicef-marks-80-years-transforming-childrens-lives-yet-millions-remain-vulnerable-conflict-poverty-climate-hazards-and-inequality",
+        "url": "https://reliefweb.int/report/world/unicef-conmemora-80-anos-dedicados-transformar-la-vida-de-la-infancia-pero-millones-de-ninos-y-ninas-siguen-estando-expuestos-los-conflictos-la-pobreza-los-peligros-climaticos-y-la-desigualdad",
         "source": "UN Children's Fund"
       },
       {
-        "title": "World: WMO: Recent water trends have serious future implications",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
-        "source": "World Meteorological Organization"
+        "title": "World: Alors que l’UNICEF célèbre ses 80 ans d’action en faveur des enfants, des millions d’entre eux restent exposés aux conflits, à la pauvreté, aux aléas climatiques et aux inégalités",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/world/alors-que-lunicef-celebre-ses-80-ans-daction-en-faveur-des-enfants-des-millions-dentre-eux-restent-exposes-aux-conflits-la-pauvrete-aux-aleas-climatiques-et-aux-inegalites",
+        "source": "UN Children's Fund"
       }
     ],
     "cameroon": [
@@ -243,6 +243,12 @@
     ],
     "congo": [
       {
+        "title": "Protection Alert: Life on the Line: Escalating Protection Risks Amid Renewed Violence and Displacement in South Kivu, Democratic Republic of the Congo - 11 December 2026",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/protection-alert-life-line-escalating-protection-risks-amid-renewed-violence-and-displacement-south-kivu-democratic-republic-congo-11-december-2026",
+        "source": "Protection Cluster"
+      },
+      {
         "title": "DR Congo: West and Central Africa: 2026 Humanitarian Needs & Requirements (as of 9 December 2026)",
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-humanitarian-needs-requirements-9-december-2026",
@@ -252,12 +258,6 @@
         "title": "DR Congo: « Que Dieu aide notre gouvernement afin que ce problème termine.» Perceptions, suggestions et craintes des personnes vivant au coeur de l’épidémie d’Ebola - Bulletin | République Démocratique du Congo | 9 juin 2026",
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/democratic-republic-congo/que-dieu-aide-notre-gouvernement-afin-que-ce-probleme-termine-perceptions-suggestions-et-craintes-des-personnes-vivant-au-coeur-de-lepidemie-debola-bulletin-republique-democratique-du-congo-9-juin-2026",
-        "source": "Ground Truth Solutions"
-      },
-      {
-        "title": "“May God help our government solve this problem.” Perceptions, suggestions and fears of people living at the centre of the Ebola outbreak - Bulletin | Democratic Republic of the Congo | 9 June 2026",
-        "date": "2026-12-11",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/may-god-help-our-government-solve-problem-perceptions-suggestions-and-fears-people-living-centre-ebola-outbreak-bulletin-democratic-republic-congo-9-june-2026",
         "source": "Ground Truth Solutions"
       }
     ],
@@ -343,22 +343,22 @@
     ],
     "iran": [
       {
+        "title": "Pakistan: UNHCR-IOM Joint Border Monitoring Report # 28 on Inflows From The Islamic Republic of Iran 1 Mar - 3 Dec 2026",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/pakistan/unhcr-iom-joint-border-monitoring-report-28-inflows-islamic-republic-iran-1-mar-3-dec-2026",
+        "source": "UN High Commissioner for Refugees"
+      },
+      {
+        "title": "Iran-Afghanistan - Returns Emergency Response #36 (as of 5 December 2026)",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/afghanistan/iran-afghanistan-returns-emergency-response-36-5-december-2026",
+        "source": "UN High Commissioner for Refugees"
+      },
+      {
         "title": "Fuel, Fertilizer, and Food Prices in Sudan amid the Iran War: Implications for Food Value Chains (Sudan Strategy Support Program Policy Note 14, December 2026)",
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/sudan/fuel-fertilizer-and-food-prices-sudan-amid-iran-war-implications-food-value-chains-sudan-strategy-support-program-policy-note-14-december-2026",
         "source": "International Food Policy Research Institute"
-      },
-      {
-        "title": "World: WMO: Recent water trends have serious future implications",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
-        "source": "World Meteorological Organization"
-      },
-      {
-        "title": "Pakistan: Key Message Update - High prices and depleted food stocks sustain Crisis outcomes ahead of the lean season, November 2026 - May 2027",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/pakistan/pakistan-key-message-update-high-prices-and-depleted-food-stocks-sustain-crisis-outcomes-ahead-lean-season-november-2026-may-2027",
-        "source": "Famine Early Warning System Network"
       }
     ],
     "iraq": [
@@ -423,6 +423,12 @@
     ],
     "lebanon": [
       {
+        "title": "Ukraine: UNHCR: Millions face freezing winter in damaged homes and makeshift shelters as funding shortages deepen",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/ukraine/unhcr-millions-face-freezing-winter-damaged-homes-and-makeshift-shelters-funding-shortages-deepen",
+        "source": "UN High Commissioner for Refugees"
+      },
+      {
         "title": "oPt: First death of newborn infant from hypothermia reported by Nasser Hospital in Gaza",
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/occupied-palestinian-territory/first-death-newborn-infant-hypothermia-reported-nasser-hospital-gaza",
@@ -433,12 +439,6 @@
         "date": "2026-12-10",
         "url": "https://reliefweb.int/report/lebanon/irc-urges-us-government-reverse-decision-ending-temporary-protected-status-lebanon",
         "source": "International Rescue Committee"
-      },
-      {
-        "title": "Lessons from Tahaddi Lebanon’s wartime responses | The Chronicles of Displacement",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/lebanon/lessons-tahaddi-lebanons-wartime-responses-chronicles-displacement",
-        "source": "ODI - Humanitarian Practice Network"
       }
     ],
     "libya": [
@@ -803,6 +803,12 @@
     ],
     "somalia": [
       {
+        "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/somalia/somalia-protection-analysis-update-december-2026-climate-and-conflict-shocks-drive-protection-risks-across-country",
+        "source": "Protection Cluster"
+      },
+      {
         "title": "World: Remarks by UNICEF Executive Director Catherine Russell at the launch of the UNICEF Humanitarian Action for Children Appeal 2027",
         "date": "2026-12-10",
         "url": "https://reliefweb.int/report/world/remarks-unicef-executive-director-catherine-russell-launch-unicef-humanitarian-action-children-appeal-2027",
@@ -812,12 +818,6 @@
         "title": "World: Record-breaking El Niño set to continue until at least March 2027",
         "date": "2026-12-10",
         "url": "https://reliefweb.int/report/world/record-breaking-el-nino-set-continue-until-least-march-2027-0",
-        "source": "World Meteorological Organization"
-      },
-      {
-        "title": "World: WMO: Recent water trends have serious future implications",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
         "source": "World Meteorological Organization"
       }
     ],
@@ -863,6 +863,12 @@
     ],
     "syria": [
       {
+        "title": "Ukraine: UNHCR: Millions face freezing winter in damaged homes and makeshift shelters as funding shortages deepen",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/ukraine/unhcr-millions-face-freezing-winter-damaged-homes-and-makeshift-shelters-funding-shortages-deepen",
+        "source": "UN High Commissioner for Refugees"
+      },
+      {
         "title": "World: Remarks by UNICEF Executive Director Catherine Russell at the launch of the UNICEF Humanitarian Action for Children Appeal 2027",
         "date": "2026-12-10",
         "url": "https://reliefweb.int/report/world/remarks-unicef-executive-director-catherine-russell-launch-unicef-humanitarian-action-children-appeal-2027",
@@ -873,12 +879,6 @@
         "date": "2026-12-10",
         "url": "https://reliefweb.int/report/iraq/unhcr-iraq-monthly-update-september-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "World: WMO: Recent water trends have serious future implications",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
-        "source": "World Meteorological Organization"
       }
     ],
     "tamils-sri-lanka": [
@@ -949,16 +949,16 @@
         "source": "Ukraine Cash Working Group"
       },
       {
+        "title": "Ukraine: UNHCR: Millions face freezing winter in damaged homes and makeshift shelters as funding shortages deepen",
+        "date": "2026-12-11",
+        "url": "https://reliefweb.int/report/ukraine/unhcr-millions-face-freezing-winter-damaged-homes-and-makeshift-shelters-funding-shortages-deepen",
+        "source": "UN High Commissioner for Refugees"
+      },
+      {
         "title": "Ukraine: Shelter Cluster Coordination Meeting Vinnytsia Oblast (9 December 2026) [Presentation] [UK]",
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/ukraine/ukraine-shelter-cluster-coordination-meeting-vinnytsia-oblast-9-december-2026-presentation-uk",
         "source": "Shelter Cluster"
-      },
-      {
-        "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/ukraine/update-379-iaea-director-general-statement-situation-ukraine",
-        "source": "International Atomic Energy Agency"
       }
     ],
     "uyghurs": [
