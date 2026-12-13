@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "crises": {
     "aboriginal-australians": [
       {
@@ -803,6 +803,12 @@
     ],
     "somalia": [
       {
+        "title": "Somalia: Access Severity Map 2026 Cover note and regional access overview",
+        "date": "2026-12-13",
+        "url": "https://reliefweb.int/report/somalia/somalia-access-severity-map-2026-cover-note-and-regional-access-overview",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
         "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country",
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/somalia/somalia-protection-analysis-update-december-2026-climate-and-conflict-shocks-drive-protection-risks-across-country",
@@ -813,15 +819,15 @@
         "date": "2026-12-10",
         "url": "https://reliefweb.int/report/world/remarks-unicef-executive-director-catherine-russell-launch-unicef-humanitarian-action-children-appeal-2027",
         "source": "UN Children's Fund"
-      },
-      {
-        "title": "World: Record-breaking El Niño set to continue until at least March 2027",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/record-breaking-el-nino-set-continue-until-least-march-2027-0",
-        "source": "World Meteorological Organization"
       }
     ],
     "south-sudan": [
+      {
+        "title": "South Sudan: From Antalya to Addis Ababa, Advancing Climate Priorities and the Politics of Who Pays",
+        "date": "2026-12-12",
+        "url": "https://reliefweb.int/report/south-sudan/antalya-addis-ababa-advancing-climate-priorities-and-politics-who-pays",
+        "source": "United Nations Population Fund"
+      },
       {
         "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #49, Date: 30 Nov – 6 Dec 2026",
         "date": "2026-12-11",
@@ -833,15 +839,15 @@
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/sudan/sudan-complex-emergency-emergency-appeal-no-mdrsd033-32-month-operational-update",
         "source": "International Federation of Red Cross and Red Crescent Societies"
-      },
-      {
-        "title": "DR Congo: Ebola Response: Six-Month Update",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-response-six-month-update",
-        "source": "International Medical Corps"
       }
     ],
     "sudan": [
+      {
+        "title": "South Sudan: From Antalya to Addis Ababa, Advancing Climate Priorities and the Politics of Who Pays",
+        "date": "2026-12-12",
+        "url": "https://reliefweb.int/report/south-sudan/antalya-addis-ababa-advancing-climate-priorities-and-politics-who-pays",
+        "source": "United Nations Population Fund"
+      },
       {
         "title": "The Impact of Sudan’s Armed Conflict on Micro-, Small-, and Medium-Sized Enterprises: Disruption and Resilience During Turbulent Times (November 2026)",
         "date": "2026-12-11",
@@ -853,12 +859,6 @@
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/sudan/fuel-fertilizer-and-food-prices-sudan-amid-iran-war-implications-food-value-chains-sudan-strategy-support-program-policy-note-14-december-2026",
         "source": "International Food Policy Research Institute"
-      },
-      {
-        "title": "Rights of Children Born as a Result of Rape in Sudan: An Analytical Study Reviewing the Legal Framework",
-        "date": "2026-12-11",
-        "url": "https://reliefweb.int/report/sudan/rights-children-born-result-rape-sudan-analytical-study-reviewing-legal-framework",
-        "source": "Plan International"
       }
     ],
     "syria": [
@@ -1023,6 +1023,12 @@
     ],
     "yemen": [
       {
+        "title": "Yemen Humanitarian Fund 2026 First Standard and Reserve Allocations and CERF Rapid Response (December 2026)",
+        "date": "2026-12-12",
+        "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-fund-2026-first-standard-and-reserve-allocations-and-cerf-rapid-response-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
         "title": "How the Yemen Red Crescent Society and ICRC are partnering to strengthen emergency response across the country [EN/AR]",
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/yemen/how-yemen-red-crescent-society-and-icrc-are-partnering-strengthen-emergency-response-across-country-enar",
@@ -1032,12 +1038,6 @@
         "title": "Yemen SLSC Situation Update - 09 December 2026 - RRM Displacement Data",
         "date": "2026-12-11",
         "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-09-december-2026-rrm-displacement-data",
-        "source": "CCCM Cluster"
-      },
-      {
-        "title": "Yemen SLSC Situation Update - 09 December 2026 - DTM Displacement Data",
-        "date": "2026-12-11",
-        "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-09-december-2026-dtm-displacement-data",
         "source": "CCCM Cluster"
       }
     ]
