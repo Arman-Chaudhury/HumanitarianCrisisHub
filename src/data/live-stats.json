@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "crises": {
     "afghanistan": {
       "iso3": "AFG",
@@ -197,10 +197,18 @@
         "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
+    "iraq": {
+      "iso3": "IRQ",
+      "idps": {
+        "value": 997334,
+        "asOf": "2025-12-31",
+        "source": "IOM DTM via HDX HAPI"
+      }
+    },
     "lebanon": {
       "iso3": "LBN",
       "idps": {
-        "value": 609040,
+        "value": 304520,
         "asOf": "2026-10-31",
         "source": "IOM DTM via HDX HAPI"
       },
@@ -208,6 +216,14 @@
         "value": 1049566,
         "asOf": "2027-02-28",
         "source": "IPC Phase 3+ via HDX HAPI"
+      }
+    },
+    "libya": {
+      "iso3": "LBY",
+      "idps": {
+        "value": 106371,
+        "asOf": "2025-12-31",
+        "source": "IOM DTM via HDX HAPI"
       }
     },
     "madagascar": {
@@ -363,7 +379,7 @@
         "source": "OCHA HNO via HDX HAPI"
       },
       "idps": {
-        "value": 3158542,
+        "value": 1992513,
         "asOf": "2025-02-28",
         "source": "IOM DTM via HDX HAPI"
       },
@@ -380,6 +396,11 @@
         "asOf": "2026-12-31",
         "source": "OCHA HNO via HDX HAPI"
       },
+      "idps": {
+        "value": 8594507,
+        "asOf": "2026-10-31",
+        "source": "IOM DTM via HDX HAPI"
+      },
       "foodInsecure": {
         "value": 19466533,
         "asOf": "2026-05-31",
@@ -392,6 +413,11 @@
         "value": 16500000,
         "asOf": "2026-12-31",
         "source": "OCHA HNO via HDX HAPI"
+      },
+      "idps": {
+        "value": 5692804,
+        "asOf": "2026-08-31",
+        "source": "IOM DTM via HDX HAPI"
       }
     },
     "tamils-sri-lanka": {
@@ -408,6 +434,11 @@
         "value": 10849697,
         "asOf": "2026-12-31",
         "source": "OCHA HNO via HDX HAPI"
+      },
+      "idps": {
+        "value": 3492397,
+        "asOf": "2026-10-31",
+        "source": "IOM DTM via HDX HAPI"
       }
     },
     "venezuela": {
@@ -424,6 +455,11 @@
         "value": 23100000,
         "asOf": "2026-12-31",
         "source": "OCHA HNO via HDX HAPI"
+      },
+      "idps": {
+        "value": 175201,
+        "asOf": "2026-10-03",
+        "source": "IOM DTM via HDX HAPI"
       },
       "foodInsecure": {
         "value": 4980505,
