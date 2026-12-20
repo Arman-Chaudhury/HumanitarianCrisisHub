@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "crises": {
     "aboriginal-australians": [
       {
@@ -43,6 +43,12 @@
     ],
     "afghanistan": [
       {
+        "title": "Afghanistan: Humanitarian Access Snapshot (November 2026)",
+        "date": "2026-12-20",
+        "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-access-snapshot-november-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
         "title": "Afghanistan's girls face impossible odds. The world is adding to them",
         "date": "2026-12-18",
         "url": "https://reliefweb.int/report/afghanistan/afghanistans-girls-face-impossible-odds-world-adding-them",
@@ -53,12 +59,6 @@
         "date": "2026-12-18",
         "url": "https://reliefweb.int/report/afghanistan/despite-growing-restrictions-their-rights-and-freedoms-afghan-women-are-working-deliver-life-saving-humanitarian-assistance",
         "source": "UN Women"
-      },
-      {
-        "title": "UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026",
-        "date": "2026-12-18",
-        "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026",
-        "source": "UN High Commissioner for Refugees"
       }
     ],
     "amazon-indigenous": [
@@ -803,6 +803,12 @@
     ],
     "somalia": [
       {
+        "title": "2027 Somalia PSEA Action Plan",
+        "date": "2026-12-20",
+        "url": "https://reliefweb.int/report/somalia/2027-somalia-psea-action-plan",
+        "source": "UN Country Team in Somalia"
+      },
+      {
         "title": "With historic new funding, Somalia will build its own response to climate loss and damage",
         "date": "2026-12-17",
         "url": "https://reliefweb.int/report/somalia/historic-new-funding-somalia-will-build-its-own-response-climate-loss-and-damage",
@@ -813,12 +819,6 @@
         "date": "2026-12-17",
         "url": "https://reliefweb.int/map/yemen/yemen-conflict-related-population-displacement-update-dg-echo-daily-map-09122026",
         "source": "European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations"
-      },
-      {
-        "title": "World: Two thirds of UK public say overseas aid is important for improving children’s lives – Right to Childhood",
-        "date": "2026-12-17",
-        "url": "https://reliefweb.int/report/world/two-thirds-uk-public-say-overseas-aid-important-improving-childrens-lives-right-childhood",
-        "source": "Right to Childhood"
       }
     ],
     "south-sudan": [
@@ -843,22 +843,22 @@
     ],
     "sudan": [
       {
+        "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
+        "date": "2026-12-20",
+        "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "Joint statement: Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan",
+        "date": "2026-12-19",
+        "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
         "title": "South Sudan: Multi-cluster advocacy: Saving lives in 2027 means doing things differently",
         "date": "2026-12-18",
         "url": "https://reliefweb.int/report/south-sudan/multi-cluster-advocacy-saving-lives-2027-means-doing-things-differently",
         "source": "Nutrition Cluster"
-      },
-      {
-        "title": "South Sudan: 3Ws Mapping - Refugee-Led and Civil Society Organizations in Maban - October 2026",
-        "date": "2026-12-18",
-        "url": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-refugee-led-and-civil-society-organizations-maban-october-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "South Sudan - 3Ws Mapping - Humanitarian Presence in Maban - September 2026",
-        "date": "2026-12-18",
-        "url": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-humanitarian-presence-maban-september-2026",
-        "source": "UN High Commissioner for Refugees"
       }
     ],
     "syria": [
@@ -1023,6 +1023,12 @@
     ],
     "yemen": [
       {
+        "title": "Yemen Market and Trade Bulletin November 2026 - Issued on 20th December 2026",
+        "date": "2026-12-20",
+        "url": "https://reliefweb.int/report/yemen/yemen-market-and-trade-bulletin-november-2026-issued-20th-december-2026",
+        "source": "Food and Agriculture Organization of the United Nations"
+      },
+      {
         "title": "Nearly 400,000 people displaced as Yemen crisis deepens, with families sleeping in the open and children going hungry, warns action for humanity",
         "date": "2026-12-18",
         "url": "https://reliefweb.int/report/yemen/nearly-400000-people-displaced-yemen-crisis-deepens-families-sleeping-open-and-children-going-hungry-warns-action-humanity",
@@ -1033,12 +1039,6 @@
         "date": "2026-12-18",
         "url": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-16-30-november-2026",
         "source": "Insecurity Insight"
-      },
-      {
-        "title": "Más de 400.000 personas desplazadas en Yemen mientras se restringe el acceso humanitario",
-        "date": "2026-12-18",
-        "url": "https://reliefweb.int/report/yemen/mas-de-400000-personas-desplazadas-en-yemen-mientras-se-restringe-el-acceso-humanitario",
-        "source": "International Organization for Migration"
       }
     ]
   }
