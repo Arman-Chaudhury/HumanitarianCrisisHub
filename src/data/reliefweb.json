@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "crises": {
     "aboriginal-australians": [
       {
@@ -243,21 +243,21 @@
     ],
     "congo": [
       {
-        "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Novembre 2026)",
+        "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (novembre 2026)",
         "date": "2026-12-25",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Octobre 2026)",
+        "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (octobre 2026)",
         "date": "2026-12-25",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Septembre 2026)",
+        "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (septembre 2026)",
         "date": "2026-12-25",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
@@ -803,6 +803,12 @@
     ],
     "somalia": [
       {
+        "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
+        "date": "2026-12-25",
+        "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
+        "source": "Health Cluster"
+      },
+      {
         "title": "Somalia Early Warning-Early Action Dashboard Time Series Chart: Trends in the Number of Risk Factors in Alarm Phase (Jan 2015 - Nov 2026) FSNAU",
         "date": "2026-12-24",
         "url": "https://reliefweb.int/report/somalia/somalia-early-warning-early-action-dashboard-time-series-chart-trends-number-risk-factors-alarm-phase-jan-2015-nov-2026-fsnau",
@@ -813,15 +819,15 @@
         "date": "2026-12-24",
         "url": "https://reliefweb.int/report/somalia/somalia-early-warning-early-action-trends-risk-factors-jan-2021-nov-2026-indicators-alarm-phase-fsnau",
         "source": "Food Security and Nutrition Analysis Unit - Somalia"
-      },
-      {
-        "title": "Somalia Weekly Weather Forecast - Valid From 23 - 29 Dec 2026",
-        "date": "2026-12-24",
-        "url": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-23-29-dec-2026",
-        "source": "Food and Agriculture Organization of the United Nations"
       }
     ],
     "south-sudan": [
+      {
+        "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
+        "date": "2026-12-25",
+        "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
+        "source": "Health Cluster"
+      },
       {
         "title": "South Sudan Humanitarian Update (1-22 December 2026)",
         "date": "2026-12-24",
@@ -833,15 +839,15 @@
         "date": "2026-12-24",
         "url": "https://reliefweb.int/report/sudan/sudan-advances-nationwide-polio-outbreak-response-12-states",
         "source": "World Health Organization"
-      },
-      {
-        "title": "World: Global Weather Hazards Summary, December 24, 2026 – December 30, 2026",
-        "date": "2026-12-23",
-        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-24-2026-december-30-2026",
-        "source": "Famine Early Warning System Network"
       }
     ],
     "sudan": [
+      {
+        "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
+        "date": "2026-12-25",
+        "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
+        "source": "Health Cluster"
+      },
       {
         "title": "South Sudan Humanitarian Update (1-22 December 2026)",
         "date": "2026-12-24",
@@ -853,12 +859,6 @@
         "date": "2026-12-24",
         "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
-      },
-      {
-        "title": "Sudan advances nationwide polio outbreak response in 12 states",
-        "date": "2026-12-24",
-        "url": "https://reliefweb.int/report/sudan/sudan-advances-nationwide-polio-outbreak-response-12-states",
-        "source": "World Health Organization"
       }
     ],
     "syria": [
