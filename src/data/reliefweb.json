@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "crises": {
     "aboriginal-australians": [
       {
@@ -1023,22 +1023,22 @@
     ],
     "yemen": [
       {
+        "title": "Yemen SLSC Situation Update - 27 December 2026 - DTM Displacement Data",
+        "date": "2026-12-27",
+        "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-dtm-displacement-data",
+        "source": "CCCM Cluster"
+      },
+      {
+        "title": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
+        "date": "2026-12-27",
+        "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
+        "source": "CCCM Cluster"
+      },
+      {
         "title": "IOM Yemen | DTM Conflict displacement snapshot, Update #23 | Reporting period: 16–22 Dec 2026 | Published: 23 Dec 2026",
         "date": "2026-12-24",
         "url": "https://reliefweb.int/report/yemen/iom-yemen-dtm-conflict-displacement-snapshot-update-23-reporting-period-16-22-dec-2026-published-23-dec-2026",
         "source": "International Organization for Migration"
-      },
-      {
-        "title": "World: Global Weather Hazards Summary, December 24, 2026 – December 30, 2026",
-        "date": "2026-12-23",
-        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-24-2026-december-30-2026",
-        "source": "Famine Early Warning System Network"
-      },
-      {
-        "title": "Yemen | Joint Market Monitoring Initiative (JMMI) November 2026",
-        "date": "2026-12-23",
-        "url": "https://reliefweb.int/report/yemen/yemen-joint-market-monitoring-initiative-jmmi-november-2026",
-        "source": "REACH Initiative"
       }
     ]
   }

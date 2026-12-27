@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "crises": {
     "afghanistan": {
       "iso3": "AFG",
@@ -38,11 +38,6 @@
         "value": 4955527,
         "asOf": "2025-10-31",
         "source": "IOM DTM via HDX HAPI"
-      },
-      "foodInsecure": {
-        "value": 15270914,
-        "asOf": "2026-08-31",
-        "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
     "burkina-faso": {
@@ -51,11 +46,6 @@
         "value": 4400000,
         "asOf": "2026-12-31",
         "source": "OCHA HNO via HDX HAPI"
-      },
-      "idps": {
-        "value": 10293,
-        "asOf": "2019-08-30",
-        "source": "IOM DTM via HDX HAPI"
       },
       "foodInsecure": {
         "value": 1749437,
