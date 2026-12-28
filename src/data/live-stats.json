@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "crises": {
     "afghanistan": {
       "iso3": "AFG",
@@ -25,27 +25,22 @@
         "value": 523083,
         "asOf": "2025-10-31",
         "source": "IOM DTM via HDX HAPI"
-      },
-      "foodInsecure": {
-        "value": 14672022,
-        "asOf": "2026-12-31",
-        "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
     "bangladesh-climate": {
       "iso3": "BGD",
-      "idps": {
-        "value": 4955527,
-        "asOf": "2025-10-31",
-        "source": "IOM DTM via HDX HAPI"
+      "foodInsecure": {
+        "value": 15270914,
+        "asOf": "2026-08-31",
+        "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
     "burkina-faso": {
       "iso3": "BFA",
-      "peopleInNeed": {
-        "value": 4400000,
-        "asOf": "2026-12-31",
-        "source": "OCHA HNO via HDX HAPI"
+      "idps": {
+        "value": 10293,
+        "asOf": "2019-08-30",
+        "source": "IOM DTM via HDX HAPI"
       },
       "foodInsecure": {
         "value": 1749437,
@@ -140,11 +135,6 @@
         "asOf": "2024-12-31",
         "source": "OCHA HNO via HDX HAPI"
       },
-      "idps": {
-        "value": 1919993,
-        "asOf": "2024-08-31",
-        "source": "IOM DTM via HDX HAPI"
-      },
       "foodInsecure": {
         "value": 16756345,
         "asOf": "2021-06-30",
@@ -175,16 +165,6 @@
         "value": 4796040,
         "asOf": "2026-12-31",
         "source": "OCHA HNO via HDX HAPI"
-      },
-      "idps": {
-        "value": 3262080,
-        "asOf": "2024-09-30",
-        "source": "IOM DTM via HDX HAPI"
-      },
-      "foodInsecure": {
-        "value": 5095741,
-        "asOf": "2026-09-30",
-        "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
     "iraq": {
@@ -284,11 +264,6 @@
         "value": 491302,
         "asOf": "2026-04-30",
         "source": "IOM DTM via HDX HAPI"
-      },
-      "foodInsecure": {
-        "value": 1855774,
-        "asOf": "2025-12-31",
-        "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
     "nigeria": {
@@ -302,11 +277,6 @@
         "value": 2368731,
         "asOf": "2026-03-31",
         "source": "IOM DTM via HDX HAPI"
-      },
-      "foodInsecure": {
-        "value": 27212933,
-        "asOf": "2025-12-31",
-        "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
     "pakistan-floods": {
@@ -368,11 +338,6 @@
         "asOf": "2026-12-31",
         "source": "OCHA HNO via HDX HAPI"
       },
-      "idps": {
-        "value": 1992513,
-        "asOf": "2025-02-28",
-        "source": "IOM DTM via HDX HAPI"
-      },
       "foodInsecure": {
         "value": 5972144,
         "asOf": "2025-11-30",
@@ -424,11 +389,6 @@
         "value": 10849697,
         "asOf": "2026-12-31",
         "source": "OCHA HNO via HDX HAPI"
-      },
-      "idps": {
-        "value": 3492397,
-        "asOf": "2026-10-31",
-        "source": "IOM DTM via HDX HAPI"
       }
     },
     "venezuela": {
