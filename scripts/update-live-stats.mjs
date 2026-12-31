@@ -19,18 +19,18 @@ const BASE = "https://hapi.humdata.org/api/v2";
 const APP = Buffer.from("crisishub:chaudhura@gmail.com").toString("base64");
 
 /** Crisis slug → ISO3 country HAPI reports on. Multi-country or
- *  sub-national crises without a clean national proxy are omitted. */
+ *  sub-national crises without a clean national proxy are omitted.
+ *  Rohingya is left out on purpose: Bangladesh's national IDP and IPC
+ *  figures describe Bangladeshis, not the refugees in Cox's Bazar. */
 const ISO3 = {
   afghanistan: "AFG", "bangladesh-climate": "BGD", "burkina-faso": "BFA",
   cameroon: "CMR", "central-african-republic": "CAF", chad: "TCD",
-  colombia: "COL", congo: "COD", eritrea: "ERI", ethiopia: "ETH", haiti: "HTI",
+  colombia: "COL", congo: "COD", ethiopia: "ETH", haiti: "HTI",
   iraq: "IRQ", lebanon: "LBN", libya: "LBY", madagascar: "MDG", mali: "MLI",
   mozambique: "MOZ", myanmar: "MMR", niger: "NER", nigeria: "NGA",
-  "north-korea": "PRK", "pakistan-floods": "PAK", balochistan: "PAK",
-  palestine: "PSE", rohingya: "BGD", somalia: "SOM", "south-sudan": "SSD",
-  sudan: "SDN", syria: "SYR", "tamils-sri-lanka": "LKA", ukraine: "UKR",
-  venezuela: "VEN", yemen: "YEM", "horn-of-africa-drought": "SOM",
-  "amazon-indigenous": "BRA", "adivasi-india": "IND", iran: "IRN",
+  "pakistan-floods": "PAK", palestine: "PSE", somalia: "SOM",
+  "south-sudan": "SSD", sudan: "SDN", syria: "SYR", ukraine: "UKR",
+  venezuela: "VEN", yemen: "YEM",
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

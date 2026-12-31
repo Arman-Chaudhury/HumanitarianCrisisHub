@@ -299,19 +299,6 @@
         "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
-    "rohingya": {
-      "iso3": "BGD",
-      "idps": {
-        "value": 4955527,
-        "asOf": "2025-10-31",
-        "source": "IOM DTM via HDX HAPI"
-      },
-      "foodInsecure": {
-        "value": 15270914,
-        "asOf": "2026-08-31",
-        "source": "IPC Phase 3+ via HDX HAPI"
-      }
-    },
     "somalia": {
       "iso3": "SOM",
       "peopleInNeed": {
