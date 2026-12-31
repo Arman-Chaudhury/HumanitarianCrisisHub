@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Crisis } from "@/types/crisis";
 import { STATUS_COLORS, STATUS_LABELS } from "@/lib/statusColors";
+import { headlineFigures } from "@/lib/liveStats";
 import CrisisPhotos from "./CrisisPhotos";
 import LatestUpdates from "./LatestUpdates";
 
@@ -37,6 +38,7 @@ export default function Dossier({
   onDescend,
 }: DossierProps) {
   const [copied, setCopied] = useState(false);
+  const figures = headlineFigures(crisis);
 
   useEffect(() => {
     setCopied(false);
@@ -99,21 +101,26 @@ export default function Dossier({
           {crisis.summary}
         </p>
 
-        <dl className="my-6 grid grid-cols-2 gap-4 border-y border-white/10 py-5">
-          {crisis.stats.slice(0, 2).map((stat) => (
-            <div key={stat.label}>
+        <dl className="mt-6 grid grid-cols-2 gap-4 border-t border-white/10 pt-5">
+          {figures.map((figure) => (
+            <div key={figure.label}>
               <dt className="text-xs uppercase tracking-wide text-white/50">
-                {stat.label}
+                {figure.label}
               </dt>
               <dd className="mt-1 text-3xl font-semibold tracking-tight">
-                {stat.value}
+                {figure.value}
               </dd>
               <dd className="mt-2 text-xs leading-relaxed text-white/50">
-                {stat.source}
+                {figure.source}
               </dd>
             </div>
           ))}
         </dl>
+        <p className="mb-6 mt-4 border-b border-white/10 pb-5 text-xs text-white/45">
+          {figures.some((f) => f.live)
+            ? "UN figures refresh nightly from the Humanitarian Data Exchange."
+            : "Figures from the sources named, checked by hand."}
+        </p>
 
         <Link
           href={`/crises/${crisis.slug}#help`}

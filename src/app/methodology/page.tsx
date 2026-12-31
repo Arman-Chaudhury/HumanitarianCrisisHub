@@ -64,9 +64,12 @@ export default function MethodologyPage() {
           </li>
         </ul>
         <p className="font-sans text-base leading-[1.8] text-text-body mb-4">
-          Automated figures are shown alongside, never in place of, the curated
-          statistics. Countries without a UN response plan have no live
-          indicators, and the section is omitted for them.
+          The headline figures on the globe come from this feed when it has a
+          value from the last 18 months, each with its source and reference
+          period. Where it has nothing that recent, the hand-checked
+          statistics take their place. Crisis pages show both. Countries
+          without a UN response plan have no live indicators, and the section
+          is omitted for them.
         </p>
       </section>
 
