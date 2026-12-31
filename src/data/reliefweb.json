@@ -1,27 +1,33 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "crises": {
     "afghanistan": [
       {
-        "title": "Afghanistan: ADI Working Group Meeting (30 December 2026)",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/afghanistan/adi-working-group-meeting-30-december-2026",
-        "source": "Agency Coordinating Body for Afghan Relief and Development"
+        "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-126-arrest-and-detentionflow-monitoring-15-september-2023-26-december-2026",
+        "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Afghanistan: Humanitarian Needs and Response Plan 2026, Response Overview (1 January - 31 October 2026)",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-needs-and-response-plan-2026-response-overview-1-january-31-october-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
-      },
-      {
-        "title": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
+        "title": "Afghanistan: Bi-Weekly Market Report, Issue 320: Second Half – December 2026",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/afghanistan/afghanistan-bi-weekly-market-report-issue-320-second-half-december-2026",
         "source": "World Food Programme"
+      },
+      {
+        "title": "Data for Afghanistan: Latest Poverty Lines by Afghanistan Provinces, November 2026",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-latest-poverty-lines-afghanistan-provinces-november-2026",
+        "source": "Data for Afghanistan"
       }
     ],
     "bangladesh-climate": [
+      {
+        "title": "QRCS provides food, better shelter for refugees in Bangladesh [EN/AR]",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar",
+        "source": "Qatar Red Crescent Society"
+      },
       {
         "title": "Multi-hazard risk analysis (2014-2025) of climate-related disasters in Bangladesh (October 2026)",
         "date": "2026-12-22",
@@ -33,15 +39,15 @@
         "date": "2026-12-22",
         "url": "https://reliefweb.int/report/bangladesh/humanitarian-action-children-2027-bangladesh",
         "source": "UN Children's Fund"
-      },
-      {
-        "title": "Integrated Nutrition Survey - Kurigram District, Bangladesh (May, 2026)",
-        "date": "2026-12-21",
-        "url": "https://reliefweb.int/report/bangladesh/integrated-nutrition-survey-kurigram-district-bangladesh-may-2026",
-        "source": "Action Against Hunger"
       }
     ],
     "burkina-faso": [
+      {
+        "title": "Spain: IOM-UNHCR - Western Mediterranean Route Factsheet - Jan-Jun 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/spain/iom-unhcr-western-mediterranean-route-factsheet-jan-jun-2026",
+        "source": "International Organization for Migration"
+      },
       {
         "title": "Mali: UNHCR Route Snapshot: Western Africa Atlantic Route (January - June 2026)",
         "date": "2026-12-29",
@@ -53,71 +59,65 @@
         "date": "2026-12-29",
         "url": "https://reliefweb.int/report/mali/unhcr-route-report-western-africa-atlantic-route-mixed-movements-and-protection-january-june-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 28 December 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-28-december-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
     "cameroon": [
       {
-        "title": "Cameroon: NWSW MSNA 2026 Child Protection Snapshot",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/cameroon/cameroon-nwsw-msna-2026-child-protection-snapshot",
-        "source": "Child Protection Area of Responsibility"
+        "title": "World: Évolution de l'insécurité alimentaire et nutritionnelle en période de soudure au Sahel, en Afrique de l'Ouest et au Cameroun (2021–2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/evolution-de-linsecurite-alimentaire-et-nutritionnelle-en-periode-de-soudure-au-sahel-en-afrique-de-louest-et-au-cameroun-2021-2026",
+        "source": "Action Against Hunger"
       },
       {
-        "title": "Cameroon: North West & South West Regions Nutrition Cluster 5Ws Quarterly Reach and Operational Presence (July-Sept. 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/cameroon/cameroon-north-west-south-west-regions-nutrition-cluster-5ws-quarterly-reach-and-operational-presence-july-sept-2026",
-        "source": "Nutrition Cluster"
+        "title": "World: Sahel, West Africa and Cameroon: Six years of Food and Nutrition insecurity - An analysis of trends during the Lean Season 2021–2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/sahel-west-africa-and-cameroon-six-years-food-and-nutrition-insecurity-analysis-trends-during-lean-season-2021-2026",
+        "source": "Action Against Hunger"
       },
       {
-        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 28 December 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-28-december-2026",
+        "title": "Cameroon Humanitarian Update - December 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
     "central-african-republic": [
       {
+        "title": "Cameroon Humanitarian Update - December 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "Central African Republic: Situation Report No. 100, as of 29 December 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-100-29-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
         "title": "CAR: République centrafricaine : Rapport de situation N° 100 au 29 décembre 2026",
         "date": "2026-12-30",
         "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-rapport-de-situation-ndeg-100-au-29-decembre-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
-      },
-      {
-        "title": "Sudan: RBESA: EAC region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-eac-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Sudan: RBESA: IGAD region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-igad-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
       }
     ],
     "chad": [
       {
-        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 28 December 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-28-december-2026",
+        "title": "Cameroon Humanitarian Update - December 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "UNHCR RBWCA - Democratic Republic of the Congo Refugees Situation - November 2026",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Spain: IOM-UNHCR - Western Mediterranean Route Factsheet - Jan-Jun 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/spain/iom-unhcr-western-mediterranean-route-factsheet-jan-jun-2026",
+        "source": "International Organization for Migration"
       },
       {
-        "title": "UNHCR CORE Situation d'urgence au Tchad - Mise à jour des arrivées du Soudan 27 dec. 2026",
-        "date": "2026-12-28",
-        "url": "https://reliefweb.int/report/chad/unhcr-core-situation-durgence-au-tchad-mise-jour-des-arrivees-du-soudan-27-dec-2026",
+        "title": "RBESA | South Sudan Situation: Population of Concern to UNHCR (30 November 2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/south-sudan/rbesa-south-sudan-situation-population-concern-unhcr-30-november-2026",
         "source": "UN High Commissioner for Refugees"
       }
     ],
@@ -143,62 +143,62 @@
     ],
     "congo": [
       {
-        "title": "Burundi Situation: Population of Concern to UNHCR - 30 November 2026",
+        "title": "Nigeria: Afrique de l’Ouest et centrale : Derniers événements en bref (du 22 au 28 décembre 2026)",
         "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/burundi/burundi-situation-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Burundi - 29 décembre 2026 - Afflux de personnes en provenance de l'est de la RD Congo",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/burundi/burundi-29-decembre-2026-afflux-de-personnes-en-provenance-de-lest-de-la-rd-congo",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 52 - à la date du 27 décembre 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-52-la-date-du-27-decembre-2026",
+        "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-22-au-28-decembre-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "Nigeria: West and Central Africa: Latest Events at a glance (22–28 December 2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-22-28-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "DR Congo: Haut-Uélé | Présence opérationnelle des partenaires de la riposte à Ebola au 17 Décembre 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/map/democratic-republic-congo/haut-uele-presence-operationnelle-des-partenaires-de-la-riposte-ebola-au-17-decembre-2026",
+        "source": "Health Cluster"
       }
     ],
     "ethiopia": [
+      {
+        "title": "WFP Ethiopia Country Brief December 2026",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/ethiopia/wfp-ethiopia-country-brief-december-2026",
+        "source": "World Food Programme"
+      },
+      {
+        "title": "MSF Sudan: Teams adapt medical activities as insecurity intensifies in eastern Sudan",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-adapt-medical-activities-insecurity-intensifies-eastern-sudan",
+        "source": "Médecins Sans Frontières"
+      },
       {
         "title": "Sudan: Regional Dashboard RBESA: Refugees and asylum-seekers by country of asylum as of 30 November 2026",
         "date": "2026-12-30",
         "url": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-refugees-and-asylum-seekers-country-asylum-30-november-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Sudan: RBESA: EAC region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-eac-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Sudan: RBESA: IGAD region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-igad-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
       }
     ],
     "haiti": [
       {
-        "title": "Bolivia: UNICEF Latin America and Caribbean Region Humanitarian Situation Report No. 2 (El Niño Multi-Country Preparedness and Response), 18 September - 11 December 2026",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/bolivia-plurinational-state/unicef-latin-america-and-caribbean-region-humanitarian-situation-report-no-2-el-nino-multi-country-preparedness-and-response-18-september-11-december-2026",
+        "title": "Mexico: Protection Monitoring (July – September 2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026",
         "source": "UN Children's Fund"
       },
       {
-        "title": "World: EU Solidarity in action in 2026",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/world/eu-solidarity-action-2026",
-        "source": "European Commission"
+        "title": "Paraguay: Latin America & The Caribbean - Situation Update: El Niño (as of 28 December 2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/paraguay/latin-america-caribbean-situation-update-el-nino-28-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       },
       {
-        "title": "Haiti: Haïti - Secteur Sécurité Alimentaire : Bulletin trimestriel 3 | juillet - septembre 2026",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/haiti/haiti-secteur-securite-alimentaire-bulletin-trimestriel-3-juillet-septembre-2026",
-        "source": "Food and Agriculture Organization of the United Nations"
+        "title": "Paraguay: Latinoamérica y El Caribe - Actualización de Situación: El Niño (al 28 de diciembre 2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/paraguay/latinoamerica-y-el-caribe-actualizacion-de-situacion-el-nino-al-28-de-diciembre-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
     "iraq": [
@@ -223,6 +223,12 @@
     ],
     "lebanon": [
       {
+        "title": "UNHCR Syria Operational Update - November 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/syrian-arab-republic/unhcr-syria-operational-update-november-2026",
+        "source": "UN High Commissioner for Refugees"
+      },
+      {
         "title": "World: EU Solidarity in action in 2026",
         "date": "2026-12-29",
         "url": "https://reliefweb.int/report/world/eu-solidarity-action-2026",
@@ -233,35 +239,35 @@
         "date": "2026-12-28",
         "url": "https://reliefweb.int/report/world/lives-line-health-funding-falls-short-across-eastern-mediterranean-region",
         "source": "World Health Organization"
-      },
-      {
-        "title": "Lebanon Situation Analysis: (07/12/2026 - 13/12/2026)",
-        "date": "2026-12-28",
-        "url": "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-07122026-13122026",
-        "source": "Data Friendly Space"
       }
     ],
     "libya": [
       {
-        "title": "Afghanistan: EMR Polio Bulletin - Issue No. 1473, Week 51 (ending on 27/12/2026)",
-        "date": "2026-12-28",
-        "url": "https://reliefweb.int/report/afghanistan/emr-polio-bulletin-issue-no-1473-week-51-ending-27122026",
-        "source": "World Health Organization"
-      },
-      {
-        "title": "Italy weekly sea arrivals update - 28 December 2026",
-        "date": "2026-12-28",
-        "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-28-december-2026",
+        "title": "World: Le HCR appelle à agir : malgré la baisse des arrivées par la mer, les décès augmentent sur certaines routes | HCR",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/le-hcr-appelle-agir-malgre-la-baisse-des-arrivees-par-la-mer-les-deces-augmentent-sur-certaines-routes-hcr",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Sudan Emergency: Population movements from Sudan (21 December 2026)",
-        "date": "2026-12-24",
-        "url": "https://reliefweb.int/report/sudan/sudan-emergency-population-movements-sudan-21-december-2026",
+        "title": "World: UNHCR urges action; even with declining maritime arrivals, deaths are rising in places",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/unhcr-urges-action-even-declining-maritime-arrivals-deaths-are-rising-places",
         "source": "UN High Commissioner for Refugees"
+      },
+      {
+        "title": "Spain: IOM-UNHCR - Western Mediterranean Route Factsheet - Jan-Jun 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/spain/iom-unhcr-western-mediterranean-route-factsheet-jan-jun-2026",
+        "source": "International Organization for Migration"
       }
     ],
     "madagascar": [
+      {
+        "title": "World: Global Weather Hazards Summary, December 31, 2026 - January 06, 2027",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-31-2026-january-06-2027",
+        "source": "Famine Early Warning System Network"
+      },
       {
         "title": "UNHCR RBWCA - Democratic Republic of the Congo Refugees Situation - November 2026",
         "date": "2026-12-29",
@@ -273,35 +279,35 @@
         "date": "2026-12-23",
         "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-24-2026-december-30-2026",
         "source": "Famine Early Warning System Network"
-      },
-      {
-        "title": "Madagascar Drought Assessment: DREF Operational (MDRMG028), 22 December 2026",
-        "date": "2026-12-22",
-        "url": "https://reliefweb.int/report/madagascar/madagascar-drought-assessment-dref-operational-mdrmg028-22-december-2026",
-        "source": "International Federation of Red Cross and Red Crescent Societies"
       }
     ],
     "mali": [
       {
-        "title": "Mali: UNHCR Route Snapshot: Western Africa Atlantic Route (January - June 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/mali/unhcr-route-snapshot-western-africa-atlantic-route-january-june-2026",
+        "title": "World: ACNUR insta a actuar: aunque las llegadas por mar disminuyen, las muertes aumentan en algunos lugares",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/acnur-insta-actuar-aunque-las-llegadas-por-mar-disminuyen-las-muertes-aumentan-en-algunos-lugares",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Mali: UNHCR Route Report: Western Africa Atlantic Route - Mixed Movements and Protection (January - June 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/mali/unhcr-route-report-western-africa-atlantic-route-mixed-movements-and-protection-january-june-2026",
+        "title": "World: Le HCR appelle à agir : malgré la baisse des arrivées par la mer, les décès augmentent sur certaines routes | HCR",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/le-hcr-appelle-agir-malgre-la-baisse-des-arrivees-par-la-mer-les-deces-augmentent-sur-certaines-routes-hcr",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 28 December 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-28-december-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
+        "title": "World: UNHCR urges action; even with declining maritime arrivals, deaths are rising in places",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/unhcr-urges-action-even-declining-maritime-arrivals-deaths-are-rising-places",
+        "source": "UN High Commissioner for Refugees"
       }
     ],
     "mozambique": [
+      {
+        "title": "World: Global Weather Hazards Summary, December 31, 2026 - January 06, 2027",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-31-2026-january-06-2027",
+        "source": "Famine Early Warning System Network"
+      },
       {
         "title": "Sudan: Regional Dashboard RBESA: IDPs Dashboard - 30 November 2026",
         "date": "2026-12-30",
@@ -309,76 +315,70 @@
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026 [ENG/PT]",
+        "title": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026 [EN/PT]",
         "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026-engpt",
+        "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026-enpt",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
-      },
-      {
-        "title": "UNHCR RBWCA - Democratic Republic of the Congo Refugees Situation - November 2026",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-november-2026",
-        "source": "UN High Commissioner for Refugees"
       }
     ],
     "myanmar": [
       {
-        "title": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
-        "source": "World Food Programme"
+        "title": "Myanmar Health Cluster Bulletin November-December 2026",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/myanmar/myanmar-health-cluster-bulletin-november-december-2026",
+        "source": "Health Cluster"
       },
       {
-        "title": "A Route-Based Snapshot: Data & Trends for Refugees from Myanmar, as of end-November 2026",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/myanmar/route-based-snapshot-data-trends-refugees-myanmar-end-november-2026",
+        "title": "World: ACNUR insta a actuar: aunque las llegadas por mar disminuyen, las muertes aumentan en algunos lugares",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/acnur-insta-actuar-aunque-las-llegadas-por-mar-disminuyen-las-muertes-aumentan-en-algunos-lugares",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Afghanistan: Asia and the Pacific Regional Humanitarian Overview 2026 (as of 29 December 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/afghanistan/asia-and-pacific-regional-humanitarian-overview-2026-29-december-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
+        "title": "World: Le HCR appelle à agir : malgré la baisse des arrivées par la mer, les décès augmentent sur certaines routes | HCR",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/le-hcr-appelle-agir-malgre-la-baisse-des-arrivees-par-la-mer-les-deces-augmentent-sur-certaines-routes-hcr",
+        "source": "UN High Commissioner for Refugees"
       }
     ],
     "niger": [
       {
-        "title": "Niger : Mécanisme de Réponse Rapide (RRM) - Aperçu novembre 2026",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/niger/niger-mecanisme-de-reponse-rapide-rrm-apercu-novembre-2026",
-        "source": "Action contre la Faim France"
-      },
-      {
-        "title": "Mali: UNHCR Route Snapshot: Western Africa Atlantic Route (January - June 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/mali/unhcr-route-snapshot-western-africa-atlantic-route-january-june-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 28 December 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-28-december-2026",
+        "title": "Nigeria: Afrique de l’Ouest et centrale : Derniers événements en bref (du 22 au 28 décembre 2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-22-au-28-decembre-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "Nigeria: West and Central Africa: Latest Events at a glance (22–28 December 2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-22-28-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "Spain: IOM-UNHCR - Western Mediterranean Route Factsheet - Jan-Jun 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/spain/iom-unhcr-western-mediterranean-route-factsheet-jan-jun-2026",
+        "source": "International Organization for Migration"
       }
     ],
     "nigeria": [
       {
-        "title": "DR Congo: Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026",
-        "source": "International Medical Corps"
-      },
-      {
-        "title": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
-        "source": "World Food Programme"
-      },
-      {
-        "title": "DR Congo: West and Central Africa: 2026 Regional Funding Status - General Overview (as of 28 December 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-28-december-2026",
+        "title": "Nigeria: Afrique de l’Ouest et centrale : Derniers événements en bref (du 22 au 28 décembre 2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-22-au-28-decembre-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "Nigeria: West and Central Africa: Latest Events at a glance (22–28 December 2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-22-28-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "World: Évolution de l'insécurité alimentaire et nutritionnelle en période de soudure au Sahel, en Afrique de l'Ouest et au Cameroun (2021–2026)",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/evolution-de-linsecurite-alimentaire-et-nutritionnelle-en-periode-de-soudure-au-sahel-en-afrique-de-louest-et-au-cameroun-2021-2026",
+        "source": "Action Against Hunger"
       }
     ],
     "pakistan-floods": [
@@ -403,25 +403,31 @@
     ],
     "palestine": [
       {
+        "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
+        "source": "Emergency Telecommunications Cluster"
+      },
+      {
+        "title": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
+        "source": "Emergency Telecommunications Cluster"
+      },
+      {
         "title": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
         "date": "2026-12-29",
         "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
         "source": "World Food Programme"
-      },
-      {
-        "title": "oPt: Palestine Flood 2026: DREF Operation (MDRPS016)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-mdrps016",
-        "source": "International Federation of Red Cross and Red Crescent Societies"
-      },
-      {
-        "title": "World: EU Solidarity in action in 2026",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/world/eu-solidarity-action-2026",
-        "source": "European Commission"
       }
     ],
     "rohingya": [
+      {
+        "title": "World: UNHCR urges action; even with declining maritime arrivals, deaths are rising in places",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/unhcr-urges-action-even-declining-maritime-arrivals-deaths-are-rising-places",
+        "source": "UN High Commissioner for Refugees"
+      },
       {
         "title": "Thailand: MMC 4Mi Infographic – Protection risks of Rohingya in Southeast Asia (December 2026)",
         "date": "2026-12-28",
@@ -433,75 +439,75 @@
         "date": "2026-12-28",
         "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-access-assistance-rohingya-refugees-southeast-asia-december-2026",
         "source": "Mixed Migration Centre"
-      },
-      {
-        "title": "Humanitarian Action for Children 2027 - Bangladesh",
-        "date": "2026-12-22",
-        "url": "https://reliefweb.int/report/bangladesh/humanitarian-action-children-2027-bangladesh",
-        "source": "UN Children's Fund"
       }
     ],
     "somalia": [
       {
-        "title": "Regional Bureau for Eastern and Southern Africa: Somalia Situation | Population of concern to UNHCR (as of 30 November 2026)",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/somalia/regional-bureau-eastern-and-southern-africa-somalia-situation-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Somalia Weekly Weather Forecast - Valid From 30 Dec 2026 - 05 Jan 2027",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-30-dec-2026-05-jan-2027",
+        "source": "Food and Agriculture Organization of the United Nations"
       },
       {
-        "title": "Sudan: Regional Dashboard RBESA: Refugees and asylum-seekers by country of asylum as of 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-refugees-and-asylum-seekers-country-asylum-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Somalia Nutrition Response Highlights 2026 (January - November 2026)",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/somalia/somalia-nutrition-response-highlights-2026-january-november-2026",
+        "source": "Nutrition Cluster"
       },
       {
-        "title": "Sudan: RBESA: EAC region - Population of Concern to UNHCR - 30 November 2026",
+        "title": "WFP Somalia Country Brief December 2026",
         "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-eac-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "url": "https://reliefweb.int/report/somalia/wfp-somalia-country-brief-december-2026",
+        "source": "World Food Programme"
       }
     ],
     "south-sudan": [
       {
+        "title": "World: Global Weather Hazards Summary, December 31, 2026 - January 06, 2027",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-31-2026-january-06-2027",
+        "source": "Famine Early Warning System Network"
+      },
+      {
+        "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #52, Date: 21 to 27 Dec 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/south-sudan/who-weekly-situation-update-ongoing-health-emergency-events-south-sudan-week-52-date-21-27-dec-2026",
+        "source": "World Health Organization"
+      },
+      {
         "title": "Sudan: Regional Dashboard RBESA: Refugees and asylum-seekers by country of asylum as of 30 November 2026",
         "date": "2026-12-30",
         "url": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-refugees-and-asylum-seekers-country-asylum-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Sudan: RBESA: EAC region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-eac-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Sudan: RBESA: IGAD region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-igad-region-population-concern-unhcr-30-november-2026",
         "source": "UN High Commissioner for Refugees"
       }
     ],
     "sudan": [
       {
-        "title": "Sudan: Regional Dashboard RBESA: Refugees and asylum-seekers by country of asylum as of 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-refugees-and-asylum-seekers-country-asylum-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "Sudan: MSF concludes activities at Bashair teaching hospital in Khartoum",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/sudan/sudan-msf-concludes-activities-bashair-teaching-hospital-khartoum",
+        "source": "Médecins Sans Frontières"
       },
       {
-        "title": "Sudan: RBESA: EAC region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-eac-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
+        "title": "MSF Sudan: Teams adapt medical activities as insecurity intensifies in eastern Sudan",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-adapt-medical-activities-insecurity-intensifies-eastern-sudan",
+        "source": "Médecins Sans Frontières"
       },
       {
-        "title": "Sudan: RBESA: IGAD region - Population of Concern to UNHCR - 30 November 2026",
+        "title": "World: ACNUR insta a actuar: aunque las llegadas por mar disminuyen, las muertes aumentan en algunos lugares",
         "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-igad-region-population-concern-unhcr-30-november-2026",
+        "url": "https://reliefweb.int/report/world/acnur-insta-actuar-aunque-las-llegadas-por-mar-disminuyen-las-muertes-aumentan-en-algunos-lugares",
         "source": "UN High Commissioner for Refugees"
       }
     ],
     "syria": [
+      {
+        "title": "UNHCR Syria Operational Update - November 2026",
+        "date": "2026-12-30",
+        "url": "https://reliefweb.int/report/syrian-arab-republic/unhcr-syria-operational-update-november-2026",
+        "source": "UN High Commissioner for Refugees"
+      },
       {
         "title": "Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]",
         "date": "2026-12-29",
@@ -513,31 +519,25 @@
         "date": "2026-12-29",
         "url": "https://reliefweb.int/report/world/eu-solidarity-action-2026",
         "source": "European Commission"
-      },
-      {
-        "title": "World: Lives on the line as health funding falls short across the Eastern Mediterranean Region",
-        "date": "2026-12-28",
-        "url": "https://reliefweb.int/report/world/lives-line-health-funding-falls-short-across-eastern-mediterranean-region",
-        "source": "World Health Organization"
       }
     ],
     "ukraine": [
       {
-        "title": "Newsletter_GBV AoR Ukraine Achievements 2025",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/ukraine/newslettergbv-aor-ukraine-achievements-2025",
-        "source": "Gender Based Violence Area of Responsibility"
+        "title": "UNHCR Ukraine Operational Update - 11 December 2026",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
+        "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Ukraine: Emergency and Early Recovery Response Plan 2026 - 2028 (2027 update)",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/ukraine/ukraine-emergency-and-early-recovery-response-plan-2026-2028-2027-update",
-        "source": "Food and Agriculture Organization of the United Nations"
+        "title": "Poland: Economic Inclusion Working Group - Meeting Minutes (30 July 2026)",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-30-july-2026",
+        "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Poland: Protection Sector - Presentation by Right to Protection (30 October 2026) [EN/PL]",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/poland/poland-protection-sector-presentation-right-protection-30-october-2026-enpl",
+        "title": "Poland: Economic Inclusion Working Group Meeting Minutes - 29 October 2026",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-29-october-2026",
         "source": "UN High Commissioner for Refugees"
       }
     ],
@@ -563,21 +563,21 @@
     ],
     "yemen": [
       {
-        "title": "Sudan: RBESA: EAC region - Population of Concern to UNHCR - 30 November 2026",
+        "title": "Urgent evacuation of patients as airstrikes damage Mokha General Hospital in Yemen",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/yemen/urgent-evacuation-patients-airstrikes-damage-mokha-general-hospital-yemen",
+        "source": "Médecins Sans Frontières"
+      },
+      {
+        "title": "World: ACNUR insta a actuar: aunque las llegadas por mar disminuyen, las muertes aumentan en algunos lugares",
         "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-eac-region-population-concern-unhcr-30-november-2026",
+        "url": "https://reliefweb.int/report/world/acnur-insta-actuar-aunque-las-llegadas-por-mar-disminuyen-las-muertes-aumentan-en-algunos-lugares",
         "source": "UN High Commissioner for Refugees"
       },
       {
-        "title": "Sudan: RBESA: IGAD region - Population of Concern to UNHCR - 30 November 2026",
+        "title": "World: Le HCR appelle à agir : malgré la baisse des arrivées par la mer, les décès augmentent sur certaines routes | HCR",
         "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-igad-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Sudan: RBESA: SADC region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-sadc-region-population-concern-unhcr-30-november-2026",
+        "url": "https://reliefweb.int/report/world/le-hcr-appelle-agir-malgre-la-baisse-des-arrivees-par-la-mer-les-deces-augmentent-sur-certaines-routes-hcr",
         "source": "UN High Commissioner for Refugees"
       }
     ]
