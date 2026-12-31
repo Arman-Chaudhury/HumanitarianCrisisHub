@@ -20,12 +20,14 @@ export default function MethodologyPage() {
       <section className="mb-12">
         <h2 className="font-sans font-semibold text-xl text-text-bright mb-4">Crisis selection</h2>
         <p className="font-sans text-base leading-[1.8] text-text-body mb-4">
-          Each entry meets three tests: a large affected population, documentation
-          by at least one UN agency or major international humanitarian
-          organization, and limited sustained public attention relative to its
-          scale. Entries are classified as escalating, active, or underreported
-          based on the trajectory described in the most recent UN situation
-          reporting.
+          Each entry is a humanitarian emergency that the UN tracks with
+          national data: UN OCHA, IOM, or the IPC publishes figures for it on
+          the Humanitarian Data Exchange. Each situation has one page, so
+          regional groupings that repeat country pages are left out, and so
+          are long-running human rights situations that have no UN
+          humanitarian response. Entries are classified as escalating, active,
+          or underreported based on the trajectory described in the most
+          recent UN situation reporting.
         </p>
       </section>
 
@@ -62,9 +64,12 @@ export default function MethodologyPage() {
           </li>
         </ul>
         <p className="font-sans text-base leading-[1.8] text-text-body mb-4">
-          Automated figures are shown alongside, never in place of, the curated
-          statistics. Countries without a UN response plan have no live
-          indicators, and the section is omitted for them.
+          The headline figures on the globe come from this feed when it has a
+          value from the last 18 months, each with its source and reference
+          period. Where it has nothing that recent, the hand-checked
+          statistics take their place. Crisis pages show both. Countries
+          without a UN response plan have no live indicators, and the section
+          is omitted for them.
         </p>
       </section>
 
@@ -88,7 +93,7 @@ export default function MethodologyPage() {
           license credit where it appears.
         </p>
         <p className="font-sans text-base leading-[1.8] text-text-body mb-4">
-          The globe uses NASA Blue Marble satellite imagery.
+          The globe uses NASA Blue Marble satellite imagery. The descent into a place streams Esri World Imagery (Esri, Maxar, Earthstar Geographics, and the GIS User Community), which is undated and shows the ground as it was when last captured, Mapzen terrain tiles hosted by AWS, and building footprints from OpenStreetMap contributors. The before-and-after views are single Copernicus Sentinel-2 scenes, each from one day, with the date printed on the frame; they contain modified Copernicus Sentinel data and are fetched once by a script in the source code, never altered. Nothing on this site is generated or altered by AI imagery tools.
         </p>
       </section>
 

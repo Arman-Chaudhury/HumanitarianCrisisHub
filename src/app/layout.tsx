@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { getAllCrises } from "@/lib/crises";
+
+const CRISIS_COUNT = getAllCrises().length;
 
 export const metadata: Metadata = {
   title: {
@@ -9,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | Crisis Hub",
   },
   description:
-    "Independent, sourced briefings on 52 humanitarian crises, with vetted organizations to support, ways to raise awareness, and steps to press for policy change.",
+    `Independent, sourced briefings on ${CRISIS_COUNT} humanitarian crises, with vetted organizations to support, ways to raise awareness, and steps to press for policy change.`,
   metadataBase: new URL("https://crisis-hub.vercel.app"),
   openGraph: {
     type: "website",
@@ -17,7 +20,7 @@ export const metadata: Metadata = {
     siteName: "Crisis Hub",
     title: "Crisis Hub: humanitarian crisis briefings and how to help",
     description:
-      "Sourced briefings on 52 humanitarian crises, refreshed nightly from UN data, with vetted ways to help.",
+      `Sourced briefings on ${CRISIS_COUNT} humanitarian crises, refreshed nightly from UN data, with vetted ways to help.`,
     images: [
       {
         url: "/og.jpg",
@@ -31,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Crisis Hub: humanitarian crisis briefings and how to help",
     description:
-      "Sourced briefings on 52 humanitarian crises, refreshed nightly from UN data, with vetted ways to help.",
+      `Sourced briefings on ${CRISIS_COUNT} humanitarian crises, refreshed nightly from UN data, with vetted ways to help.`,
     images: ["/og.jpg"],
   },
   robots: {

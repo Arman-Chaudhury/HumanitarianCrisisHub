@@ -17,6 +17,8 @@ export const TEXTURE_PATHS = {
   day: "/textures/earth_day.jpg",
   /** Larger NASA map, loaded after the first paint on desktop only. */
   dayHd: "/textures/earth_day_hd.jpg",
+  /** 8192-pixel map for the full-screen stage, loaded after the large one. */
+  dayUhd: "/textures/earth_day_uhd.jpg",
   normal: "/textures/earth_normal.jpg",
   specular: "/textures/earth_specular.jpg",
   clouds: "/textures/earth_clouds.png",

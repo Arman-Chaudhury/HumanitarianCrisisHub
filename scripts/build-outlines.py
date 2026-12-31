@@ -80,17 +80,14 @@ SHAPES = {
     # Whole countries
     "afghanistan": country("AFG"),
     "bangladesh-climate": country("BGD"),
-    "belarus": country("BLR"),
     "burkina-faso": country("BFA"),
     "cameroon": country("CMR"),
     "central-african-republic": country("CAF"),
     "chad": country("TCD"),
     "colombia": country("COL"),
     "congo": country("COD"),
-    "eritrea": country("ERI"),
     "ethiopia": country("ETH"),
     "haiti": country("HTI"),
-    "iran": country("IRN"),
     "iraq": country("IRQ"),
     "lebanon": country("LBN"),
     "libya": country("LBY"),
@@ -100,45 +97,19 @@ SHAPES = {
     "myanmar": country("MMR"),
     "niger": country("NER"),
     "nigeria": country("NGA"),
-    "north-korea": country("PRK"),
     "pakistan-floods": country("PAK"),
     "palestine": country("PSX"),
-    "russia": country("RUS"),
-    "saudi-arabia": country("SAU"),
     "south-sudan": country("SDS"),
     "sudan": country("SDN"),
     "syria": country("SYR"),
-    "turkmenistan": country("TKM"),
     "venezuela": country("VEN"),
     "yemen": country("YEM"),
-    "aboriginal-australians": country("AUS"),
     "somalia": unary_union([country("SOM"), country("SOL")]),
     "ukraine": unary_union([country("UKR"), disputed("Crimea")]),
-    "sahrawi-refugees": country("SAH"),
     # Groups of countries
-    "sahel": unary_union([country(c) for c in ("BFA", "MLI", "NER", "TCD")]),
-    "horn-of-africa-drought": unary_union(
-        [country(c) for c in ("SOM", "SOL", "ETH", "KEN")]
-    ),
-    "san-bushmen": unary_union([country("BWA"), country("NAM")]),
     # Provinces and regions
-    "tibet": province("CHN", "Xizang", "Qinghai"),
-    "uyghurs": province("CHN", "Xinjiang"),
-    "kashmir": province("IND", "Jammu and Kashmir", "Ladakh"),
-    "west-papua": province("IDN", "Papua", "Papua Barat"),
-    "balochistan": province("PAK", "Baluchistan"),
-    "adivasi-india": province("IND", "Jharkhand", "Odisha", "Chhattisgarh"),
     "rohingya": province("BGD", "Chittagong"),
-    "tamils-sri-lanka": province(
-        "LKA",
-        "Yāpanaya", "Kilinŏchchi", "Mannārama", "Mulativ", "Vavuniyāva",
-        "Trikuṇāmalaya", "Maḍakalapuva", "Ampāra",
-    ),
-    "nagorno-karabakh": disputed("Artsakh"),
     # No agreed boundary: a circle around the area, drawn dashed
-    "lake-chad": ("circle", 13.3, 14.3, 320),
-    "pacific-islands": ("circle", -4.0, 172.0, 1500),
-    "amazon-indigenous": ("circle", -4.0, -63.0, 1100),
 }
 
 # Looser simplification for big shapes keeps the file small; the globe is

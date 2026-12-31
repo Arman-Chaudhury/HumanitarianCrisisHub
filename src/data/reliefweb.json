@@ -1,46 +1,6 @@
 {
   "generated": "2026-12-30",
   "crises": {
-    "aboriginal-australians": [
-      {
-        "title": "World: Epidemic and emerging disease alerts in the Pacific as of 24 November 2026",
-        "date": "2026-11-24",
-        "url": "https://reliefweb.int/map/world/epidemic-and-emerging-disease-alerts-pacific-24-november-2026",
-        "source": "Pacific Community"
-      },
-      {
-        "title": "World: Epidemic and emerging disease alerts in the Pacific as of 07 July2026",
-        "date": "2026-07-07",
-        "url": "https://reliefweb.int/map/world/epidemic-and-emerging-disease-alerts-pacific-07-july2026",
-        "source": "Pacific Community"
-      },
-      {
-        "title": "World: Epidemic and emerging disease alerts in the Pacific as of 26 May 2026",
-        "date": "2026-05-26",
-        "url": "https://reliefweb.int/map/world/epidemic-and-emerging-disease-alerts-pacific-26-may-2026",
-        "source": "Pacific Community"
-      }
-    ],
-    "adivasi-india": [
-      {
-        "title": "Bangladesh: Legal aid in South Asia is failing to reach survivors of sexual violence",
-        "date": "2025-04-30",
-        "url": "https://reliefweb.int/report/bangladesh/legal-aid-south-asia-failing-reach-survivors-sexual-violence",
-        "source": "Equality Now"
-      },
-      {
-        "title": "Joint Statement: EU Should Press India to End Rights Abuses",
-        "date": "2024-08-20",
-        "url": "https://reliefweb.int/report/india/joint-statement-eu-should-press-india-end-rights-abuses",
-        "source": "Amnesty International"
-      },
-      {
-        "title": "Amnesty International Report 2022/23: The state of the world’s human rights [EN/AR]",
-        "date": "2023-03-28",
-        "url": "https://reliefweb.int/report/world/amnesty-international-report-202223-state-worlds-human-rights-enar",
-        "source": "Amnesty International"
-      }
-    ],
     "afghanistan": [
       {
         "title": "Afghanistan: ADI Working Group Meeting (30 December 2026)",
@@ -61,46 +21,6 @@
         "source": "World Food Programme"
       }
     ],
-    "amazon-indigenous": [
-      {
-        "title": "World: EU–LAC partners review disaster cooperation and priorities for the MoU’s third year",
-        "date": "2026-12-17",
-        "url": "https://reliefweb.int/report/world/eu-lac-partners-review-disaster-cooperation-and-priorities-mous-third-year",
-        "source": "UN Office for Disaster Risk Reduction"
-      },
-      {
-        "title": "New proposals to improve wildfire risk communication in the Peruvian Amazon bring together institutions, Indigenous Peoples, and media",
-        "date": "2026-12-15",
-        "url": "https://reliefweb.int/report/peru/new-proposals-improve-wildfire-risk-communication-peruvian-amazon-bring-together-institutions-indigenous-peoples-and-media",
-        "source": "UN Office for Disaster Risk Reduction"
-      },
-      {
-        "title": "Venezuela (Bolivarian Republic of) Crisis Response Plan 2027 (Published: December 14, 2026)",
-        "date": "2026-12-14",
-        "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-bolivarian-republic-crisis-response-plan-2027-published-december-14-2026",
-        "source": "International Organization for Migration"
-      }
-    ],
-    "balochistan": [
-      {
-        "title": "Afghanistan: EMR Polio Bulletin - Issue No. 1473, Week 51 (ending on 27/12/2026)",
-        "date": "2026-12-28",
-        "url": "https://reliefweb.int/report/afghanistan/emr-polio-bulletin-issue-no-1473-week-51-ending-27122026",
-        "source": "World Health Organization"
-      },
-      {
-        "title": "UNHCR Afghanistan Situation Regional Update November 2026",
-        "date": "2026-12-22",
-        "url": "https://reliefweb.int/report/afghanistan/unhcr-afghanistan-situation-regional-update-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Food insecurity remains a major concern in Pakistan, FAO and WFP warn",
-        "date": "2026-12-15",
-        "url": "https://reliefweb.int/report/pakistan/food-insecurity-remains-major-concern-pakistan-fao-and-wfp-warn",
-        "source": "Food and Agriculture Organization of the United Nations"
-      }
-    ],
     "bangladesh-climate": [
       {
         "title": "Multi-hazard risk analysis (2014-2025) of climate-related disasters in Bangladesh (October 2026)",
@@ -119,26 +39,6 @@
         "date": "2026-12-21",
         "url": "https://reliefweb.int/report/bangladesh/integrated-nutrition-survey-kurigram-district-bangladesh-may-2026",
         "source": "Action Against Hunger"
-      }
-    ],
-    "belarus": [
-      {
-        "title": "World: Abusive Governments Seek to Defund UN Rights Investigations",
-        "date": "2026-12-22",
-        "url": "https://reliefweb.int/report/world/abusive-governments-seek-defund-un-rights-investigations",
-        "source": "Human Rights Watch"
-      },
-      {
-        "title": "Algeria: Humanitarian Action for Children 2027 - Europe, Central Asia, Middle East and North Africa Region",
-        "date": "2026-12-17",
-        "url": "https://reliefweb.int/report/algeria/humanitarian-action-children-2027-europe-central-asia-middle-east-and-north-africa-region",
-        "source": "UN Children's Fund"
-      },
-      {
-        "title": "UNHCR Latvia Factsheet, September 2026",
-        "date": "2026-11-27",
-        "url": "https://reliefweb.int/report/latvia/unhcr-latvia-factsheet-september-2026",
-        "source": "UN High Commissioner for Refugees"
       }
     ],
     "burkina-faso": [
@@ -261,26 +161,6 @@
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
-    "eritrea": [
-      {
-        "title": "Sudan: RBESA: EAC region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-eac-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Sudan: RBESA: IGAD region - Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/sudan/rbesa-igad-region-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Ethiopia Situation: Population of Concern to UNHCR - 30 November 2026",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/ethiopia/ethiopia-situation-population-concern-unhcr-30-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      }
-    ],
     "ethiopia": [
       {
         "title": "Sudan: Regional Dashboard RBESA: Refugees and asylum-seekers by country of asylum as of 30 November 2026",
@@ -321,46 +201,6 @@
         "source": "Food and Agriculture Organization of the United Nations"
       }
     ],
-    "horn-of-africa-drought": [
-      {
-        "title": "World: Sea-surface temperatures reflect strengthening El Niño",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/sea-surface-temperatures-reflect-strengthening-el-nino",
-        "source": "World Meteorological Organization"
-      },
-      {
-        "title": "World: WMO: Recent water trends have serious future implications",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
-        "source": "World Meteorological Organization"
-      },
-      {
-        "title": "World: Strong El Niño expected to intensify",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/strong-el-nino-expected-intensify-0",
-        "source": "World Meteorological Organization"
-      }
-    ],
-    "iran": [
-      {
-        "title": "Afghanistan: Assisted Afghan Returnees from Pakistan, Iran and other countries (from 20 December to 26 December 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/afghanistan/afghanistan-assisted-afghan-returnees-pakistan-iran-and-other-countries-20-december-26-december-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "UNHCR Afghanistan: Monthly Protection Update (As of November 2026)",
-        "date": "2026-12-27",
-        "url": "https://reliefweb.int/report/afghanistan/unhcr-afghanistan-monthly-protection-update-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "World: WHO warns of mounting health risks as exceptional El Niño event hits the Eastern Mediterranean Region",
-        "date": "2026-12-23",
-        "url": "https://reliefweb.int/report/world/who-warns-mounting-health-risks-exceptional-el-nino-event-hits-eastern-mediterranean-region",
-        "source": "World Health Organization"
-      }
-    ],
     "iraq": [
       {
         "title": "Iraq: 2027 emergency and resilience requirements",
@@ -379,46 +219,6 @@
         "date": "2026-12-23",
         "url": "https://reliefweb.int/report/syrian-arab-republic/returns-syria-regional-update-protecting-rights-along-return-journey-december-2026",
         "source": "UN High Commissioner for Refugees"
-      }
-    ],
-    "kashmir": [
-      {
-        "title": "Pakistan: Inter-Agency Winterization Strategy 2026 - 2027",
-        "date": "2026-11-20",
-        "url": "https://reliefweb.int/report/pakistan/pakistan-inter-agency-winterization-strategy-2026-2027",
-        "source": "International Organization for Migration"
-      },
-      {
-        "title": "Pakistan: Integrated Context Analysis (ICA), October 2026",
-        "date": "2026-11-05",
-        "url": "https://reliefweb.int/report/pakistan/pakistan-integrated-context-analysis-ica-october-2026",
-        "source": "Government of Pakistan"
-      },
-      {
-        "title": "Position Paper - From Testimony to Influence: Counting Older Women's Lived Experience in Policy and Practice - Centring Older Women’s Voices, Inclusion, Resilience and Priorities in Pakistan (30 September 2026)",
-        "date": "2026-10-26",
-        "url": "https://reliefweb.int/report/pakistan/position-paper-testimony-influence-counting-older-womens-lived-experience-policy-and-practice-centring-older-womens-voices-inclusion-resilience-and-priorities-pakistan-30-september-2026",
-        "source": "Ageing"
-      }
-    ],
-    "lake-chad": [
-      {
-        "title": "UNFPA Cameroon Situation Report: Humanitarian Crisis (1 - 30 November 2026)",
-        "date": "2026-12-17",
-        "url": "https://reliefweb.int/report/cameroon/unfpa-cameroon-situation-report-humanitarian-crisis-1-30-november-2026",
-        "source": "United Nations Population Fund"
-      },
-      {
-        "title": "Nigeria: Situation in Lake Chad Basin - DTM Monthly Dashboard #84 (October 2026)",
-        "date": "2026-12-16",
-        "url": "https://reliefweb.int/report/nigeria/situation-lake-chad-basin-dtm-monthly-dashboard-84-october-2026",
-        "source": "International Organization for Migration"
-      },
-      {
-        "title": "World: KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
-        "date": "2026-12-14",
-        "url": "https://reliefweb.int/report/world/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children-across-africa-and-asia",
-        "source": "Global Polio Eradication Initiative"
       }
     ],
     "lebanon": [
@@ -541,26 +341,6 @@
         "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
-    "nagorno-karabakh": [
-      {
-        "title": "Armenia and Azerbaijan: The Hard Road to a Lasting Peace - Crisis Group Europe Briefing N°98 | 5 September 2025 [EN/RU]",
-        "date": "2025-09-08",
-        "url": "https://reliefweb.int/report/armenia/armenia-and-azerbaijan-hard-road-lasting-peace-crisis-group-europe-briefing-ndeg98-5-september-2025-enru",
-        "source": "International Crisis Group"
-      },
-      {
-        "title": "Armenia: Paths to Stability: Socio-Economic Perspectives of Displaced Populations from Nagorno Karabakh after a Year of Displacement (Aragatsotn, Shirak, Ararat, Tavush and Syunik Regions) - Needs Assessment report (December 2024)",
-        "date": "2025-04-14",
-        "url": "https://reliefweb.int/report/armenia/paths-stability-socio-economic-perspectives-displaced-populations-nagorno-karabakh-after-year-displacement-aragatsotn-shirak-ararat-tavush-and-syunik-regions-needs-assessment-report-december-2024-0",
-        "source": "Agency for Technical Cooperation and Development"
-      },
-      {
-        "title": "World: IHL in Focus: Annual Report Assessing Compliance in Contemporary Armed Conflicts, July 2023 - June 2024",
-        "date": "2025-02-26",
-        "url": "https://reliefweb.int/report/world/ihl-focus-annual-report-assessing-compliance-contemporary-armed-conflicts-july-2023-june-2024",
-        "source": "Geneva Academy of International Humanitarian Law and Human Rights"
-      }
-    ],
     "niger": [
       {
         "title": "Niger : Mécanisme de Réponse Rapide (RRM) - Aperçu novembre 2026",
@@ -599,46 +379,6 @@
         "date": "2026-12-29",
         "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-28-december-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
-      }
-    ],
-    "north-korea": [
-      {
-        "title": "World: WMO: Recent water trends have serious future implications",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
-        "source": "World Meteorological Organization"
-      },
-      {
-        "title": "World: Statistical Inclusion of Forcibly Displaced and Stateless People in Asia & the Pacific (As of October 2026)",
-        "date": "2026-11-26",
-        "url": "https://reliefweb.int/map/world/statistical-inclusion-forcibly-displaced-and-stateless-people-asia-pacific-october-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "World: 2026 Global Hunger Index: No Security Without Food Security",
-        "date": "2026-10-14",
-        "url": "https://reliefweb.int/report/world/2026-global-hunger-index-no-security-without-food-security",
-        "source": "Helvetas"
-      }
-    ],
-    "pacific-islands": [
-      {
-        "title": "World: State of the climate in 2026 gives new meaning to phrase “off the charts”",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/state-climate-2026-gives-new-meaning-phrase-charts-0",
-        "source": "World Meteorological Organization"
-      },
-      {
-        "title": "World: State of the climate in 2026 gives new meaning to phrase “off the charts”",
-        "date": "2026-11-09",
-        "url": "https://reliefweb.int/report/world/state-climate-2026-gives-new-meaning-phrase-charts",
-        "source": "World Meteorological Organization"
-      },
-      {
-        "title": "World: WHO joins Pre-COP31 to advance climate action that delivers for people’s health",
-        "date": "2026-10-05",
-        "url": "https://reliefweb.int/report/world/who-joins-pre-cop31-advance-climate-action-delivers-peoples-health",
-        "source": "World Health Organization"
       }
     ],
     "pakistan-floods": [
@@ -699,106 +439,6 @@
         "date": "2026-12-22",
         "url": "https://reliefweb.int/report/bangladesh/humanitarian-action-children-2027-bangladesh",
         "source": "UN Children's Fund"
-      }
-    ],
-    "russia": [
-      {
-        "title": "Toward the Recovery and Reconstruction of Ukraine: Supporting Ukraine’s Energy Supply System with Japan’s Thermal Efficiency and Energy-Saving Technologies",
-        "date": "2026-12-28",
-        "url": "https://reliefweb.int/report/ukraine/toward-recovery-and-reconstruction-ukraine-supporting-ukraines-energy-supply-system-japans-thermal-efficiency-and-energy-saving-technologies",
-        "source": "Government of Japan"
-      },
-      {
-        "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
-        "date": "2026-12-23",
-        "url": "https://reliefweb.int/report/ukraine/update-381-iaea-director-general-statement-situation-ukraine",
-        "source": "International Atomic Energy Agency"
-      },
-      {
-        "title": "Kazakhstan — Migration Situation Report 14 (January – June 2026)",
-        "date": "2026-12-22",
-        "url": "https://reliefweb.int/report/kazakhstan/kazakhstan-migration-situation-report-14-january-june-2026",
-        "source": "International Organization for Migration"
-      }
-    ],
-    "sahel": [
-      {
-        "title": "Mali: UNHCR Route Report: Western Africa Atlantic Route - Mixed Movements and Protection (January - June 2026)",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/mali/unhcr-route-report-western-africa-atlantic-route-mixed-movements-and-protection-january-june-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "GIEWS Country Brief: Cabo Verde 29 - December - 2026",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/cabo-verde/giews-country-brief-cabo-verde-29-december-2026",
-        "source": "Food and Agriculture Organization of the United Nations"
-      },
-      {
-        "title": "Mali | Bacterial meningitis - Simplified Early Action Protocol (sEAP No: EAP2026ML02 | Operation Number: MDRML024)",
-        "date": "2026-12-28",
-        "url": "https://reliefweb.int/report/mali/mali-bacterial-meningitis-simplified-early-action-protocol-seap-no-eap2026ml02-operation-number-mdrml024",
-        "source": "International Federation of Red Cross and Red Crescent Societies"
-      }
-    ],
-    "sahrawi-refugees": [
-      {
-        "title": "World: Locust Watch: Seasonal precipitation predictions in the Desert Locust winter and spring breeding areas (January – June 2027) (19 December 2026)",
-        "date": "2026-12-21",
-        "url": "https://reliefweb.int/report/world/locust-watch-seasonal-precipitation-predictions-desert-locust-winter-and-spring-breeding-areas-january-june-2027-19-december-2026",
-        "source": "Food and Agriculture Organization of the United Nations"
-      },
-      {
-        "title": "Algeria: Humanitarian Action for Children 2027 - Europe, Central Asia, Middle East and North Africa Region",
-        "date": "2026-12-17",
-        "url": "https://reliefweb.int/report/algeria/humanitarian-action-children-2027-europe-central-asia-middle-east-and-north-africa-region",
-        "source": "UN Children's Fund"
-      },
-      {
-        "title": "World: WMO: Recent water trends have serious future implications",
-        "date": "2026-12-10",
-        "url": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
-        "source": "World Meteorological Organization"
-      }
-    ],
-    "san-bushmen": [
-      {
-        "title": "World: Carta Abierta de 2024 a los Representantes Permanentes ante las Naciones Unidas antes del Debate Abierto anual sobre Mujeres, Paz y Seguridad",
-        "date": "2024-10-09",
-        "url": "https://reliefweb.int/report/world/carta-abierta-de-2024-los-representantes-permanentes-ante-las-naciones-unidas-antes-del-debate-abierto-anual-sobre-mujeres-paz-y-seguridad",
-        "source": "ACT Alliance"
-      },
-      {
-        "title": "World: Lettre ouverte de 2024 aux représentant.e.s permanents auprès des Nations Unies avant le débat ouvert annuel sur l’agenda Femmes, Paix et Sécurité",
-        "date": "2024-10-09",
-        "url": "https://reliefweb.int/report/world/lettre-ouverte-de-2024-aux-representantes-permanents-aupres-des-nations-unies-avant-le-debat-ouvert-annuel-sur-lagenda-femmes-paix-et-securite",
-        "source": "ACT Alliance"
-      },
-      {
-        "title": "World: 2024 Open Letter to Permanent Representatives to the United Nations in advance of the annual Open Debate on Women, Peace and Security [EN/AR/RU]",
-        "date": "2024-10-09",
-        "url": "https://reliefweb.int/report/world/2024-open-letter-permanent-representatives-united-nations-advance-annual-open-debate-women-peace-and-security-enarru",
-        "source": "ACT Alliance"
-      }
-    ],
-    "saudi-arabia": [
-      {
-        "title": "Afghanistan: Quarterly Mixed Migration Update: Asia and the Pacific, Quarter 3, 2026",
-        "date": "2026-10-29",
-        "url": "https://reliefweb.int/report/afghanistan/quarterly-mixed-migration-update-asia-and-pacific-quarter-3-2026",
-        "source": "Mixed Migration Centre"
-      },
-      {
-        "title": "World: Impacts of the Middle East conflict on East African refugees and migrants",
-        "date": "2026-04-24",
-        "url": "https://reliefweb.int/report/world/impacts-middle-east-conflict-east-african-refugees-and-migrants",
-        "source": "Mixed Migration Centre"
-      },
-      {
-        "title": "Iran: Escalation in the Middle East and Beyond: The Humanitarian Response (March 2026) [EN/AR]",
-        "date": "2026-03-24",
-        "url": "https://reliefweb.int/report/iran-islamic-republic/escalation-middle-east-and-beyond-humanitarian-response-march-2026-enar",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
     "somalia": [
@@ -881,66 +521,6 @@
         "source": "World Health Organization"
       }
     ],
-    "tamils-sri-lanka": [
-      {
-        "title": "Joint Civil Society Statement on Holding Sri Lanka Accountable for Violations of the Convention against Torture and Other Ill-Treatment",
-        "date": "2026-06-26",
-        "url": "https://reliefweb.int/report/sri-lanka/joint-civil-society-statement-holding-sri-lanka-accountable-violations-convention-against-torture-and-other-ill-treatment",
-        "source": "Amnesty International"
-      },
-      {
-        "title": "Sri Lanka: MSF concludes emergency response to cyclone Ditwah",
-        "date": "2026-03-12",
-        "url": "https://reliefweb.int/report/sri-lanka/msf-concludes-emergency-response-cyclone-ditwah",
-        "source": "Médecins Sans Frontières"
-      },
-      {
-        "title": "Sri Lanka: Cyclone Ditwah - Situation Report No. 7 (As of 6 February 2026)",
-        "date": "2026-02-06",
-        "url": "https://reliefweb.int/report/sri-lanka/sri-lanka-cyclone-ditwah-situation-report-no-7-6-february-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
-      }
-    ],
-    "tibet": [
-      {
-        "title": "World: HC Türk updates the Human Rights Council: “We need to safeguard eighty years of progress on freedom, equality and justice”",
-        "date": "2025-09-08",
-        "url": "https://reliefweb.int/report/world/hc-turk-updates-human-rights-council-we-need-safeguard-eighty-years-progress-freedom-equality-and-justice",
-        "source": "UN Office of the High Commissioner for Human Rights"
-      },
-      {
-        "title": "World: Third Committee Spotlights Human Rights Abuses in Conflicts, Stressing Need to End Terrorist Attacks, Genocide, Illegal Hostage-Taking, Enforced Displacement",
-        "date": "2023-10-18",
-        "url": "https://reliefweb.int/report/world/third-committee-spotlights-human-rights-abuses-conflicts-stressing-need-end-terrorist-attacks-genocide-illegal-hostage-taking-enforced-displacement",
-        "source": "UN General Assembly"
-      },
-      {
-        "title": "Highlighting a Resurgence of Human Rights Abuses Worldwide, Third Committee Calls on Nations to Urgently Abide by Existing Treaties to Eradicate Them",
-        "date": "2022-10-21",
-        "url": "https://reliefweb.int/report/world/highlighting-resurgence-human-rights-abuses-worldwide-third-committee-calls-nations-urgently-abide-existing-treaties-eradicate-them",
-        "source": "UN General Assembly"
-      }
-    ],
-    "turkmenistan": [
-      {
-        "title": "UNHCR Afghanistan: Monthly Protection Update (As of November 2026)",
-        "date": "2026-12-27",
-        "url": "https://reliefweb.int/report/afghanistan/unhcr-afghanistan-monthly-protection-update-november-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Kazakhstan: UNHCR Representation to Central Asia - Population figures at a glance Mid-Year Statistical Report figures (as of 30 June 2026)",
-        "date": "2026-12-24",
-        "url": "https://reliefweb.int/report/kazakhstan/unhcr-representation-central-asia-population-figures-glance-mid-year-statistical-report-figures-30-june-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Kazakhstan — Migration Situation Report 14 (January – June 2026)",
-        "date": "2026-12-22",
-        "url": "https://reliefweb.int/report/kazakhstan/kazakhstan-migration-situation-report-14-january-june-2026",
-        "source": "International Organization for Migration"
-      }
-    ],
     "ukraine": [
       {
         "title": "Newsletter_GBV AoR Ukraine Achievements 2025",
@@ -961,26 +541,6 @@
         "source": "UN High Commissioner for Refugees"
       }
     ],
-    "uyghurs": [
-      {
-        "title": "UN experts urge China to end repression of Uyghur and cultural expression of minorities",
-        "date": "2025-10-01",
-        "url": "https://reliefweb.int/report/china/un-experts-urge-china-end-repression-uyghur-and-cultural-expression-minorities",
-        "source": "UN Human Rights Council"
-      },
-      {
-        "title": "Atrocity Alert No. 448: Israel and the Occupied Palestinian Territory, Sudan and China",
-        "date": "2025-09-04",
-        "url": "https://reliefweb.int/report/occupied-palestinian-territory/atrocity-alert-no-448-israel-and-occupied-palestinian-territory-sudan-and-china",
-        "source": "Global Centre for the Responsibility to Protect"
-      },
-      {
-        "title": "Atrocity Alert No. 420: Myanmar (Burma), Syria and Forced Labor",
-        "date": "2024-12-05",
-        "url": "https://reliefweb.int/report/myanmar/atrocity-alert-no-420-myanmar-burma-syria-and-forced-labor",
-        "source": "Global Centre for the Responsibility to Protect"
-      }
-    ],
     "venezuela": [
       {
         "title": "Venezuela earthquakes: Six months later, families are still coping with trauma",
@@ -999,26 +559,6 @@
         "date": "2026-10-05",
         "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/unhcr-chief-highlights-power-opportunity-displaced-people-across-mexico-peru-and-venezuela",
         "source": "UN High Commissioner for Refugees"
-      }
-    ],
-    "west-papua": [
-      {
-        "title": "World: Reporting Sexual Violence and Abuse in Conflict - June 2026",
-        "date": "2026-07-14",
-        "url": "https://reliefweb.int/report/world/reporting-sexual-violence-and-abuse-conflict-june-2026",
-        "source": "Insecurity Insight"
-      },
-      {
-        "title": "Indonesia: ASEAN Weekly Disaster Update Week 15 | 6 - 12 Apr 2026",
-        "date": "2026-04-13",
-        "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-15-6-12-apr-2026",
-        "source": "ASEAN Coordinating Centre for Humanitarian Assistance"
-      },
-      {
-        "title": "Indonesia: ASEAN Weekly Disaster Update Week 50 | 8 – 14 December 2025",
-        "date": "2025-12-15",
-        "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-50-8-14-december-2025",
-        "source": "ASEAN Coordinating Centre for Humanitarian Assistance"
       }
     ],
     "yemen": [

@@ -1,0 +1,44 @@
+{
+  "slug": "sudan",
+  "centre": {
+    "lat": 13.49,
+    "lng": 25.31
+  },
+  "bbox": [
+    25.263810091679762,
+    13.444781413352144,
+    25.356189908320236,
+    13.535218586647856
+  ],
+  "sizeKm": 10,
+  "pixels": 1536,
+  "metresPerPixel": 6.5,
+  "nativeResolutionM": 10,
+  "before": {
+    "date": "2023-04-06",
+    "sceneId": "S2A_MSIL2A_20230406T083601_R064_T35PLQ_20240827T091830",
+    "cloudCover": 2.07,
+    "platform": "Sentinel-2A"
+  },
+  "after": {
+    "date": "2025-04-25",
+    "sceneId": "S2C_MSIL2A_20250425T083621_R064_T35PLQ_20250425T142119",
+    "cloudCover": 3.49,
+    "platform": "Sentinel-2C"
+  },
+  "context": {
+    "bbox": [
+      25.1517277,
+      13.205310506817153,
+      25.521246966561907,
+      13.5670592
+    ],
+    "sizeKm": 40,
+    "pixels": 1536,
+    "metresPerPixel": 26,
+    "date": "2023-04-06"
+  },
+  "source": "Copernicus Sentinel-2, via Microsoft Planetary Computer",
+  "credit": "Contains modified Copernicus Sentinel data 2026",
+  "fetched": "2026-10-19"
+}

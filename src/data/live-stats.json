@@ -19,19 +19,6 @@
         "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
-    "balochistan": {
-      "iso3": "PAK",
-      "idps": {
-        "value": 523083,
-        "asOf": "2025-10-31",
-        "source": "IOM DTM via HDX HAPI"
-      },
-      "foodInsecure": {
-        "value": 14672022,
-        "asOf": "2026-12-31",
-        "source": "IPC Phase 3+ via HDX HAPI"
-      }
-    },
     "bangladesh-climate": {
       "iso3": "BGD",
       "idps": {
@@ -164,19 +151,6 @@
         "source": "IOM DTM via HDX HAPI"
       }
     },
-    "horn-of-africa-drought": {
-      "iso3": "SOM",
-      "peopleInNeed": {
-        "value": 4796040,
-        "asOf": "2026-12-31",
-        "source": "OCHA HNO via HDX HAPI"
-      },
-      "idps": {
-        "value": 3262080,
-        "asOf": "2024-09-30",
-        "source": "IOM DTM via HDX HAPI"
-      }
-    },
     "iraq": {
       "iso3": "IRQ",
       "idps": {
@@ -302,19 +276,6 @@
         "source": "IPC Phase 3+ via HDX HAPI"
       }
     },
-    "rohingya": {
-      "iso3": "BGD",
-      "idps": {
-        "value": 4955527,
-        "asOf": "2025-10-31",
-        "source": "IOM DTM via HDX HAPI"
-      },
-      "foodInsecure": {
-        "value": 15270914,
-        "asOf": "2026-08-31",
-        "source": "IPC Phase 3+ via HDX HAPI"
-      }
-    },
     "somalia": {
       "iso3": "SOM",
       "peopleInNeed": {
@@ -379,14 +340,6 @@
       "idps": {
         "value": 5618463,
         "asOf": "2026-10-31",
-        "source": "IOM DTM via HDX HAPI"
-      }
-    },
-    "tamils-sri-lanka": {
-      "iso3": "LKA",
-      "idps": {
-        "value": 205238,
-        "asOf": "2025-12-31",
         "source": "IOM DTM via HDX HAPI"
       }
     },

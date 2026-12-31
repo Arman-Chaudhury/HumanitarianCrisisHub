@@ -95,7 +95,10 @@ export default function Hotspot({
         }
       >
         <sphereGeometry args={[selected ? 0.038 : 0.026, 10, 10]} />
-        <meshBasicMaterial color={getStatusColor(crisis.status)} />
+        <meshBasicMaterial
+          color={getStatusColor(crisis.status)}
+          toneMapped={false}
+        />
       </mesh>
       {showLabel && (
         <Html center position={[0, 0.06, 0]} zIndexRange={[30, 0]}>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { getAllCrises } from "@/lib/crises";
 
 export const metadata: Metadata = {
   title: "About",
@@ -21,7 +22,7 @@ export default function AboutPage() {
       <section className="mb-12">
         <h2 className="font-sans font-semibold text-xl text-text-bright mb-4">What Crisis Hub is</h2>
         <p className="font-sans text-base leading-[1.8] text-text-body mb-4">
-          Crisis Hub documents 52 humanitarian crises in a consistent format.
+          Crisis Hub documents {getAllCrises().length} humanitarian crises in a consistent format.
           Each entry states what is happening, gives sourced statistics and
           background, and lists three ways to respond: organizations you can
           support, ways to raise awareness, and steps to press for policy change.

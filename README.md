@@ -1,8 +1,8 @@
 # Crisis Hub
 
-**A free, open-source website documenting 52 global humanitarian crises and giving people actionable ways to help.**
+**A live globe of the world's most severe humanitarian emergencies, with UN figures updated nightly and direct ways to help.**
 
-For each crisis: what is happening, who is doing credible work on the ground, and what you can do today.
+Live at [crisis-hub.vercel.app](https://crisis-hub.vercel.app).
 
 I started this because every time a crisis was in the news, the people around
 me wanted to help and did not know where to start, and by the time they found a
@@ -10,99 +10,101 @@ charity they trusted the news had moved on. Crisis Hub keeps all of it in one
 place: what is happening, who is doing real work on the ground, and three
 things you can do today.
 
-![Crisis Hub](public/og.jpg)
+![The globe stage](docs/screenshots/globe-stage.jpg)
 
-## Highlights
+![The Sudan dossier](docs/screenshots/sudan-dossier.jpg)
 
-- **Cinematic 3D globe**: a scroll-driven WebGL Earth built with Three.js: the camera flies from a horizon view into an interactive orbital stage where you can spin the globe, zoom with on-screen controls, and click any of 52 color-coded crisis hotspots. Rendered with 4K NASA Blue Marble imagery and a custom GLSL shader for the day/night terminator, city lights on the dark side, ocean specular shimmer, and a drifting cloud layer.
-- **Live data pipeline**: a nightly GitHub Action refreshes two data files and commits them, so the site updates itself without manual editing:
-  - **Headlines**: the latest situation reports per crisis from **UN OCHA's ReliefWeb** (official API when an appname is configured; public RSS otherwise, with a Google News fallback).
-  - **Live indicators**: people in need, internally displaced persons, and IPC Phase 3+ food insecurity per country from **OCHA's Humanitarian API (HAPI) on HDX**, shown alongside the hand-curated statistics with their reference dates.
-- **Smart labeling**: hotspot name labels render only for the front-facing hemisphere and scale with zoom, keeping dense regions readable.
-- **Deep crisis pages**: every crisis has sourced statistics, background context, vetted donation organizations, awareness and political-action guides, licensed photography with attribution, and JSON-LD structured data.
-- **Scroll choreography**: GSAP ScrollTrigger and Lenis smooth-scrolling drive the hero sequence off a single scrubbed timeline, synced to the WebGL camera at 60fps.
-- **No CMS, no database**: content lives in per-crisis JSON files; every page is statically generated at build time.
+## What it does
 
-## Tech Stack
+- **Globe stage.** The home page is a full-screen WebGL Earth on black, drawn with an 8K NASA Blue Marble map and a custom shader for the day and night sides, city lights and clouds. Each crisis is a marker. Selecting one zooms in, outlines the affected area and opens a dossier.
+- **Dossier.** A glass panel over the globe with the brief, two headline figures, the main ways to help, photographs and the latest UN reporting. Every view has its own link (`/#v=sudan`), and the browser's Back button returns to the globe. Press Cmd+K (or Ctrl+K) to search.
+- **Figures that stay current.** The headline figures come from OCHA's Humanitarian API whenever it has a value from the last 18 months, each shown with its source and month. Hand-checked statistics fill the gaps.
+- **Descent.** For Sudan, "See the place from above" flies from orbit down to Zamzam camp in North Darfur, over dated Copernicus Sentinel-2 scenes and 1 m Esri imagery.
+- **Crisis briefings.** Each crisis has a page with background, sourced statistics, vetted organizations to support, ways to raise awareness and steps to press for policy change.
+
+## Which crises are included
+
+Crisis Hub covers 29 humanitarian emergencies. Each one is tracked by the UN with national data (OCHA, IOM or the IPC publish figures for it on the Humanitarian Data Exchange), and each situation gets exactly one page. Regional groupings that repeat country pages are left out, and so are long-running human rights situations that have no UN humanitarian response. The [methodology page](https://crisis-hub.vercel.app/methodology) has the details.
+
+## How the data stays fresh
+
+Two GitHub Actions run every night:
+
+| Workflow | What it does |
+| --- | --- |
+| `update-data.yml` | Pulls the latest ReliefWeb reports for each crisis and the UN indicators (people in need, internally displaced, IPC Phase 3+ food insecurity) from HDX HAPI, then commits `src/data/reliefweb.json` and `src/data/live-stats.json`. Vercel redeploys on the commit. |
+| `check-links.yml` | Opens every donate link and source link. The run fails, and GitHub sends a notification, when a page is gone (404 or 410) or a domain no longer resolves. Sites that block automated requests are listed as unverified for a manual check. |
+
+## Tech stack
 
 - **Framework:** Next.js 14 (App Router), TypeScript, static generation
-- **3D:** Three.js via @react-three/fiber + drei, custom GLSL shaders
-- **Animation:** GSAP ScrollTrigger + Lenis
-- **Styling:** Tailwind CSS with a light, single-typeface (Inter) design system
-- **Data:** JSON files + nightly ReliefWeb ingestion (GitHub Actions)
+- **3D:** Three.js through @react-three/fiber and drei, custom GLSL shaders
+- **Styling:** Tailwind CSS
+- **Data:** one JSON file per crisis, plus the two nightly feeds
 - **Hosting:** Vercel
 
-## Getting Started
+## Running it locally
 
 ```bash
-npm install
-npm run dev        # http://localhost:3000
-npm run build      # production build (SSG for all 52 crisis pages)
+npm ci
+npm run dev                 # http://localhost:3000
+npx tsc --noEmit -p .       # type check
+npm run build               # production build
 ```
 
-Refresh the automated data manually with:
+Refresh the automated data or check links by hand:
 
 ```bash
-node scripts/update-reliefweb.mjs     # headlines (ReliefWeb / Google News)
-node scripts/update-live-stats.mjs    # live indicators (OCHA HDX HAPI)
+node scripts/update-reliefweb.mjs     # ReliefWeb reports
+node scripts/update-live-stats.mjs    # UN indicators from HDX HAPI
+node scripts/check-links.mjs          # donate and source links
 ```
 
-Both run nightly via `.github/workflows/update-data.yml`. Optional: request a free ReliefWeb appname (apidoc.reliefweb.int) and add it as the `RELIEFWEB_APPNAME` repository secret to use the official API from GitHub's servers.
+Optional: request a free ReliefWeb appname (apidoc.reliefweb.int) and add it as the `RELIEFWEB_APPNAME` repository secret to use the official API from GitHub's servers.
 
-## Project Structure
+## Project structure
 
 ```
 crisis-hub/
-├── .github/workflows/update-data.yml   # Nightly ReliefWeb refresh
-├── scripts/update-reliefweb.mjs        # UN ReliefWeb headline ingestion
-├── scripts/update-live-stats.mjs       # OCHA HDX HAPI indicator ingestion
+├── .github/workflows/
+│   ├── update-data.yml          # Nightly ReliefWeb + HDX refresh
+│   └── check-links.yml          # Nightly link check
+├── scripts/                     # Data refresh, link check, outlines, evidence imagery
 ├── public/
-│   ├── textures/                       # 4K NASA Blue Marble set
-│   └── images/crises/                  # Per-crisis photography (Wikimedia, attributed)
-├── src/
-│   ├── app/
-│   │   ├── page.tsx                    # Homepage (cinematic globe + grid)
-│   │   ├── crises/[slug]/page.tsx      # 52 statically generated crisis pages
-│   │   ├── about/ · resources/ · take-action/
-│   │   └── sitemap.ts · robots.ts · not-found.tsx
-│   ├── components/
-│   │   ├── cinematic/                  # WebGL hero
-│   │   │   ├── CinematicHero.tsx       # Scroll runway + stage choreography
-│   │   │   ├── CinematicGlobe.tsx      # Canvas, camera rig, zoom, label planner
-│   │   │   ├── EarthLayers.tsx         # Day/night shader, clouds, fade-in
-│   │   │   ├── Hotspot.tsx             # Pulsing markers + labels
-│   │   │   └── CrisisTakeoverModal.tsx # Photos, credits, live updates, CTAs
-│   │   └── ...                         # Grid, stats, tabs, nav
-│   ├── data/
-│   │   ├── crises/*.json               # One file per crisis (sourced)
-│   │   ├── reliefweb.json              # Auto-refreshed headlines
-│   │   └── live-stats.json             # Auto-refreshed UN indicators
-│   ├── lib/crises.ts
-│   └── types/crisis.ts
-└── tailwind.config.ts
+│   ├── textures/                # NASA Blue Marble maps
+│   ├── geo/outlines.json        # Crisis outlines drawn on the globe
+│   ├── evidence/                # Dated Sentinel-2 scenes for the descent
+│   └── images/crises/           # Photography (Wikimedia Commons, credited)
+└── src/
+    ├── app/                     # Home, crisis pages, take action, resources, methodology, about
+    ├── components/
+    │   ├── explorer/            # Globe stage, dossier, search, cursor
+    │   ├── cinematic/           # Globe, Earth shader, markers, outlines
+    │   ├── descent/             # Fly-down scene for a crisis
+    │   └── evidence/            # Before-and-after satellite views
+    ├── data/
+    │   ├── crises/*.json        # One file per crisis
+    │   ├── reliefweb.json       # Nightly reports
+    │   └── live-stats.json      # Nightly UN indicators
+    └── lib/                     # Crisis loading, live figures, status colors
 ```
 
-## Adding a New Crisis
+## Adding a crisis
 
-1. Create `src/data/crises/[slug].json` following the schema in `src/types/crisis.ts`
-2. Include coordinates: the hotspot appears on the globe automatically
-3. Provide 3–5 vetted donation organizations, awareness and political action items
-4. Add sourced statistics and a detailed context section
-5. The page, sitemap entry, and globe marker all generate automatically
+1. Check that it meets the inclusion rule above.
+2. Create `src/data/crises/<slug>.json` following `src/types/crisis.ts`, with coordinates, sourced statistics, context and three to five vetted organizations.
+3. Add its country code to `ISO3` in `scripts/update-live-stats.mjs` if the UN publishes national figures for it.
+4. Add an outline in `scripts/build-outlines.py` and regenerate `public/geo/outlines.json`.
 
-## Content Principles
+The page, the sitemap entry and the globe marker are generated from the JSON file.
 
-- **Cite everything**: UNHCR, WHO, ICRC, Reuters, AP, HRW, Amnesty
-- **Never sensationalize**: the facts speak for themselves
-- **Center affected voices**: prioritize local journalists and organizations
-- **Acknowledge complexity**: no oversimplified good/evil narratives
-- **Vet every organization**: Charity Navigator, GiveWell, direct research
-- **Credit photography**: images are Wikimedia Commons, attributed with license in situ
-- **Stay current**: nightly ReliefWeb ingestion + per-page "Last Updated" timestamps
+## Content principles
 
-## License
-
-Open source, built to help people act on humanitarian crises.
+- Cite everything, preferring UN OCHA, UNHCR, IOM, the IPC, WHO and UNICEF.
+- Never sensationalize. State the facts and their dates.
+- Prioritize local journalists and organizations.
+- Vet every organization through Charity Navigator, GiveWell, audits and presence on the ground.
+- Credit every photograph with its photographer and license where it appears.
 
 ---
 

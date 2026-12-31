@@ -4,6 +4,7 @@ import {
   Suspense,
   useCallback,
   useEffect,
+  useMemo,
   useRef,
   useState,
   type MutableRefObject,
@@ -79,6 +80,8 @@ interface CinematicGlobeProps {
   onFocusExtent?: (extent: number) => void;
   /** Mobile profile: day-map only, lower DPR, camera starts orbital. */
   lite?: boolean;
+  /** Fetch the 8192-pixel surface map as well; for a globe filling a large screen. */
+  uhd?: boolean;
   /** Mount OrbitControls while interactive (off on touch so pages still scroll). */
   allowDrag?: boolean;
   /** Render hotspot name labels. */
@@ -91,6 +94,15 @@ interface CinematicGlobeProps {
   viewShiftRef?: MutableRefObject<ViewShift>;
   /** Restricts hotspot labels to part of the canvas. */
   labelBoundsRef?: MutableRefObject<LabelBounds | null>;
+  /** Start the camera in orbit, at full quality, with no horizon opening. */
+  startOrbital?: boolean;
+  /**
+   * A crisis the host wants centred and framed, chosen somewhere other than
+   * on the globe (a search, a link). Bump focusNonce to ask again for the
+   * same crisis.
+   */
+  focusSlug?: string | null;
+  focusNonce?: number;
 }
 
 /**
@@ -270,12 +282,14 @@ function FocusRig({
  */
 function LabelPlanner({
   crises,
+  selectedSlug,
   interactive,
   nodesRef,
   labelSetRef,
   labelBoundsRef,
 }: {
   crises: Crisis[];
+  selectedSlug: string | null;
   interactive: boolean;
   nodesRef: MutableRefObject<Map<string, THREE.Object3D>>;
   labelSetRef: MutableRefObject<Set<string>>;
@@ -284,6 +298,14 @@ function LabelPlanner({
   const { camera, size } = useThree();
   const world = useRef(new THREE.Vector3());
   const camDir = useRef(new THREE.Vector3());
+  // The selected crisis is placed first, so its label is never the one culled.
+  const ordered = useMemo(
+    () =>
+      [...crises].sort((a, b) =>
+        a.slug === selectedSlug ? -1 : b.slug === selectedSlug ? 1 : 0,
+      ),
+    [crises, selectedSlug],
+  );
 
   useFrame(() => {
     const next = new Set<string>();
@@ -292,7 +314,7 @@ function LabelPlanner({
     const occupied: Array<{ x: number; y: number; width: number }> = [];
     if (interactive) {
       camDir.current.copy(camera.position).normalize();
-      for (const crisis of crises) {
+      for (const crisis of ordered) {
         const node = nodesRef.current.get(crisis.slug);
         if (!node) continue;
         node.getWorldPosition(world.current);
@@ -341,16 +363,15 @@ function LabelPlanner({
 }
 
 /** Shared Earth and markers. The explorer enables automatic rotation only on touch devices. */
-interface RotatingSceneProps
-  extends Omit<
-    CinematicGlobeProps,
-    | "zoomTargetRef"
-    | "onFocusExtent"
-    | "allowDrag"
-    | "showLabels"
-    | "viewShiftRef"
-    | "labelBoundsRef"
-  > {
+interface RotatingSceneProps extends Omit<
+  CinematicGlobeProps,
+  | "zoomTargetRef"
+  | "onFocusExtent"
+  | "allowDrag"
+  | "showLabels"
+  | "viewShiftRef"
+  | "labelBoundsRef"
+> {
   nodesRef: MutableRefObject<Map<string, THREE.Object3D>>;
   labelSetRef: MutableRefObject<Set<string>>;
   /** Set once the viewer picks a marker; automatic rotation stops for good. */
@@ -369,6 +390,7 @@ function RotatingScene({
   outlines,
   onSelectCrisis,
   lite = false,
+  uhd = false,
   autoRotate = true,
 }: RotatingSceneProps) {
   const groupRef = useRef<THREE.Group | null>(null);
@@ -388,7 +410,7 @@ function RotatingScene({
   const outline = selected && outlines?.[selected.slug];
 
   return (
-    <EarthLayers groupRef={groupRef} lite={lite}>
+    <EarthLayers groupRef={groupRef} lite={lite} uhd={uhd}>
       {selected && outline && interactive && (
         <CrisisOutline
           key={selected.slug}
@@ -421,12 +443,16 @@ export default function CinematicGlobe({
   onSelectCrisis,
   onFocusExtent,
   lite = false,
+  uhd = false,
   allowDrag = true,
   showLabels = true,
   paused = false,
   autoRotate = true,
   viewShiftRef,
   labelBoundsRef,
+  startOrbital = false,
+  focusSlug = null,
+  focusNonce = 0,
 }: CinematicGlobeProps) {
   // Registry of hotspot scene nodes (for world-position lookups) and the
   // planner-approved set of visible labels — both mutable, read every frame.
@@ -474,10 +500,23 @@ export default function CinematicGlobe({
     [onSelectCrisis, onFocusExtent, zoomTargetRef],
   );
 
+  // A crisis chosen off the globe is framed the same way as a clicked marker.
+  // FocusRig keeps asking each frame until the marker's node exists, so this
+  // also works for a crisis named in the address before the scene is built.
+  useEffect(() => {
+    if (!focusSlug || !interactive) return;
+    focusSlugRef.current = focusSlug;
+    holdRef.current = true;
+    const extent = outlinesRef.current?.[focusSlug]?.extent ?? 8;
+    if (onFocusExtent) onFocusExtent(extent);
+    else zoomTargetRef.current = fitDistance(extent);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focusSlug, focusNonce, interactive]);
+
   return (
     <Canvas
       camera={
-        lite
+        lite || startOrbital
           ? {
               position: [ORBITAL_POS.x, ORBITAL_POS.y, ORBITAL_POS.z],
               fov: ORBITAL_FOV,
@@ -496,11 +535,15 @@ export default function CinematicGlobe({
         antialias: true,
         alpha: true,
         powerPreference: lite ? "low-power" : "high-performance",
+        // Filmic tone mapping: bright sunlit ground and glint roll off like a
+        // photograph instead of clipping. Markers and outlines opt out so
+        // their status colours stay exact.
+        toneMapping: THREE.ACESFilmicToneMapping,
+        toneMappingExposure: 1.0,
       }}
     >
-      <ambientLight intensity={1.3} />
-      <directionalLight position={[5, 3, 5]} intensity={1.6} />
-      <directionalLight position={[-5, -2, -3]} intensity={0.35} />
+      {/* No scene lights: the Earth shader lights itself from its own sun
+          direction, and every other material in the scene is unlit. */}
 
       <Suspense fallback={null}>
         <RotatingScene
@@ -514,12 +557,14 @@ export default function CinematicGlobe({
           outlines={outlines}
           onSelectCrisis={selectAndFocus}
           lite={lite}
+          uhd={uhd}
           autoRotate={autoRotate}
         />
       </Suspense>
 
       <LabelPlanner
         crises={crises}
+        selectedSlug={selectedSlug}
         interactive={interactive && showLabels}
         nodesRef={nodesRef}
         labelSetRef={labelSetRef}
