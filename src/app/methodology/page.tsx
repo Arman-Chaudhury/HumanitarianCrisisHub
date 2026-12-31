@@ -20,12 +20,14 @@ export default function MethodologyPage() {
       <section className="mb-12">
         <h2 className="font-sans font-semibold text-xl text-text-bright mb-4">Crisis selection</h2>
         <p className="font-sans text-base leading-[1.8] text-text-body mb-4">
-          Each entry meets three tests: a large affected population, documentation
-          by at least one UN agency or major international humanitarian
-          organization, and limited sustained public attention relative to its
-          scale. Entries are classified as escalating, active, or underreported
-          based on the trajectory described in the most recent UN situation
-          reporting.
+          Each entry is a humanitarian emergency that the UN tracks with
+          national data: UN OCHA, IOM, or the IPC publishes figures for it on
+          the Humanitarian Data Exchange. Each situation has one page, so
+          regional groupings that repeat country pages are left out, and so
+          are long-running human rights situations that have no UN
+          humanitarian response. Entries are classified as escalating, active,
+          or underreported based on the trajectory described in the most
+          recent UN situation reporting.
         </p>
       </section>
 
