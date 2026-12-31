@@ -1,0 +1,23 @@
+name: Check donate and source links
+
+on:
+  schedule:
+    # Nightly, after the data refresh at 03:17 UTC
+    - cron: "47 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check every donate and source link
+        run: node scripts/check-links.mjs
