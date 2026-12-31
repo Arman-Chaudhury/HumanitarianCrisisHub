@@ -79,7 +79,7 @@ export default function CrisisPage({ params }: CrisisPageProps) {
             <p className="mt-3 text-base text-gray-600">{crisis.region}</p>
           </div>
           <p className="text-sm text-gray-600">
-            Last reviewed <time dateTime={crisis.lastUpdated}>{reviewed}</time>
+            Text reviewed <time dateTime={crisis.lastUpdated}>{reviewed}</time>
           </p>
         </div>
         <p className="mt-6 max-w-4xl text-xl leading-relaxed text-gray-700">

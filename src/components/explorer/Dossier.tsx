@@ -91,7 +91,7 @@ export default function Dossier({
           />
           {STATUS_LABELS[crisis.status]}
           <span className="text-white/45">
-            · Reviewed{" "}
+            · Text reviewed{" "}
             <time dateTime={crisis.lastUpdated}>
               {formatReviewDate(crisis.lastUpdated)}
             </time>
