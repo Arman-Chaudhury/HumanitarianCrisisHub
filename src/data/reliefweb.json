@@ -1,7 +1,13 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "crises": {
     "afghanistan": [
+      {
+        "title": "Afghanistan: El-Niño outlook for 2027 (1 January 2027)",
+        "date": "2027-01-01",
+        "url": "https://reliefweb.int/report/afghanistan/afghanistan-el-nino-outlook-2027-1-january-2027",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
       {
         "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
         "date": "2026-12-31",
@@ -13,12 +19,6 @@
         "date": "2026-12-31",
         "url": "https://reliefweb.int/report/afghanistan/afghanistan-bi-weekly-market-report-issue-320-second-half-december-2026",
         "source": "World Food Programme"
-      },
-      {
-        "title": "Data for Afghanistan: Latest Poverty Lines by Afghanistan Provinces, November 2026",
-        "date": "2026-12-31",
-        "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-latest-poverty-lines-afghanistan-provinces-november-2026",
-        "source": "Data for Afghanistan"
       }
     ],
     "bangladesh-climate": [
@@ -183,22 +183,22 @@
     ],
     "haiti": [
       {
+        "title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-2-30-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "Haiti: Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 2 (au 30 décembre 2026)",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
         "title": "Mexico: Protection Monitoring (July – September 2026)",
         "date": "2026-12-30",
         "url": "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026",
         "source": "UN Children's Fund"
-      },
-      {
-        "title": "Paraguay: Latin America & The Caribbean - Situation Update: El Niño (as of 28 December 2026)",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/paraguay/latin-america-caribbean-situation-update-el-nino-28-december-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
-      },
-      {
-        "title": "Paraguay: Latinoamérica y El Caribe - Actualización de Situación: El Niño (al 28 de diciembre 2026)",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/paraguay/latinoamerica-y-el-caribe-actualizacion-de-situacion-el-nino-al-28-de-diciembre-2026",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
     "iraq": [
@@ -223,6 +223,12 @@
     ],
     "lebanon": [
       {
+        "title": "Lebanon: Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate",
+        "source": "Office of the UN Special Coordinator for Lebanon"
+      },
+      {
         "title": "UNHCR Syria Operational Update - November 2026",
         "date": "2026-12-30",
         "url": "https://reliefweb.int/report/syrian-arab-republic/unhcr-syria-operational-update-november-2026",
@@ -233,12 +239,6 @@
         "date": "2026-12-29",
         "url": "https://reliefweb.int/report/world/eu-solidarity-action-2026",
         "source": "European Commission"
-      },
-      {
-        "title": "World: Lives on the line as health funding falls short across the Eastern Mediterranean Region",
-        "date": "2026-12-28",
-        "url": "https://reliefweb.int/report/world/lives-line-health-funding-falls-short-across-eastern-mediterranean-region",
-        "source": "World Health Organization"
       }
     ],
     "libya": [
@@ -303,6 +303,12 @@
     ],
     "mozambique": [
       {
+        "title": "Mozambique: BALAMA CCCM COMMUNITY CONSULTATION REPORT",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
+        "source": "International Organization for Migration"
+      },
+      {
         "title": "World: Global Weather Hazards Summary, December 31, 2026 - January 06, 2027",
         "date": "2026-12-30",
         "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-31-2026-january-06-2027",
@@ -313,12 +319,6 @@
         "date": "2026-12-30",
         "url": "https://reliefweb.int/report/sudan/regional-dashboard-rbesa-idps-dashboard-30-november-2026",
         "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026 [EN/PT]",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026-enpt",
-        "source": "UN Office for the Coordination of Humanitarian Affairs"
       }
     ],
     "myanmar": [
@@ -363,6 +363,12 @@
     ],
     "nigeria": [
       {
+        "title": "Nigeria: Call to Action Quarterly Report: Second and Third Quarters of 2026 to Action Quarterly Report Second and third quarters of 2026",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/nigeria/call-action-quarterly-report-second-and-third-quarters-2026-action-quarterly-report-second-and-third-quarters-2026",
+        "source": "Call to Action on Protection from Gender-Based Violence in Emergencies"
+      },
+      {
         "title": "Nigeria: Afrique de l’Ouest et centrale : Derniers événements en bref (du 22 au 28 décembre 2026)",
         "date": "2026-12-30",
         "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-22-au-28-decembre-2026",
@@ -373,12 +379,6 @@
         "date": "2026-12-30",
         "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-22-28-december-2026",
         "source": "UN Office for the Coordination of Humanitarian Affairs"
-      },
-      {
-        "title": "World: Évolution de l'insécurité alimentaire et nutritionnelle en période de soudure au Sahel, en Afrique de l'Ouest et au Cameroun (2021–2026)",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/world/evolution-de-linsecurite-alimentaire-et-nutritionnelle-en-periode-de-soudure-au-sahel-en-afrique-de-louest-et-au-cameroun-2021-2026",
-        "source": "Action Against Hunger"
       }
     ],
     "pakistan-floods": [
@@ -403,22 +403,22 @@
     ],
     "palestine": [
       {
+        "title": "oPt: Reported impact snapshot | Gaza Strip (30 December 2026)",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
+        "title": "oPt: Humanitarian Situation Report | 31 December 2026",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
+        "source": "UN Office for the Coordination of Humanitarian Affairs"
+      },
+      {
         "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
         "date": "2026-12-31",
         "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
         "source": "Emergency Telecommunications Cluster"
-      },
-      {
-        "title": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
-        "date": "2026-12-31",
-        "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
-        "source": "Emergency Telecommunications Cluster"
-      },
-      {
-        "title": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
-        "date": "2026-12-29",
-        "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
-        "source": "World Food Programme"
       }
     ],
     "rohingya": [
@@ -483,6 +483,12 @@
     ],
     "sudan": [
       {
+        "title": "Sudan Protection Cluster Flash Alert on Gedaref",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
+        "source": "Protection Cluster"
+      },
+      {
         "title": "Sudan: MSF concludes activities at Bashair teaching hospital in Khartoum",
         "date": "2026-12-31",
         "url": "https://reliefweb.int/report/sudan/sudan-msf-concludes-activities-bashair-teaching-hospital-khartoum",
@@ -493,12 +499,6 @@
         "date": "2026-12-31",
         "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-adapt-medical-activities-insecurity-intensifies-eastern-sudan",
         "source": "Médecins Sans Frontières"
-      },
-      {
-        "title": "World: ACNUR insta a actuar: aunque las llegadas por mar disminuyen, las muertes aumentan en algunos lugares",
-        "date": "2026-12-30",
-        "url": "https://reliefweb.int/report/world/acnur-insta-actuar-aunque-las-llegadas-por-mar-disminuyen-las-muertes-aumentan-en-algunos-lugares",
-        "source": "UN High Commissioner for Refugees"
       }
     ],
     "syria": [
@@ -523,21 +523,21 @@
     ],
     "ukraine": [
       {
+        "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
+        "source": "International Atomic Energy Agency"
+      },
+      {
+        "title": "Ukraine Needs Assessment - Final Report (September-November 2026)",
+        "date": "2026-12-31",
+        "url": "https://reliefweb.int/report/ukraine/ukraine-needs-assessment-final-report-september-november-2026",
+        "source": "Finn Church Aid"
+      },
+      {
         "title": "UNHCR Ukraine Operational Update - 11 December 2026",
         "date": "2026-12-31",
         "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Poland: Economic Inclusion Working Group - Meeting Minutes (30 July 2026)",
-        "date": "2026-12-31",
-        "url": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-30-july-2026",
-        "source": "UN High Commissioner for Refugees"
-      },
-      {
-        "title": "Poland: Economic Inclusion Working Group Meeting Minutes - 29 October 2026",
-        "date": "2026-12-31",
-        "url": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-29-october-2026",
         "source": "UN High Commissioner for Refugees"
       }
     ],
